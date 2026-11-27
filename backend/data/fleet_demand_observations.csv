@@ -1,0 +1,865 @@
+date,appliance_id,category,product_name,brand,available_units,rented_units,utilization_rate,rental_duration_months,customer_segment,leasing_velocity,season,city
+2024-01-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,6,28.57,4.1,Students,0.286,Winter,Hyderabad
+2024-02-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,8,38.1,4.5,Working Professionals,0.381,Winter,Hyderabad
+2024-03-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,16,76.19,7.1,Working Professionals,0.762,Summer,Hyderabad
+2024-04-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,20,95.24,4.1,Working Professionals,0.952,Summer,Hyderabad
+2024-05-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,20,95.24,5.8,Working Professionals,0.952,Summer,Hyderabad
+2024-06-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,19,90.48,6.5,PG Residents,0.905,Summer,Hyderabad
+2024-07-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,12,57.14,6.1,Working Professionals,0.571,Monsoon,Hyderabad
+2024-08-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,11,52.38,4.6,PG Residents,0.524,Monsoon,Hyderabad
+2024-09-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,9,42.86,4.5,Students,0.429,Monsoon,Hyderabad
+2024-10-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,7,33.33,5.3,Students,0.333,Transition,Hyderabad
+2024-11-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,6,28.57,6.1,Working Professionals,0.286,Transition,Hyderabad
+2024-12-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,21,5,23.81,5.9,PG Residents,0.238,Winter,Hyderabad
+2025-01-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,7,28.0,5.0,Students,0.28,Winter,Hyderabad
+2025-02-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,12,48.0,6.5,Working Professionals,0.48,Winter,Hyderabad
+2025-03-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,23,92.0,6.7,Working Professionals,0.92,Summer,Hyderabad
+2025-04-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,24,96.0,7.0,PG Residents,0.96,Summer,Hyderabad
+2025-05-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,24,96.0,6.2,Students,0.96,Summer,Hyderabad
+2025-06-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,24,96.0,5.2,Students,0.96,Summer,Hyderabad
+2025-07-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,18,72.0,6.4,Working Professionals,0.72,Monsoon,Hyderabad
+2025-08-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,15,60.0,4.6,Families,0.6,Monsoon,Hyderabad
+2025-09-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,12,48.0,5.3,Families,0.48,Monsoon,Hyderabad
+2025-10-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,11,44.0,6.9,Working Professionals,0.44,Transition,Hyderabad
+2025-11-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,7,28.0,4.1,Students,0.28,Transition,Hyderabad
+2025-12-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,25,7,28.0,4.2,Students,0.28,Winter,Hyderabad
+2026-01-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,10,33.33,5.7,PG Residents,0.333,Winter,Hyderabad
+2026-02-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,15,50.0,4.5,Students,0.5,Winter,Hyderabad
+2026-03-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,29,96.67,5.5,PG Residents,0.967,Summer,Hyderabad
+2026-04-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,29,96.67,7.5,Families,0.967,Summer,Hyderabad
+2026-05-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,29,96.67,4.3,Working Professionals,0.967,Summer,Hyderabad
+2026-06-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,29,96.67,4.5,Families,0.967,Summer,Hyderabad
+2026-07-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,26,86.67,5.5,Working Professionals,0.867,Monsoon,Hyderabad
+2026-08-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,20,66.67,6.1,PG Residents,0.667,Monsoon,Hyderabad
+2026-09-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,19,63.33,7.4,Working Professionals,0.633,Monsoon,Hyderabad
+2026-10-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,16,53.33,4.4,Students,0.533,Transition,Hyderabad
+2026-11-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,11,36.67,5.2,Students,0.367,Transition,Hyderabad
+2026-12-01,APP0001,Air Conditioners,1.5 Ton Split Inverter AC,Daikin,30,10,33.33,5.6,Students,0.333,Winter,Hyderabad
+2024-01-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,5,29.41,6.7,Working Professionals,0.294,Winter,Hyderabad
+2024-02-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,7,41.18,5.0,Families,0.412,Winter,Hyderabad
+2024-03-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,12,70.59,6.7,Working Professionals,0.706,Summer,Hyderabad
+2024-04-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,16,94.12,5.7,Working Professionals,0.941,Summer,Hyderabad
+2024-05-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,16,94.12,7.1,Students,0.941,Summer,Hyderabad
+2024-06-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,15,88.24,4.8,Working Professionals,0.882,Summer,Hyderabad
+2024-07-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,10,58.82,5.7,Working Professionals,0.588,Monsoon,Hyderabad
+2024-08-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,9,52.94,5.9,Families,0.529,Monsoon,Hyderabad
+2024-09-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,7,41.18,5.7,Families,0.412,Monsoon,Hyderabad
+2024-10-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,6,35.29,7.1,PG Residents,0.353,Transition,Hyderabad
+2024-11-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,5,29.41,7.3,Families,0.294,Transition,Hyderabad
+2024-12-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,17,4,23.53,5.4,Students,0.235,Winter,Hyderabad
+2025-01-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,6,30.0,5.8,Working Professionals,0.3,Winter,Hyderabad
+2025-02-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,9,45.0,4.2,Working Professionals,0.45,Winter,Hyderabad
+2025-03-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,18,90.0,4.8,Families,0.9,Summer,Hyderabad
+2025-04-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,19,95.0,6.5,Working Professionals,0.95,Summer,Hyderabad
+2025-05-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,19,95.0,7.2,Students,0.95,Summer,Hyderabad
+2025-06-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,19,95.0,4.8,PG Residents,0.95,Summer,Hyderabad
+2025-07-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,14,70.0,4.5,PG Residents,0.7,Monsoon,Hyderabad
+2025-08-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,11,55.0,5.7,PG Residents,0.55,Monsoon,Hyderabad
+2025-09-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,10,50.0,4.3,PG Residents,0.5,Monsoon,Hyderabad
+2025-10-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,8,40.0,5.4,Working Professionals,0.4,Transition,Hyderabad
+2025-11-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,6,30.0,7.4,Working Professionals,0.3,Transition,Hyderabad
+2025-12-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,20,5,25.0,6.5,Working Professionals,0.25,Winter,Hyderabad
+2026-01-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,8,33.33,4.7,PG Residents,0.333,Winter,Hyderabad
+2026-02-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,12,50.0,4.6,PG Residents,0.5,Winter,Hyderabad
+2026-03-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,23,95.83,7.2,PG Residents,0.958,Summer,Hyderabad
+2026-04-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,23,95.83,7.0,Working Professionals,0.958,Summer,Hyderabad
+2026-05-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,23,95.83,7.5,Working Professionals,0.958,Summer,Hyderabad
+2026-06-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,23,95.83,7.2,Families,0.958,Summer,Hyderabad
+2026-07-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,19,79.17,5.7,Families,0.792,Monsoon,Hyderabad
+2026-08-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,18,75.0,7.2,Families,0.75,Monsoon,Hyderabad
+2026-09-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,15,62.5,7.4,Students,0.625,Monsoon,Hyderabad
+2026-10-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,13,54.17,6.7,Students,0.542,Transition,Hyderabad
+2026-11-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,9,37.5,7.4,PG Residents,0.375,Transition,Hyderabad
+2026-12-01,APP0002,Air Conditioners,1.0 Ton 5-Star Split AC,Voltas,24,7,29.17,5.0,Working Professionals,0.292,Winter,Hyderabad
+2024-01-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,3,23.08,5.9,Students,0.231,Winter,Hyderabad
+2024-02-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,5,38.46,6.0,Families,0.385,Winter,Hyderabad
+2024-03-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,9,69.23,5.8,Families,0.692,Summer,Hyderabad
+2024-04-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,12,92.31,4.2,Families,0.923,Summer,Hyderabad
+2024-05-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,12,92.31,7.3,Families,0.923,Summer,Hyderabad
+2024-06-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,12,92.31,4.1,Working Professionals,0.923,Summer,Hyderabad
+2024-07-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,8,61.54,6.0,Students,0.615,Monsoon,Hyderabad
+2024-08-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,7,53.85,4.7,Students,0.538,Monsoon,Hyderabad
+2024-09-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,6,46.15,5.4,Students,0.462,Monsoon,Hyderabad
+2024-10-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,5,38.46,7.3,Working Professionals,0.385,Transition,Hyderabad
+2024-11-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,3,23.08,6.2,Working Professionals,0.231,Transition,Hyderabad
+2024-12-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,13,3,23.08,4.7,Students,0.231,Winter,Hyderabad
+2025-01-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,4,26.67,5.2,Working Professionals,0.267,Winter,Hyderabad
+2025-02-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,7,46.67,5.3,Families,0.467,Winter,Hyderabad
+2025-03-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,13,86.67,5.9,Students,0.867,Summer,Hyderabad
+2025-04-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,14,93.33,7.5,Working Professionals,0.933,Summer,Hyderabad
+2025-05-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,14,93.33,5.9,Working Professionals,0.933,Summer,Hyderabad
+2025-06-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,14,93.33,4.5,Working Professionals,0.933,Summer,Hyderabad
+2025-07-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,11,73.33,6.6,Families,0.733,Monsoon,Hyderabad
+2025-08-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,8,53.33,6.1,Students,0.533,Monsoon,Hyderabad
+2025-09-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,7,46.67,6.2,Students,0.467,Monsoon,Hyderabad
+2025-10-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,6,40.0,4.9,Working Professionals,0.4,Transition,Hyderabad
+2025-11-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,4,26.67,5.5,Students,0.267,Transition,Hyderabad
+2025-12-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,15,4,26.67,5.2,Families,0.267,Winter,Hyderabad
+2026-01-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,7,38.89,4.9,PG Residents,0.389,Winter,Hyderabad
+2026-02-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,10,55.56,5.5,Working Professionals,0.556,Winter,Hyderabad
+2026-03-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,17,94.44,7.3,Families,0.944,Summer,Hyderabad
+2026-04-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,17,94.44,6.9,Families,0.944,Summer,Hyderabad
+2026-05-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,17,94.44,4.1,Students,0.944,Summer,Hyderabad
+2026-06-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,17,94.44,6.8,Working Professionals,0.944,Summer,Hyderabad
+2026-07-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,16,88.89,4.7,Families,0.889,Monsoon,Hyderabad
+2026-08-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,13,72.22,5.2,PG Residents,0.722,Monsoon,Hyderabad
+2026-09-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,12,66.67,6.6,Families,0.667,Monsoon,Hyderabad
+2026-10-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,10,55.56,7.4,Families,0.556,Transition,Hyderabad
+2026-11-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,7,38.89,4.1,Students,0.389,Transition,Hyderabad
+2026-12-01,APP0003,Air Conditioners,2.0 Ton Smart Inverter AC,LG,18,6,33.33,5.4,Families,0.333,Winter,Hyderabad
+2024-01-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,3,17.65,6.8,Working Professionals,0.176,Winter,Hyderabad
+2024-02-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,6,35.29,4.1,PG Residents,0.353,Winter,Hyderabad
+2024-03-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,12,70.59,6.9,PG Residents,0.706,Summer,Hyderabad
+2024-04-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,15,88.24,6.9,Families,0.882,Summer,Hyderabad
+2024-05-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,16,94.12,6.3,PG Residents,0.941,Summer,Hyderabad
+2024-06-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,12,70.59,7.0,Students,0.706,Summer,Hyderabad
+2024-07-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,6,35.29,5.8,Students,0.353,Monsoon,Hyderabad
+2024-08-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,5,29.41,4.4,Students,0.294,Monsoon,Hyderabad
+2024-09-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,4,23.53,7.4,Students,0.235,Monsoon,Hyderabad
+2024-10-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,3,17.65,6.1,Students,0.176,Transition,Hyderabad
+2024-11-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,3,17.65,5.1,Working Professionals,0.176,Transition,Hyderabad
+2024-12-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,17,3,17.65,6.0,Students,0.176,Winter,Hyderabad
+2025-01-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,4,20.0,5.5,Families,0.2,Winter,Hyderabad
+2025-02-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,9,45.0,4.2,Students,0.45,Winter,Hyderabad
+2025-03-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,17,85.0,6.3,Working Professionals,0.85,Summer,Hyderabad
+2025-04-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,19,95.0,5.1,Students,0.95,Summer,Hyderabad
+2025-05-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,19,95.0,5.1,Students,0.95,Summer,Hyderabad
+2025-06-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,17,85.0,4.7,PG Residents,0.85,Summer,Hyderabad
+2025-07-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,9,45.0,7.2,Students,0.45,Monsoon,Hyderabad
+2025-08-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,7,35.0,6.9,Students,0.35,Monsoon,Hyderabad
+2025-09-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,6,30.0,5.5,Students,0.3,Monsoon,Hyderabad
+2025-10-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,5,25.0,5.5,Families,0.25,Transition,Hyderabad
+2025-11-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,4,20.0,6.8,Families,0.2,Transition,Hyderabad
+2025-12-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,20,4,20.0,5.0,Students,0.2,Winter,Hyderabad
+2026-01-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,6,25.0,7.3,Families,0.25,Winter,Hyderabad
+2026-02-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,13,54.17,4.8,Families,0.542,Winter,Hyderabad
+2026-03-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,23,95.83,4.2,PG Residents,0.958,Summer,Hyderabad
+2026-04-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,23,95.83,6.7,PG Residents,0.958,Summer,Hyderabad
+2026-05-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,23,95.83,6.2,Families,0.958,Summer,Hyderabad
+2026-06-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,23,95.83,5.3,PG Residents,0.958,Summer,Hyderabad
+2026-07-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,12,50.0,6.3,Working Professionals,0.5,Monsoon,Hyderabad
+2026-08-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,10,41.67,7.0,Working Professionals,0.417,Monsoon,Hyderabad
+2026-09-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,8,33.33,4.8,PG Residents,0.333,Monsoon,Hyderabad
+2026-10-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,6,25.0,4.9,Working Professionals,0.25,Transition,Hyderabad
+2026-11-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,6,25.0,6.8,Students,0.25,Transition,Hyderabad
+2026-12-01,APP0004,Air Coolers,55L Desert Tower Air Cooler,Symphony,24,6,25.0,7.1,PG Residents,0.25,Winter,Hyderabad
+2024-01-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,3,23.08,5.9,Families,0.231,Winter,Hyderabad
+2024-02-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,5,38.46,5.7,Students,0.385,Winter,Hyderabad
+2024-03-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,10,76.92,6.9,Students,0.769,Summer,Hyderabad
+2024-04-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,12,92.31,5.8,Families,0.923,Summer,Hyderabad
+2024-05-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,12,92.31,4.3,Students,0.923,Summer,Hyderabad
+2024-06-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,9,69.23,5.2,Working Professionals,0.692,Summer,Hyderabad
+2024-07-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,5,38.46,4.8,Families,0.385,Monsoon,Hyderabad
+2024-08-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,4,30.77,4.2,PG Residents,0.308,Monsoon,Hyderabad
+2024-09-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,3,23.08,5.6,Working Professionals,0.231,Monsoon,Hyderabad
+2024-10-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,3,23.08,5.5,Working Professionals,0.231,Transition,Hyderabad
+2024-11-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,3,23.08,6.7,PG Residents,0.231,Transition,Hyderabad
+2024-12-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,13,3,23.08,7.3,Students,0.231,Winter,Hyderabad
+2025-01-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,4,26.67,7.0,PG Residents,0.267,Winter,Hyderabad
+2025-02-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,7,46.67,6.6,Families,0.467,Winter,Hyderabad
+2025-03-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,13,86.67,5.0,PG Residents,0.867,Summer,Hyderabad
+2025-04-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,14,93.33,5.2,PG Residents,0.933,Summer,Hyderabad
+2025-05-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,14,93.33,6.9,Families,0.933,Summer,Hyderabad
+2025-06-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,14,93.33,5.9,PG Residents,0.933,Summer,Hyderabad
+2025-07-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,7,46.67,6.3,Working Professionals,0.467,Monsoon,Hyderabad
+2025-08-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,5,33.33,4.5,PG Residents,0.333,Monsoon,Hyderabad
+2025-09-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,4,26.67,4.9,Students,0.267,Monsoon,Hyderabad
+2025-10-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,3,20.0,5.1,PG Residents,0.2,Transition,Hyderabad
+2025-11-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,3,20.0,7.3,PG Residents,0.2,Transition,Hyderabad
+2025-12-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,15,3,20.0,4.3,Working Professionals,0.2,Winter,Hyderabad
+2026-01-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,5,27.78,4.2,Students,0.278,Winter,Hyderabad
+2026-02-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,9,50.0,4.2,Working Professionals,0.5,Winter,Hyderabad
+2026-03-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,17,94.44,7.3,Families,0.944,Summer,Hyderabad
+2026-04-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,17,94.44,6.2,Families,0.944,Summer,Hyderabad
+2026-05-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,17,94.44,6.3,Families,0.944,Summer,Hyderabad
+2026-06-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,17,94.44,4.9,Students,0.944,Summer,Hyderabad
+2026-07-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,9,50.0,6.1,Working Professionals,0.5,Monsoon,Hyderabad
+2026-08-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,8,44.44,4.6,Students,0.444,Monsoon,Hyderabad
+2026-09-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,6,33.33,4.1,Students,0.333,Monsoon,Hyderabad
+2026-10-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,5,27.78,7.2,PG Residents,0.278,Transition,Hyderabad
+2026-11-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,4,22.22,6.5,Working Professionals,0.222,Transition,Hyderabad
+2026-12-01,APP0005,Air Coolers,70L Heavy Duty Desert Cooler,Bajaj,18,4,22.22,6.9,Families,0.222,Winter,Hyderabad
+2024-01-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,11,52.38,6.7,Working Professionals,0.524,Winter,Hyderabad
+2024-02-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,14,66.67,6.0,Working Professionals,0.667,Winter,Hyderabad
+2024-03-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,15,71.43,5.5,Students,0.714,Summer,Hyderabad
+2024-04-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,16,76.19,6.3,Working Professionals,0.762,Summer,Hyderabad
+2024-05-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,19,90.48,6.9,Working Professionals,0.905,Summer,Hyderabad
+2024-06-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,16,76.19,5.3,PG Residents,0.762,Summer,Hyderabad
+2024-07-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,14,66.67,5.5,Students,0.667,Monsoon,Hyderabad
+2024-08-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,12,57.14,7.2,PG Residents,0.571,Monsoon,Hyderabad
+2024-09-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,13,61.9,6.9,Students,0.619,Monsoon,Hyderabad
+2024-10-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,13,61.9,4.9,Working Professionals,0.619,Transition,Hyderabad
+2024-11-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,11,52.38,5.6,PG Residents,0.524,Transition,Hyderabad
+2024-12-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,21,11,52.38,6.3,Students,0.524,Winter,Hyderabad
+2025-01-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,15,60.0,7.0,Families,0.6,Winter,Hyderabad
+2025-02-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,19,76.0,5.2,Students,0.76,Winter,Hyderabad
+2025-03-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,22,88.0,7.1,Students,0.88,Summer,Hyderabad
+2025-04-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,24,96.0,5.8,Families,0.96,Summer,Hyderabad
+2025-05-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,24,96.0,6.5,PG Residents,0.96,Summer,Hyderabad
+2025-06-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,23,92.0,4.8,PG Residents,0.92,Summer,Hyderabad
+2025-07-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,19,76.0,5.7,Working Professionals,0.76,Monsoon,Hyderabad
+2025-08-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,16,64.0,4.8,Families,0.64,Monsoon,Hyderabad
+2025-09-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,17,68.0,6.0,PG Residents,0.68,Monsoon,Hyderabad
+2025-10-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,19,76.0,5.2,Students,0.76,Transition,Hyderabad
+2025-11-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,16,64.0,5.6,Students,0.64,Transition,Hyderabad
+2025-12-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,25,15,60.0,4.4,Families,0.6,Winter,Hyderabad
+2026-01-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,22,73.33,6.6,Families,0.733,Winter,Hyderabad
+2026-02-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,25,83.33,6.6,Students,0.833,Winter,Hyderabad
+2026-03-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,29,96.67,7.4,Students,0.967,Summer,Hyderabad
+2026-04-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,29,96.67,6.9,Students,0.967,Summer,Hyderabad
+2026-05-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,29,96.67,4.6,Working Professionals,0.967,Summer,Hyderabad
+2026-06-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,29,96.67,4.4,Working Professionals,0.967,Summer,Hyderabad
+2026-07-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,29,96.67,5.9,Families,0.967,Monsoon,Hyderabad
+2026-08-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,25,83.33,6.6,Working Professionals,0.833,Monsoon,Hyderabad
+2026-09-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,27,90.0,6.0,PG Residents,0.9,Monsoon,Hyderabad
+2026-10-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,27,90.0,5.2,Working Professionals,0.9,Transition,Hyderabad
+2026-11-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,22,73.33,7.0,Working Professionals,0.733,Transition,Hyderabad
+2026-12-01,APP0006,Refrigerators & Freezers,253L Double Door Inverter Refrigerator,Samsung,30,23,76.67,5.4,Working Professionals,0.767,Winter,Hyderabad
+2024-01-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,10,58.82,6.4,Families,0.588,Winter,Hyderabad
+2024-02-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,10,58.82,6.0,Students,0.588,Winter,Hyderabad
+2024-03-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,12,70.59,4.9,PG Residents,0.706,Summer,Hyderabad
+2024-04-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,15,88.24,6.8,Families,0.882,Summer,Hyderabad
+2024-05-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,15,88.24,5.3,PG Residents,0.882,Summer,Hyderabad
+2024-06-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,13,76.47,6.1,PG Residents,0.765,Summer,Hyderabad
+2024-07-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,11,64.71,6.2,Working Professionals,0.647,Monsoon,Hyderabad
+2024-08-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,11,64.71,4.7,Families,0.647,Monsoon,Hyderabad
+2024-09-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,10,58.82,4.3,Families,0.588,Monsoon,Hyderabad
+2024-10-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,10,58.82,4.3,Working Professionals,0.588,Transition,Hyderabad
+2024-11-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,9,52.94,6.4,PG Residents,0.529,Transition,Hyderabad
+2024-12-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,17,9,52.94,4.8,Students,0.529,Winter,Hyderabad
+2025-01-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,13,65.0,5.6,Families,0.65,Winter,Hyderabad
+2025-02-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,16,80.0,6.8,Families,0.8,Winter,Hyderabad
+2025-03-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,18,90.0,5.9,Families,0.9,Summer,Hyderabad
+2025-04-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,19,95.0,6.9,Working Professionals,0.95,Summer,Hyderabad
+2025-05-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,19,95.0,6.8,Students,0.95,Summer,Hyderabad
+2025-06-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,18,90.0,5.6,Students,0.9,Summer,Hyderabad
+2025-07-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,16,80.0,7.3,PG Residents,0.8,Monsoon,Hyderabad
+2025-08-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,14,70.0,6.1,PG Residents,0.7,Monsoon,Hyderabad
+2025-09-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,15,75.0,6.1,Working Professionals,0.75,Monsoon,Hyderabad
+2025-10-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,14,70.0,7.4,Working Professionals,0.7,Transition,Hyderabad
+2025-11-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,14,70.0,6.4,Students,0.7,Transition,Hyderabad
+2025-12-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,20,12,60.0,6.7,Families,0.6,Winter,Hyderabad
+2026-01-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,18,75.0,6.3,Students,0.75,Winter,Hyderabad
+2026-02-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,20,83.33,6.0,PG Residents,0.833,Winter,Hyderabad
+2026-03-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,23,95.83,5.6,PG Residents,0.958,Summer,Hyderabad
+2026-04-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,23,95.83,6.3,Families,0.958,Summer,Hyderabad
+2026-05-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,23,95.83,6.4,Students,0.958,Summer,Hyderabad
+2026-06-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,23,95.83,5.4,Working Professionals,0.958,Summer,Hyderabad
+2026-07-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,21,87.5,5.1,Students,0.875,Monsoon,Hyderabad
+2026-08-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,18,75.0,6.7,Working Professionals,0.75,Monsoon,Hyderabad
+2026-09-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,21,87.5,5.9,PG Residents,0.875,Monsoon,Hyderabad
+2026-10-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,20,83.33,5.8,PG Residents,0.833,Transition,Hyderabad
+2026-11-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,19,79.17,6.7,Families,0.792,Transition,Hyderabad
+2026-12-01,APP0007,Refrigerators & Freezers,190L Single Door Refrigerator,Whirlpool,24,17,70.83,4.5,Students,0.708,Winter,Hyderabad
+2024-01-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,7,53.85,6.4,Working Professionals,0.538,Winter,Hyderabad
+2024-02-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,8,61.54,6.2,Families,0.615,Winter,Hyderabad
+2024-03-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,10,76.92,5.1,Working Professionals,0.769,Summer,Hyderabad
+2024-04-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,11,84.62,4.3,Working Professionals,0.846,Summer,Hyderabad
+2024-05-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,11,84.62,4.4,Families,0.846,Summer,Hyderabad
+2024-06-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,10,76.92,6.5,Students,0.769,Summer,Hyderabad
+2024-07-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,8,61.54,5.7,PG Residents,0.615,Monsoon,Hyderabad
+2024-08-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,7,53.85,5.9,PG Residents,0.538,Monsoon,Hyderabad
+2024-09-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,8,61.54,6.1,Families,0.615,Monsoon,Hyderabad
+2024-10-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,9,69.23,5.0,PG Residents,0.692,Transition,Hyderabad
+2024-11-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,7,53.85,6.8,Students,0.538,Transition,Hyderabad
+2024-12-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,13,7,53.85,5.0,Students,0.538,Winter,Hyderabad
+2025-01-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,10,66.67,6.0,PG Residents,0.667,Winter,Hyderabad
+2025-02-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,12,80.0,5.6,PG Residents,0.8,Winter,Hyderabad
+2025-03-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,13,86.67,5.9,PG Residents,0.867,Summer,Hyderabad
+2025-04-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,14,93.33,5.1,Families,0.933,Summer,Hyderabad
+2025-05-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,14,93.33,4.8,PG Residents,0.933,Summer,Hyderabad
+2025-06-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,13,86.67,6.7,Working Professionals,0.867,Summer,Hyderabad
+2025-07-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,11,73.33,5.7,PG Residents,0.733,Monsoon,Hyderabad
+2025-08-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,10,66.67,6.3,Families,0.667,Monsoon,Hyderabad
+2025-09-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,11,73.33,4.1,Students,0.733,Monsoon,Hyderabad
+2025-10-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,12,80.0,7.1,PG Residents,0.8,Transition,Hyderabad
+2025-11-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,9,60.0,7.2,Working Professionals,0.6,Transition,Hyderabad
+2025-12-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,15,10,66.67,5.4,Families,0.667,Winter,Hyderabad
+2026-01-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,13,72.22,6.7,Students,0.722,Winter,Hyderabad
+2026-02-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,16,88.89,6.4,Working Professionals,0.889,Winter,Hyderabad
+2026-03-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,17,94.44,7.0,PG Residents,0.944,Summer,Hyderabad
+2026-04-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,17,94.44,6.2,PG Residents,0.944,Summer,Hyderabad
+2026-05-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,17,94.44,4.1,Working Professionals,0.944,Summer,Hyderabad
+2026-06-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,17,94.44,6.4,Students,0.944,Summer,Hyderabad
+2026-07-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,17,94.44,6.6,PG Residents,0.944,Monsoon,Hyderabad
+2026-08-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,16,88.89,6.7,Working Professionals,0.889,Monsoon,Hyderabad
+2026-09-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,15,83.33,6.4,Working Professionals,0.833,Monsoon,Hyderabad
+2026-10-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,15,83.33,6.8,Students,0.833,Transition,Hyderabad
+2026-11-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,13,72.22,5.5,Families,0.722,Transition,Hyderabad
+2026-12-01,APP0008,Refrigerators & Freezers,340L Frost Free Refrigerator,LG,18,13,72.22,6.0,Families,0.722,Winter,Hyderabad
+2024-01-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,10,52.63,4.3,PG Residents,0.526,Winter,Hyderabad
+2024-02-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,11,57.89,4.8,Families,0.579,Winter,Hyderabad
+2024-03-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,11,57.89,6.2,PG Residents,0.579,Summer,Hyderabad
+2024-04-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,11,57.89,4.0,PG Residents,0.579,Summer,Hyderabad
+2024-05-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,13,68.42,6.4,Families,0.684,Summer,Hyderabad
+2024-06-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,14,73.68,7.3,Students,0.737,Summer,Hyderabad
+2024-07-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,16,84.21,5.5,Students,0.842,Monsoon,Hyderabad
+2024-08-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,15,78.95,5.1,PG Residents,0.789,Monsoon,Hyderabad
+2024-09-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,15,78.95,4.4,PG Residents,0.789,Monsoon,Hyderabad
+2024-10-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,12,63.16,6.0,Students,0.632,Transition,Hyderabad
+2024-11-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,10,52.63,6.9,PG Residents,0.526,Transition,Hyderabad
+2024-12-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,19,10,52.63,6.0,Working Professionals,0.526,Winter,Hyderabad
+2025-01-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,16,72.73,6.6,Students,0.727,Winter,Hyderabad
+2025-02-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,15,68.18,4.8,Students,0.682,Winter,Hyderabad
+2025-03-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,15,68.18,4.7,Students,0.682,Summer,Hyderabad
+2025-04-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,17,77.27,6.5,Families,0.773,Summer,Hyderabad
+2025-05-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,17,77.27,7.2,Working Professionals,0.773,Summer,Hyderabad
+2025-06-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,19,86.36,5.5,Students,0.864,Summer,Hyderabad
+2025-07-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,21,95.45,4.3,Students,0.955,Monsoon,Hyderabad
+2025-08-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,21,95.45,5.5,Families,0.955,Monsoon,Hyderabad
+2025-09-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,18,81.82,5.9,Students,0.818,Monsoon,Hyderabad
+2025-10-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,17,77.27,7.2,Families,0.773,Transition,Hyderabad
+2025-11-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,15,68.18,6.9,PG Residents,0.682,Transition,Hyderabad
+2025-12-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,22,16,72.73,5.0,Students,0.727,Winter,Hyderabad
+2026-01-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,21,80.77,5.6,Working Professionals,0.808,Winter,Hyderabad
+2026-02-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,19,73.08,7.4,PG Residents,0.731,Winter,Hyderabad
+2026-03-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,23,88.46,6.8,Students,0.885,Summer,Hyderabad
+2026-04-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,21,80.77,5.4,Students,0.808,Summer,Hyderabad
+2026-05-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,24,92.31,5.6,Students,0.923,Summer,Hyderabad
+2026-06-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,25,96.15,6.9,Students,0.962,Summer,Hyderabad
+2026-07-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,25,96.15,4.8,Working Professionals,0.962,Monsoon,Hyderabad
+2026-08-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,25,96.15,7.3,Students,0.962,Monsoon,Hyderabad
+2026-09-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,25,96.15,4.8,Working Professionals,0.962,Monsoon,Hyderabad
+2026-10-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,24,92.31,5.6,Students,0.923,Transition,Hyderabad
+2026-11-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,22,84.62,4.4,Working Professionals,0.846,Transition,Hyderabad
+2026-12-01,APP0009,Washing Machines & Dryers,7kg Smart Inverter Front Load,LG,26,22,84.62,5.1,PG Residents,0.846,Winter,Hyderabad
+2024-01-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,11,52.38,4.8,Families,0.524,Winter,Hyderabad
+2024-02-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,12,57.14,5.3,PG Residents,0.571,Winter,Hyderabad
+2024-03-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,13,61.9,6.5,PG Residents,0.619,Summer,Hyderabad
+2024-04-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,13,61.9,6.9,PG Residents,0.619,Summer,Hyderabad
+2024-05-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,15,71.43,5.0,Students,0.714,Summer,Hyderabad
+2024-06-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,15,71.43,5.6,Families,0.714,Summer,Hyderabad
+2024-07-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,19,90.48,4.3,Students,0.905,Monsoon,Hyderabad
+2024-08-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,17,80.95,7.4,Students,0.81,Monsoon,Hyderabad
+2024-09-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,14,66.67,5.0,Working Professionals,0.667,Monsoon,Hyderabad
+2024-10-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,15,71.43,6.9,Working Professionals,0.714,Transition,Hyderabad
+2024-11-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,13,61.9,6.2,Working Professionals,0.619,Transition,Hyderabad
+2024-12-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,21,11,52.38,5.2,Families,0.524,Winter,Hyderabad
+2025-01-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,17,68.0,4.7,Families,0.68,Winter,Hyderabad
+2025-02-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,17,68.0,6.8,Families,0.68,Winter,Hyderabad
+2025-03-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,17,68.0,4.5,Working Professionals,0.68,Summer,Hyderabad
+2025-04-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,18,72.0,7.4,Families,0.72,Summer,Hyderabad
+2025-05-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,19,76.0,6.8,Working Professionals,0.76,Summer,Hyderabad
+2025-06-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,23,92.0,4.1,Working Professionals,0.92,Summer,Hyderabad
+2025-07-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,24,96.0,6.8,Students,0.96,Monsoon,Hyderabad
+2025-08-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,22,88.0,4.9,Families,0.88,Monsoon,Hyderabad
+2025-09-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,22,88.0,5.8,Working Professionals,0.88,Monsoon,Hyderabad
+2025-10-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,19,76.0,6.7,Working Professionals,0.76,Transition,Hyderabad
+2025-11-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,17,68.0,4.8,Working Professionals,0.68,Transition,Hyderabad
+2025-12-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,25,17,68.0,7.2,Students,0.68,Winter,Hyderabad
+2026-01-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,23,76.67,7.4,Working Professionals,0.767,Winter,Hyderabad
+2026-02-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,25,83.33,7.0,PG Residents,0.833,Winter,Hyderabad
+2026-03-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,25,83.33,5.7,PG Residents,0.833,Summer,Hyderabad
+2026-04-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,24,80.0,4.3,Families,0.8,Summer,Hyderabad
+2026-05-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,25,83.33,5.0,Students,0.833,Summer,Hyderabad
+2026-06-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,29,96.67,6.1,Students,0.967,Summer,Hyderabad
+2026-07-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,29,96.67,6.1,Working Professionals,0.967,Monsoon,Hyderabad
+2026-08-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,29,96.67,4.4,Families,0.967,Monsoon,Hyderabad
+2026-09-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,29,96.67,7.1,PG Residents,0.967,Monsoon,Hyderabad
+2026-10-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,26,86.67,5.6,PG Residents,0.867,Transition,Hyderabad
+2026-11-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,26,86.67,5.1,Students,0.867,Transition,Hyderabad
+2026-12-01,APP0010,Washing Machines & Dryers,6.5kg Top Load Fully Automatic,Samsung,30,24,80.0,5.3,Families,0.8,Winter,Hyderabad
+2024-01-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,6,60.0,5.7,Working Professionals,0.6,Winter,Hyderabad
+2024-02-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,6,60.0,4.3,Working Professionals,0.6,Winter,Hyderabad
+2024-03-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,6,60.0,5.3,Families,0.6,Summer,Hyderabad
+2024-04-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,6,60.0,6.1,Students,0.6,Summer,Hyderabad
+2024-05-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,7,70.0,5.4,PG Residents,0.7,Summer,Hyderabad
+2024-06-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,8,80.0,6.5,Students,0.8,Summer,Hyderabad
+2024-07-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,9,90.0,5.2,Families,0.9,Monsoon,Hyderabad
+2024-08-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,8,80.0,5.7,Working Professionals,0.8,Monsoon,Hyderabad
+2024-09-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,7,70.0,5.9,Working Professionals,0.7,Monsoon,Hyderabad
+2024-10-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,7,70.0,6.0,PG Residents,0.7,Transition,Hyderabad
+2024-11-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,6,60.0,7.4,Working Professionals,0.6,Transition,Hyderabad
+2024-12-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,10,6,60.0,6.3,Students,0.6,Winter,Hyderabad
+2025-01-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,7,58.33,5.0,Students,0.583,Winter,Hyderabad
+2025-02-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,9,75.0,5.2,Families,0.75,Winter,Hyderabad
+2025-03-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,9,75.0,6.0,PG Residents,0.75,Summer,Hyderabad
+2025-04-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,8,66.67,6.6,Working Professionals,0.667,Summer,Hyderabad
+2025-05-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,9,75.0,5.9,PG Residents,0.75,Summer,Hyderabad
+2025-06-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,11,91.67,5.2,Students,0.917,Summer,Hyderabad
+2025-07-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,11,91.67,5.1,Working Professionals,0.917,Monsoon,Hyderabad
+2025-08-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,11,91.67,4.5,Working Professionals,0.917,Monsoon,Hyderabad
+2025-09-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,11,91.67,5.0,PG Residents,0.917,Monsoon,Hyderabad
+2025-10-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,9,75.0,5.5,Students,0.75,Transition,Hyderabad
+2025-11-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,8,66.67,5.8,Students,0.667,Transition,Hyderabad
+2025-12-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,12,8,66.67,5.0,PG Residents,0.667,Winter,Hyderabad
+2026-01-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,11,78.57,5.1,Families,0.786,Winter,Hyderabad
+2026-02-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,11,78.57,6.1,Working Professionals,0.786,Winter,Hyderabad
+2026-03-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,11,78.57,7.3,Families,0.786,Summer,Hyderabad
+2026-04-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,13,92.86,5.0,Working Professionals,0.929,Summer,Hyderabad
+2026-05-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,12,85.71,6.6,Families,0.857,Summer,Hyderabad
+2026-06-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,13,92.86,5.9,Families,0.929,Summer,Hyderabad
+2026-07-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,13,92.86,6.9,Students,0.929,Monsoon,Hyderabad
+2026-08-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,13,92.86,7.0,Working Professionals,0.929,Monsoon,Hyderabad
+2026-09-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,13,92.86,5.6,Working Professionals,0.929,Monsoon,Hyderabad
+2026-10-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,13,92.86,6.0,PG Residents,0.929,Transition,Hyderabad
+2026-11-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,12,85.71,5.5,Working Professionals,0.857,Transition,Hyderabad
+2026-12-01,APP0011,Washing Machines & Dryers,8kg Heat Pump Dryer,Bosch,14,11,78.57,7.4,Families,0.786,Winter,Hyderabad
+2024-01-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,10,58.82,6.2,Students,0.588,Winter,Hyderabad
+2024-02-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,9,52.94,7.0,Families,0.529,Winter,Hyderabad
+2024-03-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,11,64.71,5.4,Working Professionals,0.647,Summer,Hyderabad
+2024-04-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,11,64.71,5.1,Students,0.647,Summer,Hyderabad
+2024-05-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,12,70.59,6.7,Working Professionals,0.706,Summer,Hyderabad
+2024-06-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,13,76.47,4.4,Families,0.765,Summer,Hyderabad
+2024-07-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,14,82.35,5.2,Families,0.824,Monsoon,Hyderabad
+2024-08-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,12,70.59,4.5,Families,0.706,Monsoon,Hyderabad
+2024-09-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,11,64.71,4.5,Working Professionals,0.647,Monsoon,Hyderabad
+2024-10-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,10,58.82,6.7,PG Residents,0.588,Transition,Hyderabad
+2024-11-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,9,52.94,6.0,PG Residents,0.529,Transition,Hyderabad
+2024-12-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,17,9,52.94,7.1,Students,0.529,Winter,Hyderabad
+2025-01-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,14,70.0,6.2,Families,0.7,Winter,Hyderabad
+2025-02-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,13,65.0,5.6,Students,0.65,Winter,Hyderabad
+2025-03-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,16,80.0,6.1,Students,0.8,Summer,Hyderabad
+2025-04-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,16,80.0,5.1,PG Residents,0.8,Summer,Hyderabad
+2025-05-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,16,80.0,5.3,Students,0.8,Summer,Hyderabad
+2025-06-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,17,85.0,7.0,Working Professionals,0.85,Summer,Hyderabad
+2025-07-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,19,95.0,5.8,PG Residents,0.95,Monsoon,Hyderabad
+2025-08-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,18,90.0,7.3,Working Professionals,0.9,Monsoon,Hyderabad
+2025-09-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,15,75.0,6.8,Families,0.75,Monsoon,Hyderabad
+2025-10-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,14,70.0,5.7,Families,0.7,Transition,Hyderabad
+2025-11-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,14,70.0,5.6,Students,0.7,Transition,Hyderabad
+2025-12-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,20,13,65.0,4.3,Families,0.65,Winter,Hyderabad
+2026-01-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,17,70.83,6.5,PG Residents,0.708,Winter,Hyderabad
+2026-02-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,19,79.17,6.1,Students,0.792,Winter,Hyderabad
+2026-03-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,21,87.5,5.0,PG Residents,0.875,Summer,Hyderabad
+2026-04-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,23,95.83,6.4,Working Professionals,0.958,Summer,Hyderabad
+2026-05-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,23,95.83,6.3,Working Professionals,0.958,Summer,Hyderabad
+2026-06-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,23,95.83,6.0,PG Residents,0.958,Summer,Hyderabad
+2026-07-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,23,95.83,6.5,Families,0.958,Monsoon,Hyderabad
+2026-08-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,23,95.83,6.0,Families,0.958,Monsoon,Hyderabad
+2026-09-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,23,95.83,5.1,PG Residents,0.958,Monsoon,Hyderabad
+2026-10-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,19,79.17,6.5,Working Professionals,0.792,Transition,Hyderabad
+2026-11-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,18,75.0,5.3,Students,0.75,Transition,Hyderabad
+2026-12-01,APP0012,Water Purifiers & Dispensers,Mineral RO+UV+UF Water Purifier,Kent,24,18,75.0,6.3,Working Professionals,0.75,Winter,Hyderabad
+2024-01-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,8,53.33,5.5,Students,0.533,Winter,Hyderabad
+2024-02-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,8,53.33,5.1,Families,0.533,Winter,Hyderabad
+2024-03-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,9,60.0,6.7,Families,0.6,Summer,Hyderabad
+2024-04-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,10,66.67,4.5,Working Professionals,0.667,Summer,Hyderabad
+2024-05-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,10,66.67,6.8,Working Professionals,0.667,Summer,Hyderabad
+2024-06-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,12,80.0,7.1,Families,0.8,Summer,Hyderabad
+2024-07-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,12,80.0,4.5,Families,0.8,Monsoon,Hyderabad
+2024-08-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,12,80.0,6.7,Families,0.8,Monsoon,Hyderabad
+2024-09-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,10,66.67,4.2,Students,0.667,Monsoon,Hyderabad
+2024-10-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,9,60.0,4.8,PG Residents,0.6,Transition,Hyderabad
+2024-11-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,8,53.33,6.6,PG Residents,0.533,Transition,Hyderabad
+2024-12-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,15,7,46.67,4.8,PG Residents,0.467,Winter,Hyderabad
+2025-01-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,12,66.67,4.7,PG Residents,0.667,Winter,Hyderabad
+2025-02-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,12,66.67,5.0,PG Residents,0.667,Winter,Hyderabad
+2025-03-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,13,72.22,5.5,Families,0.722,Summer,Hyderabad
+2025-04-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,15,83.33,6.8,Families,0.833,Summer,Hyderabad
+2025-05-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,16,88.89,4.2,PG Residents,0.889,Summer,Hyderabad
+2025-06-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,17,94.44,5.9,Working Professionals,0.944,Summer,Hyderabad
+2025-07-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,17,94.44,5.8,Working Professionals,0.944,Monsoon,Hyderabad
+2025-08-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,15,83.33,6.7,Students,0.833,Monsoon,Hyderabad
+2025-09-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,14,77.78,5.8,PG Residents,0.778,Monsoon,Hyderabad
+2025-10-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,12,66.67,7.2,PG Residents,0.667,Transition,Hyderabad
+2025-11-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,12,66.67,7.3,PG Residents,0.667,Transition,Hyderabad
+2025-12-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,18,10,55.56,5.8,Families,0.556,Winter,Hyderabad
+2026-01-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,16,76.19,4.3,Families,0.762,Winter,Hyderabad
+2026-02-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,16,76.19,7.3,Students,0.762,Winter,Hyderabad
+2026-03-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,19,90.48,4.5,Students,0.905,Summer,Hyderabad
+2026-04-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,20,95.24,5.7,Families,0.952,Summer,Hyderabad
+2026-05-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,20,95.24,5.6,Working Professionals,0.952,Summer,Hyderabad
+2026-06-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,20,95.24,4.1,Families,0.952,Summer,Hyderabad
+2026-07-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,20,95.24,5.9,PG Residents,0.952,Monsoon,Hyderabad
+2026-08-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,20,95.24,5.0,Students,0.952,Monsoon,Hyderabad
+2026-09-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,18,85.71,4.8,PG Residents,0.857,Monsoon,Hyderabad
+2026-10-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,16,76.19,6.9,PG Residents,0.762,Transition,Hyderabad
+2026-11-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,16,76.19,4.1,Families,0.762,Transition,Hyderabad
+2026-12-01,APP0013,Water Purifiers & Dispensers,Active Copper RO Purifier,Aquaguard,21,16,76.19,5.0,Working Professionals,0.762,Winter,Hyderabad
+2024-01-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,13,76.47,4.8,PG Residents,0.765,Winter,Hyderabad
+2024-02-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,10,58.82,6.3,Students,0.588,Winter,Hyderabad
+2024-03-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,11,64.71,5.8,Working Professionals,0.647,Summer,Hyderabad
+2024-04-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,13,76.47,5.6,PG Residents,0.765,Summer,Hyderabad
+2024-05-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,15,88.24,4.9,Working Professionals,0.882,Summer,Hyderabad
+2024-06-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,11,64.71,4.2,Families,0.647,Summer,Hyderabad
+2024-07-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,11,64.71,6.2,Students,0.647,Monsoon,Hyderabad
+2024-08-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,11,64.71,5.2,Students,0.647,Monsoon,Hyderabad
+2024-09-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,14,82.35,4.6,PG Residents,0.824,Monsoon,Hyderabad
+2024-10-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,16,94.12,5.7,Families,0.941,Transition,Hyderabad
+2024-11-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,16,94.12,4.2,PG Residents,0.941,Transition,Hyderabad
+2024-12-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,17,13,76.47,4.7,Families,0.765,Winter,Hyderabad
+2025-01-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,18,90.0,5.1,Students,0.9,Winter,Hyderabad
+2025-02-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,15,75.0,7.5,PG Residents,0.75,Winter,Hyderabad
+2025-03-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,15,75.0,6.6,Families,0.75,Summer,Hyderabad
+2025-04-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,18,90.0,7.0,Working Professionals,0.9,Summer,Hyderabad
+2025-05-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,19,95.0,5.2,Working Professionals,0.95,Summer,Hyderabad
+2025-06-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,16,80.0,5.5,PG Residents,0.8,Summer,Hyderabad
+2025-07-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,16,80.0,7.1,PG Residents,0.8,Monsoon,Hyderabad
+2025-08-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,15,75.0,4.7,PG Residents,0.75,Monsoon,Hyderabad
+2025-09-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,17,85.0,6.8,Students,0.85,Monsoon,Hyderabad
+2025-10-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,19,95.0,6.5,Working Professionals,0.95,Transition,Hyderabad
+2025-11-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,19,95.0,7.5,Families,0.95,Transition,Hyderabad
+2025-12-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,20,19,95.0,5.1,Working Professionals,0.95,Winter,Hyderabad
+2026-01-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,5.0,PG Residents,0.958,Winter,Hyderabad
+2026-02-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,22,91.67,5.5,PG Residents,0.917,Winter,Hyderabad
+2026-03-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,22,91.67,4.1,Students,0.917,Summer,Hyderabad
+2026-04-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,5.5,Working Professionals,0.958,Summer,Hyderabad
+2026-05-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,6.2,Students,0.958,Summer,Hyderabad
+2026-06-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,22,91.67,6.6,Families,0.917,Summer,Hyderabad
+2026-07-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,4.5,PG Residents,0.958,Monsoon,Hyderabad
+2026-08-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,21,87.5,4.2,Students,0.875,Monsoon,Hyderabad
+2026-09-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,7.3,Working Professionals,0.958,Monsoon,Hyderabad
+2026-10-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,6.4,Students,0.958,Transition,Hyderabad
+2026-11-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,6.7,Families,0.958,Transition,Hyderabad
+2026-12-01,APP0014,Televisions & Smart TVs,43-inch 4K Google Smart TV,Sony,24,23,95.83,5.4,Students,0.958,Winter,Hyderabad
+2024-01-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,10,71.43,4.4,Families,0.714,Winter,Hyderabad
+2024-02-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,9,64.29,5.4,Working Professionals,0.643,Winter,Hyderabad
+2024-03-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,9,64.29,4.9,PG Residents,0.643,Summer,Hyderabad
+2024-04-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,11,78.57,6.1,PG Residents,0.786,Summer,Hyderabad
+2024-05-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,11,78.57,4.5,Working Professionals,0.786,Summer,Hyderabad
+2024-06-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,9,64.29,7.1,PG Residents,0.643,Summer,Hyderabad
+2024-07-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,10,71.43,6.8,Students,0.714,Monsoon,Hyderabad
+2024-08-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,10,71.43,6.5,Students,0.714,Monsoon,Hyderabad
+2024-09-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,11,78.57,7.0,Families,0.786,Monsoon,Hyderabad
+2024-10-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,13,92.86,5.8,Working Professionals,0.929,Transition,Hyderabad
+2024-11-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,13,92.86,6.8,Families,0.929,Transition,Hyderabad
+2024-12-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,14,12,85.71,4.1,Students,0.857,Winter,Hyderabad
+2025-01-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,14,87.5,7.4,Families,0.875,Winter,Hyderabad
+2025-02-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,12,75.0,4.3,Students,0.75,Winter,Hyderabad
+2025-03-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,12,75.0,6.5,PG Residents,0.75,Summer,Hyderabad
+2025-04-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,15,93.75,6.7,Working Professionals,0.938,Summer,Hyderabad
+2025-05-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,14,87.5,5.1,Working Professionals,0.875,Summer,Hyderabad
+2025-06-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,12,75.0,6.4,Students,0.75,Summer,Hyderabad
+2025-07-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,11,68.75,6.9,Families,0.688,Monsoon,Hyderabad
+2025-08-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,13,81.25,4.5,Working Professionals,0.812,Monsoon,Hyderabad
+2025-09-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,15,93.75,5.8,Students,0.938,Monsoon,Hyderabad
+2025-10-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,15,93.75,5.1,Families,0.938,Transition,Hyderabad
+2025-11-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,15,93.75,7.3,Students,0.938,Transition,Hyderabad
+2025-12-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,16,15,93.75,4.9,Students,0.938,Winter,Hyderabad
+2026-01-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,5.1,Working Professionals,0.947,Winter,Hyderabad
+2026-02-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,17,89.47,4.6,Families,0.895,Winter,Hyderabad
+2026-03-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,17,89.47,6.2,Students,0.895,Summer,Hyderabad
+2026-04-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,6.0,Working Professionals,0.947,Summer,Hyderabad
+2026-05-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,7.3,Students,0.947,Summer,Hyderabad
+2026-06-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,6.7,PG Residents,0.947,Summer,Hyderabad
+2026-07-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,17,89.47,4.1,Students,0.895,Monsoon,Hyderabad
+2026-08-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,5.1,Families,0.947,Monsoon,Hyderabad
+2026-09-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,6.4,Students,0.947,Monsoon,Hyderabad
+2026-10-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,6.4,Families,0.947,Transition,Hyderabad
+2026-11-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,5.7,Families,0.947,Transition,Hyderabad
+2026-12-01,APP0015,Televisions & Smart TVs,55-inch QLED 4K Smart TV,Samsung,19,18,94.74,4.5,Students,0.947,Winter,Hyderabad
+2024-01-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,11,73.33,7.0,PG Residents,0.733,Winter,Hyderabad
+2024-02-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,9,60.0,5.3,Working Professionals,0.6,Winter,Hyderabad
+2024-03-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,10,66.67,5.6,Students,0.667,Summer,Hyderabad
+2024-04-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,12,80.0,4.5,Working Professionals,0.8,Summer,Hyderabad
+2024-05-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,12,80.0,5.3,PG Residents,0.8,Summer,Hyderabad
+2024-06-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,10,66.67,7.0,Families,0.667,Summer,Hyderabad
+2024-07-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,10,66.67,7.3,Students,0.667,Monsoon,Hyderabad
+2024-08-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,9,60.0,4.6,PG Residents,0.6,Monsoon,Hyderabad
+2024-09-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,11,73.33,5.1,Working Professionals,0.733,Monsoon,Hyderabad
+2024-10-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,13,86.67,5.4,PG Residents,0.867,Transition,Hyderabad
+2024-11-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,14,93.33,4.8,Students,0.933,Transition,Hyderabad
+2024-12-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,15,12,80.0,5.0,PG Residents,0.8,Winter,Hyderabad
+2025-01-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,15,83.33,4.0,Working Professionals,0.833,Winter,Hyderabad
+2025-02-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,13,72.22,7.1,Students,0.722,Winter,Hyderabad
+2025-03-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,15,83.33,5.3,PG Residents,0.833,Summer,Hyderabad
+2025-04-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,15,83.33,6.0,Students,0.833,Summer,Hyderabad
+2025-05-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,17,94.44,4.3,PG Residents,0.944,Summer,Hyderabad
+2025-06-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,15,83.33,5.0,Working Professionals,0.833,Summer,Hyderabad
+2025-07-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,13,72.22,4.3,Students,0.722,Monsoon,Hyderabad
+2025-08-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,15,83.33,5.2,Students,0.833,Monsoon,Hyderabad
+2025-09-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,17,94.44,4.7,PG Residents,0.944,Monsoon,Hyderabad
+2025-10-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,17,94.44,4.2,Families,0.944,Transition,Hyderabad
+2025-11-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,17,94.44,6.8,PG Residents,0.944,Transition,Hyderabad
+2025-12-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,18,17,94.44,7.1,Families,0.944,Winter,Hyderabad
+2026-01-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,6.1,Families,0.952,Winter,Hyderabad
+2026-02-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,18,85.71,6.2,Students,0.857,Winter,Hyderabad
+2026-03-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,5.8,PG Residents,0.952,Summer,Hyderabad
+2026-04-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,5.0,Working Professionals,0.952,Summer,Hyderabad
+2026-05-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,6.4,PG Residents,0.952,Summer,Hyderabad
+2026-06-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,6.8,Working Professionals,0.952,Summer,Hyderabad
+2026-07-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,19,90.48,4.9,Families,0.905,Monsoon,Hyderabad
+2026-08-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,6.0,Families,0.952,Monsoon,Hyderabad
+2026-09-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,6.5,PG Residents,0.952,Monsoon,Hyderabad
+2026-10-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,6.4,Working Professionals,0.952,Transition,Hyderabad
+2026-11-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,6.5,Families,0.952,Transition,Hyderabad
+2026-12-01,APP0016,Televisions & Smart TVs,32-inch HD LED TV,OnePlus,21,20,95.24,5.1,Families,0.952,Winter,Hyderabad
+2024-01-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,9,64.29,4.7,PG Residents,0.643,Winter,Hyderabad
+2024-02-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,8,57.14,6.6,Working Professionals,0.571,Winter,Hyderabad
+2024-03-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,8,57.14,5.8,Students,0.571,Summer,Hyderabad
+2024-04-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,8,57.14,5.7,PG Residents,0.571,Summer,Hyderabad
+2024-05-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,7,50.0,4.6,Students,0.5,Summer,Hyderabad
+2024-06-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,7,50.0,6.4,Students,0.5,Summer,Hyderabad
+2024-07-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,8,57.14,4.7,Families,0.571,Monsoon,Hyderabad
+2024-08-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,7,50.0,5.0,Students,0.5,Monsoon,Hyderabad
+2024-09-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,9,64.29,6.5,PG Residents,0.643,Monsoon,Hyderabad
+2024-10-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,10,71.43,5.2,Students,0.714,Transition,Hyderabad
+2024-11-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,10,71.43,6.0,PG Residents,0.714,Transition,Hyderabad
+2024-12-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,14,10,71.43,5.4,Students,0.714,Winter,Hyderabad
+2025-01-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,13,81.25,6.8,Students,0.812,Winter,Hyderabad
+2025-02-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,10,62.5,7.3,Working Professionals,0.625,Winter,Hyderabad
+2025-03-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,10,62.5,5.5,Students,0.625,Summer,Hyderabad
+2025-04-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,10,62.5,4.7,Students,0.625,Summer,Hyderabad
+2025-05-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,10,62.5,6.4,Families,0.625,Summer,Hyderabad
+2025-06-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,9,56.25,6.6,Families,0.562,Summer,Hyderabad
+2025-07-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,10,62.5,6.3,Families,0.625,Monsoon,Hyderabad
+2025-08-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,11,68.75,4.2,PG Residents,0.688,Monsoon,Hyderabad
+2025-09-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,11,68.75,5.7,Families,0.688,Monsoon,Hyderabad
+2025-10-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,12,75.0,5.9,Families,0.75,Transition,Hyderabad
+2025-11-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,13,81.25,7.3,PG Residents,0.812,Transition,Hyderabad
+2025-12-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,16,13,81.25,4.7,Students,0.812,Winter,Hyderabad
+2026-01-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,16,84.21,6.3,Working Professionals,0.842,Winter,Hyderabad
+2026-02-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,15,78.95,4.8,Working Professionals,0.789,Winter,Hyderabad
+2026-03-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,15,78.95,4.6,Families,0.789,Summer,Hyderabad
+2026-04-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,14,73.68,4.1,PG Residents,0.737,Summer,Hyderabad
+2026-05-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,14,73.68,4.7,Students,0.737,Summer,Hyderabad
+2026-06-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,15,78.95,4.0,Working Professionals,0.789,Summer,Hyderabad
+2026-07-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,16,84.21,5.2,PG Residents,0.842,Monsoon,Hyderabad
+2026-08-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,16,84.21,5.9,PG Residents,0.842,Monsoon,Hyderabad
+2026-09-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,17,89.47,4.5,PG Residents,0.895,Monsoon,Hyderabad
+2026-10-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,18,94.74,6.8,Students,0.947,Transition,Hyderabad
+2026-11-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,18,94.74,5.6,Students,0.947,Transition,Hyderabad
+2026-12-01,APP0017,Microwave & Convection Ovens,28L Convection Microwave Oven,IFB,19,18,94.74,4.0,Students,0.947,Winter,Hyderabad
+2024-01-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,8,66.67,6.0,Families,0.667,Winter,Hyderabad
+2024-02-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,6,50.0,7.0,PG Residents,0.5,Winter,Hyderabad
+2024-03-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,7,58.33,5.8,Working Professionals,0.583,Summer,Hyderabad
+2024-04-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,6,50.0,4.3,Families,0.5,Summer,Hyderabad
+2024-05-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,6,50.0,7.3,Working Professionals,0.5,Summer,Hyderabad
+2024-06-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,6,50.0,4.8,Students,0.5,Summer,Hyderabad
+2024-07-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,7,58.33,5.1,Working Professionals,0.583,Monsoon,Hyderabad
+2024-08-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,6,50.0,5.3,Families,0.5,Monsoon,Hyderabad
+2024-09-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,7,58.33,4.4,Students,0.583,Monsoon,Hyderabad
+2024-10-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,8,66.67,6.4,Students,0.667,Transition,Hyderabad
+2024-11-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,9,75.0,6.2,Students,0.75,Transition,Hyderabad
+2024-12-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,12,8,66.67,4.8,Families,0.667,Winter,Hyderabad
+2025-01-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,10,71.43,5.6,Students,0.714,Winter,Hyderabad
+2025-02-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,9,64.29,5.9,PG Residents,0.643,Winter,Hyderabad
+2025-03-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,9,64.29,6.8,Families,0.643,Summer,Hyderabad
+2025-04-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,9,64.29,6.4,Working Professionals,0.643,Summer,Hyderabad
+2025-05-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,8,57.14,5.8,Students,0.571,Summer,Hyderabad
+2025-06-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,8,57.14,6.0,Working Professionals,0.571,Summer,Hyderabad
+2025-07-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,10,71.43,7.2,Families,0.714,Monsoon,Hyderabad
+2025-08-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,9,64.29,4.5,Students,0.643,Monsoon,Hyderabad
+2025-09-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,10,71.43,5.5,Families,0.714,Monsoon,Hyderabad
+2025-10-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,12,85.71,5.7,PG Residents,0.857,Transition,Hyderabad
+2025-11-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,13,92.86,5.6,PG Residents,0.929,Transition,Hyderabad
+2025-12-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,14,11,78.57,4.2,PG Residents,0.786,Winter,Hyderabad
+2026-01-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,15,88.24,5.1,Working Professionals,0.882,Winter,Hyderabad
+2026-02-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,13,76.47,6.9,Families,0.765,Winter,Hyderabad
+2026-03-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,13,76.47,4.2,Students,0.765,Summer,Hyderabad
+2026-04-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,12,70.59,5.9,Working Professionals,0.706,Summer,Hyderabad
+2026-05-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,13,76.47,4.2,PG Residents,0.765,Summer,Hyderabad
+2026-06-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,11,64.71,5.4,Families,0.647,Summer,Hyderabad
+2026-07-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,14,82.35,7.4,PG Residents,0.824,Monsoon,Hyderabad
+2026-08-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,13,76.47,7.1,PG Residents,0.765,Monsoon,Hyderabad
+2026-09-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,15,88.24,7.2,PG Residents,0.882,Monsoon,Hyderabad
+2026-10-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,15,88.24,7.4,Families,0.882,Transition,Hyderabad
+2026-11-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,16,94.12,5.2,Families,0.941,Transition,Hyderabad
+2026-12-01,APP0018,Microwave & Convection Ovens,23L Solo Microwave Oven,Panasonic,17,16,94.12,5.4,Families,0.941,Winter,Hyderabad
+2024-01-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,9,75.0,4.8,Working Professionals,0.75,Winter,Hyderabad
+2024-02-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,7,58.33,7.4,PG Residents,0.583,Winter,Hyderabad
+2024-03-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,6,50.0,5.9,PG Residents,0.5,Summer,Hyderabad
+2024-04-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,5,41.67,4.9,Students,0.417,Summer,Hyderabad
+2024-05-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,5,41.67,4.7,Working Professionals,0.417,Summer,Hyderabad
+2024-06-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,4,33.33,6.3,Working Professionals,0.333,Summer,Hyderabad
+2024-07-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,4,33.33,4.2,Working Professionals,0.333,Monsoon,Hyderabad
+2024-08-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,5,41.67,6.4,Working Professionals,0.417,Monsoon,Hyderabad
+2024-09-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,5,41.67,4.2,PG Residents,0.417,Monsoon,Hyderabad
+2024-10-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,9,75.0,4.8,Working Professionals,0.75,Transition,Hyderabad
+2024-11-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,10,83.33,7.5,Families,0.833,Transition,Hyderabad
+2024-12-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,12,10,83.33,6.6,Students,0.833,Winter,Hyderabad
+2025-01-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,12,85.71,6.7,Students,0.857,Winter,Hyderabad
+2025-02-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,9,64.29,7.1,Families,0.643,Winter,Hyderabad
+2025-03-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,8,57.14,5.0,Families,0.571,Summer,Hyderabad
+2025-04-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,7,50.0,5.5,PG Residents,0.5,Summer,Hyderabad
+2025-05-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,6,42.86,5.2,PG Residents,0.429,Summer,Hyderabad
+2025-06-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,6,42.86,5.1,PG Residents,0.429,Summer,Hyderabad
+2025-07-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,6,42.86,5.0,Families,0.429,Monsoon,Hyderabad
+2025-08-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,7,50.0,5.7,Families,0.5,Monsoon,Hyderabad
+2025-09-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,7,50.0,6.5,PG Residents,0.5,Monsoon,Hyderabad
+2025-10-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,13,92.86,6.0,PG Residents,0.929,Transition,Hyderabad
+2025-11-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,13,92.86,4.5,Families,0.929,Transition,Hyderabad
+2025-12-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,14,13,92.86,5.2,Working Professionals,0.929,Winter,Hyderabad
+2026-01-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,16,94.12,7.0,Working Professionals,0.941,Winter,Hyderabad
+2026-02-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,14,82.35,6.9,Working Professionals,0.824,Winter,Hyderabad
+2026-03-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,11,64.71,6.4,Working Professionals,0.647,Summer,Hyderabad
+2026-04-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,11,64.71,4.7,Families,0.647,Summer,Hyderabad
+2026-05-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,9,52.94,7.0,Students,0.529,Summer,Hyderabad
+2026-06-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,9,52.94,7.2,Families,0.529,Summer,Hyderabad
+2026-07-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,9,52.94,7.4,Working Professionals,0.529,Monsoon,Hyderabad
+2026-08-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,10,58.82,6.6,Families,0.588,Monsoon,Hyderabad
+2026-09-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,11,64.71,6.5,PG Residents,0.647,Monsoon,Hyderabad
+2026-10-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,16,94.12,5.9,Students,0.941,Transition,Hyderabad
+2026-11-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,16,94.12,5.9,Students,0.941,Transition,Hyderabad
+2026-12-01,APP0019,Air Purifiers,True HEPA H13 Air Purifier,Dyson,17,16,94.12,5.3,PG Residents,0.941,Winter,Hyderabad
+2024-01-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,10,71.43,6.8,PG Residents,0.714,Winter,Hyderabad
+2024-02-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,9,64.29,5.1,Families,0.643,Winter,Hyderabad
+2024-03-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,6,42.86,5.4,Families,0.429,Summer,Hyderabad
+2024-04-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,6,42.86,4.1,PG Residents,0.429,Summer,Hyderabad
+2024-05-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,5,35.71,4.7,Families,0.357,Summer,Hyderabad
+2024-06-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,5,35.71,6.9,PG Residents,0.357,Summer,Hyderabad
+2024-07-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,5,35.71,7.3,Students,0.357,Monsoon,Hyderabad
+2024-08-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,5,35.71,6.9,PG Residents,0.357,Monsoon,Hyderabad
+2024-09-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,7,50.0,6.6,Students,0.5,Monsoon,Hyderabad
+2024-10-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,10,71.43,6.5,PG Residents,0.714,Transition,Hyderabad
+2024-11-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,12,85.71,7.1,Working Professionals,0.857,Transition,Hyderabad
+2024-12-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,14,12,85.71,6.9,Working Professionals,0.857,Winter,Hyderabad
+2025-01-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,15,93.75,6.3,Working Professionals,0.938,Winter,Hyderabad
+2025-02-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,11,68.75,6.9,Families,0.688,Winter,Hyderabad
+2025-03-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,8,50.0,4.5,Families,0.5,Summer,Hyderabad
+2025-04-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,8,50.0,5.3,PG Residents,0.5,Summer,Hyderabad
+2025-05-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,8,50.0,4.1,PG Residents,0.5,Summer,Hyderabad
+2025-06-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,7,43.75,5.9,Students,0.438,Summer,Hyderabad
+2025-07-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,7,43.75,5.0,PG Residents,0.438,Monsoon,Hyderabad
+2025-08-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,8,50.0,7.2,Working Professionals,0.5,Monsoon,Hyderabad
+2025-09-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,9,56.25,5.8,Families,0.562,Monsoon,Hyderabad
+2025-10-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,13,81.25,5.8,Students,0.812,Transition,Hyderabad
+2025-11-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,15,93.75,5.4,Students,0.938,Transition,Hyderabad
+2025-12-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,16,15,93.75,5.6,Families,0.938,Winter,Hyderabad
+2026-01-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,18,94.74,4.8,Working Professionals,0.947,Winter,Hyderabad
+2026-02-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,16,84.21,7.0,Working Professionals,0.842,Winter,Hyderabad
+2026-03-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,12,63.16,5.3,PG Residents,0.632,Summer,Hyderabad
+2026-04-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,10,52.63,4.0,Families,0.526,Summer,Hyderabad
+2026-05-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,10,52.63,7.0,Students,0.526,Summer,Hyderabad
+2026-06-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,10,52.63,7.0,Working Professionals,0.526,Summer,Hyderabad
+2026-07-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,11,57.89,7.2,Families,0.579,Monsoon,Hyderabad
+2026-08-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,10,52.63,7.0,PG Residents,0.526,Monsoon,Hyderabad
+2026-09-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,12,63.16,7.2,Students,0.632,Monsoon,Hyderabad
+2026-10-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,18,94.74,6.0,Working Professionals,0.947,Transition,Hyderabad
+2026-11-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,18,94.74,7.0,Working Professionals,0.947,Transition,Hyderabad
+2026-12-01,APP0020,Air Purifiers,Compact Room HEPA Purifier,Levoit,19,18,94.74,6.1,PG Residents,0.947,Winter,Hyderabad
+2024-01-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,5,50.0,5.0,Families,0.5,Winter,Hyderabad
+2024-02-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,5,50.0,7.0,Students,0.5,Winter,Hyderabad
+2024-03-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,5,50.0,6.6,Working Professionals,0.5,Summer,Hyderabad
+2024-04-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,4,40.0,7.4,Working Professionals,0.4,Summer,Hyderabad
+2024-05-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,4,40.0,4.8,Working Professionals,0.4,Summer,Hyderabad
+2024-06-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,5,50.0,6.7,PG Residents,0.5,Summer,Hyderabad
+2024-07-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,5,50.0,5.1,Students,0.5,Monsoon,Hyderabad
+2024-08-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,5,50.0,5.6,Families,0.5,Monsoon,Hyderabad
+2024-09-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,5,50.0,7.3,PG Residents,0.5,Monsoon,Hyderabad
+2024-10-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,6,60.0,6.1,PG Residents,0.6,Transition,Hyderabad
+2024-11-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,6,60.0,6.2,Families,0.6,Transition,Hyderabad
+2024-12-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,10,6,60.0,4.3,Families,0.6,Winter,Hyderabad
+2025-01-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,7,58.33,6.7,Families,0.583,Winter,Hyderabad
+2025-02-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,7,58.33,5.1,Working Professionals,0.583,Winter,Hyderabad
+2025-03-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,6,50.0,7.3,PG Residents,0.5,Summer,Hyderabad
+2025-04-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,6,50.0,4.9,Families,0.5,Summer,Hyderabad
+2025-05-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,6,50.0,5.5,PG Residents,0.5,Summer,Hyderabad
+2025-06-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,6,50.0,4.3,Working Professionals,0.5,Summer,Hyderabad
+2025-07-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,7,58.33,6.7,PG Residents,0.583,Monsoon,Hyderabad
+2025-08-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,7,58.33,5.4,Working Professionals,0.583,Monsoon,Hyderabad
+2025-09-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,8,66.67,6.0,Families,0.667,Monsoon,Hyderabad
+2025-10-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,9,75.0,4.6,PG Residents,0.75,Transition,Hyderabad
+2025-11-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,8,66.67,4.9,Students,0.667,Transition,Hyderabad
+2025-12-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,12,8,66.67,4.2,PG Residents,0.667,Winter,Hyderabad
+2026-01-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,10,71.43,5.0,Working Professionals,0.714,Winter,Hyderabad
+2026-02-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,9,64.29,7.3,PG Residents,0.643,Winter,Hyderabad
+2026-03-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,9,64.29,4.7,Working Professionals,0.643,Summer,Hyderabad
+2026-04-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,8,57.14,4.0,PG Residents,0.571,Summer,Hyderabad
+2026-05-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,8,57.14,6.2,Students,0.571,Summer,Hyderabad
+2026-06-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,9,64.29,5.5,Families,0.643,Summer,Hyderabad
+2026-07-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,9,64.29,6.1,Families,0.643,Monsoon,Hyderabad
+2026-08-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,10,71.43,4.6,PG Residents,0.714,Monsoon,Hyderabad
+2026-09-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,11,78.57,5.0,PG Residents,0.786,Monsoon,Hyderabad
+2026-10-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,13,92.86,6.7,Students,0.929,Transition,Hyderabad
+2026-11-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,12,85.71,6.9,PG Residents,0.857,Transition,Hyderabad
+2026-12-01,APP0021,Dishwashers,14 Place Setting Free-Standing Dishwasher,Bosch,14,11,78.57,7.3,Families,0.786,Winter,Hyderabad
+2024-01-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,5.9,Working Professionals,0.5,Winter,Hyderabad
+2024-02-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,5.6,Families,0.5,Winter,Hyderabad
+2024-03-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,5.0,Working Professionals,0.5,Summer,Hyderabad
+2024-04-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,6.8,PG Residents,0.5,Summer,Hyderabad
+2024-05-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,4.5,Students,0.5,Summer,Hyderabad
+2024-06-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,6.3,PG Residents,0.5,Summer,Hyderabad
+2024-07-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,4.3,PG Residents,0.5,Monsoon,Hyderabad
+2024-08-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,5.9,PG Residents,0.5,Monsoon,Hyderabad
+2024-09-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,6.8,Students,0.5,Monsoon,Hyderabad
+2024-10-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,5,62.5,6.8,Working Professionals,0.625,Transition,Hyderabad
+2024-11-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,5,62.5,4.9,Students,0.625,Transition,Hyderabad
+2024-12-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,8,4,50.0,6.1,PG Residents,0.5,Winter,Hyderabad
+2025-01-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,6,60.0,5.2,PG Residents,0.6,Winter,Hyderabad
+2025-02-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,5,50.0,4.3,Families,0.5,Winter,Hyderabad
+2025-03-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,5,50.0,5.8,Families,0.5,Summer,Hyderabad
+2025-04-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,5,50.0,5.4,Families,0.5,Summer,Hyderabad
+2025-05-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,5,50.0,4.1,Working Professionals,0.5,Summer,Hyderabad
+2025-06-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,5,50.0,7.2,Working Professionals,0.5,Summer,Hyderabad
+2025-07-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,5,50.0,7.3,Families,0.5,Monsoon,Hyderabad
+2025-08-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,6,60.0,5.2,Families,0.6,Monsoon,Hyderabad
+2025-09-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,6,60.0,5.2,Working Professionals,0.6,Monsoon,Hyderabad
+2025-10-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,7,70.0,6.4,Students,0.7,Transition,Hyderabad
+2025-11-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,7,70.0,4.2,Working Professionals,0.7,Transition,Hyderabad
+2025-12-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,10,6,60.0,5.2,Working Professionals,0.6,Winter,Hyderabad
+2026-01-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,9,75.0,4.6,Families,0.75,Winter,Hyderabad
+2026-02-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,8,66.67,5.9,Students,0.667,Winter,Hyderabad
+2026-03-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,8,66.67,7.4,Families,0.667,Summer,Hyderabad
+2026-04-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,8,66.67,6.2,Families,0.667,Summer,Hyderabad
+2026-05-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,8,66.67,5.5,Working Professionals,0.667,Summer,Hyderabad
+2026-06-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,8,66.67,7.1,PG Residents,0.667,Summer,Hyderabad
+2026-07-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,8,66.67,5.4,Families,0.667,Monsoon,Hyderabad
+2026-08-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,8,66.67,6.6,Working Professionals,0.667,Monsoon,Hyderabad
+2026-09-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,9,75.0,6.8,Families,0.75,Monsoon,Hyderabad
+2026-10-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,10,83.33,4.7,Working Professionals,0.833,Transition,Hyderabad
+2026-11-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,10,83.33,7.0,Students,0.833,Transition,Hyderabad
+2026-12-01,APP0022,Dishwashers,13 Place Setting Dishwasher,Godrej,12,9,75.0,6.1,Working Professionals,0.75,Winter,Hyderabad
+2024-01-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,9,60.0,7.0,Families,0.6,Winter,Hyderabad
+2024-02-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,9,60.0,6.5,Students,0.6,Winter,Hyderabad
+2024-03-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,8,53.33,6.1,Families,0.533,Summer,Hyderabad
+2024-04-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,8,53.33,4.8,Working Professionals,0.533,Summer,Hyderabad
+2024-05-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,8,53.33,6.4,PG Residents,0.533,Summer,Hyderabad
+2024-06-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,8,53.33,4.5,PG Residents,0.533,Summer,Hyderabad
+2024-07-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,9,60.0,5.7,Families,0.6,Monsoon,Hyderabad
+2024-08-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,9,60.0,5.7,Families,0.6,Monsoon,Hyderabad
+2024-09-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,9,60.0,6.9,Working Professionals,0.6,Monsoon,Hyderabad
+2024-10-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,11,73.33,7.3,PG Residents,0.733,Transition,Hyderabad
+2024-11-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,10,66.67,6.9,PG Residents,0.667,Transition,Hyderabad
+2024-12-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,15,10,66.67,5.7,PG Residents,0.667,Winter,Hyderabad
+2025-01-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,13,72.22,4.3,Working Professionals,0.722,Winter,Hyderabad
+2025-02-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,12,66.67,4.8,Working Professionals,0.667,Winter,Hyderabad
+2025-03-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,11,61.11,5.9,Families,0.611,Summer,Hyderabad
+2025-04-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,12,66.67,6.0,PG Residents,0.667,Summer,Hyderabad
+2025-05-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,12,66.67,4.4,Working Professionals,0.667,Summer,Hyderabad
+2025-06-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,12,66.67,5.9,Students,0.667,Summer,Hyderabad
+2025-07-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,13,72.22,6.6,PG Residents,0.722,Monsoon,Hyderabad
+2025-08-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,13,72.22,7.5,Working Professionals,0.722,Monsoon,Hyderabad
+2025-09-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,14,77.78,6.3,Families,0.778,Monsoon,Hyderabad
+2025-10-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,14,77.78,7.5,PG Residents,0.778,Transition,Hyderabad
+2025-11-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,14,77.78,7.0,Working Professionals,0.778,Transition,Hyderabad
+2025-12-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,18,14,77.78,7.5,Families,0.778,Winter,Hyderabad
+2026-01-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,17,80.95,6.6,Students,0.81,Winter,Hyderabad
+2026-02-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,17,80.95,6.1,PG Residents,0.81,Winter,Hyderabad
+2026-03-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,14,66.67,4.5,Families,0.667,Summer,Hyderabad
+2026-04-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,17,80.95,6.8,Students,0.81,Summer,Hyderabad
+2026-05-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,17,80.95,6.1,Families,0.81,Summer,Hyderabad
+2026-06-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,16,76.19,6.5,Students,0.762,Summer,Hyderabad
+2026-07-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,18,85.71,7.3,Working Professionals,0.857,Monsoon,Hyderabad
+2026-08-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,16,76.19,6.6,PG Residents,0.762,Monsoon,Hyderabad
+2026-09-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,19,90.48,7.5,Families,0.905,Monsoon,Hyderabad
+2026-10-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,20,95.24,4.5,Families,0.952,Transition,Hyderabad
+2026-11-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,20,95.24,6.9,PG Residents,0.952,Transition,Hyderabad
+2026-12-01,APP0023,Kitchen Small Appliances,Digital Air Fryer 5.5L,Philips,21,19,90.48,6.0,Students,0.905,Winter,Hyderabad
+2024-01-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,12,63.16,5.3,Working Professionals,0.632,Winter,Hyderabad
+2024-02-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,11,57.89,7.1,Working Professionals,0.579,Winter,Hyderabad
+2024-03-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,10,52.63,6.6,Students,0.526,Summer,Hyderabad
+2024-04-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,10,52.63,5.7,Working Professionals,0.526,Summer,Hyderabad
+2024-05-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,11,57.89,7.0,Working Professionals,0.579,Summer,Hyderabad
+2024-06-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,11,57.89,5.6,Students,0.579,Summer,Hyderabad
+2024-07-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,12,63.16,6.8,PG Residents,0.632,Monsoon,Hyderabad
+2024-08-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,11,57.89,5.5,Families,0.579,Monsoon,Hyderabad
+2024-09-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,12,63.16,5.1,Students,0.632,Monsoon,Hyderabad
+2024-10-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,12,63.16,6.0,PG Residents,0.632,Transition,Hyderabad
+2024-11-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,14,73.68,7.1,Working Professionals,0.737,Transition,Hyderabad
+2024-12-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,19,11,57.89,6.2,PG Residents,0.579,Winter,Hyderabad
+2025-01-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,14,63.64,7.3,Families,0.636,Winter,Hyderabad
+2025-02-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,14,63.64,4.0,PG Residents,0.636,Winter,Hyderabad
+2025-03-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,13,59.09,6.4,Families,0.591,Summer,Hyderabad
+2025-04-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,15,68.18,5.1,Students,0.682,Summer,Hyderabad
+2025-05-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,14,63.64,5.3,Working Professionals,0.636,Summer,Hyderabad
+2025-06-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,14,63.64,7.2,Families,0.636,Summer,Hyderabad
+2025-07-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,14,63.64,6.2,Families,0.636,Monsoon,Hyderabad
+2025-08-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,15,68.18,4.3,Working Professionals,0.682,Monsoon,Hyderabad
+2025-09-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,15,68.18,5.7,Families,0.682,Monsoon,Hyderabad
+2025-10-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,18,81.82,5.8,PG Residents,0.818,Transition,Hyderabad
+2025-11-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,17,77.27,6.4,Working Professionals,0.773,Transition,Hyderabad
+2025-12-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,22,18,81.82,5.5,Families,0.818,Winter,Hyderabad
+2026-01-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,21,80.77,4.8,Working Professionals,0.808,Winter,Hyderabad
+2026-02-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,20,76.92,4.4,Students,0.769,Winter,Hyderabad
+2026-03-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,18,69.23,5.0,PG Residents,0.692,Summer,Hyderabad
+2026-04-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,20,76.92,6.6,Families,0.769,Summer,Hyderabad
+2026-05-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,21,80.77,6.4,Working Professionals,0.808,Summer,Hyderabad
+2026-06-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,21,80.77,4.0,Families,0.808,Summer,Hyderabad
+2026-07-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,21,80.77,6.5,Families,0.808,Monsoon,Hyderabad
+2026-08-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,23,88.46,6.2,PG Residents,0.885,Monsoon,Hyderabad
+2026-09-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,24,92.31,4.3,Working Professionals,0.923,Monsoon,Hyderabad
+2026-10-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,23,88.46,4.4,PG Residents,0.885,Transition,Hyderabad
+2026-11-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,25,96.15,5.5,Families,0.962,Transition,Hyderabad
+2026-12-01,APP0024,Kitchen Small Appliances,Induction Cooktop 2100W,Prestige,26,22,84.62,6.3,Families,0.846,Winter,Hyderabad

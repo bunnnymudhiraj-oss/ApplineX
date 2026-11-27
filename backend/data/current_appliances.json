@@ -1,0 +1,898 @@
+[
+  {
+    "id": 9,
+    "code": "AP-9309",
+    "name": "Lloyd 1.5 Ton 5 Star Inverter Split Air Conditioner",
+    "brand": "Lloyd",
+    "cat": "air-conditioners",
+    "img": "/images/products/lloyd_5star_ac.jpg"
+  },
+  {
+    "id": 10,
+    "code": "AP-9310",
+    "name": "Lloyd 1.5 Ton 3 Star 6-in-1 Convertible Inverter Split AC",
+    "brand": "Lloyd",
+    "cat": "air-conditioners",
+    "img": "/images/products/lloyd_3star_ac.jpg"
+  },
+  {
+    "id": 11,
+    "code": "AP-9311",
+    "name": "Lloyd Stellar Grace 1.5 Ton 5 Star Wi-Fi Inverter Split AC",
+    "brand": "Lloyd",
+    "cat": "air-conditioners",
+    "img": "/images/products/lloyd_stellar_grace_ac.jpg"
+  },
+  {
+    "id": 12,
+    "code": "AP-9312",
+    "name": "Blue Star 1.5 Ton 3 Star Wi-Fi Smart Inverter Split AC",
+    "brand": "Blue Star",
+    "cat": "air-conditioners",
+    "img": "/images/products/bluestar_ac.jpg"
+  },
+  {
+    "id": 13,
+    "code": "AP-9313",
+    "name": "Carrier 1.5 Ton 5 Star Flexicool Inverter Split AC",
+    "brand": "Carrier",
+    "cat": "air-conditioners",
+    "img": "/images/products/carrier_ac.jpg"
+  },
+  {
+    "id": 103,
+    "code": "APX-AC-001",
+    "name": "Daikin 1.5 Ton 5 Star Inverter Split Air Conditioner with PM 2.5 Filter",
+    "brand": "Daikin",
+    "cat": "air-conditioners",
+    "img": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 104,
+    "code": "APX-AC-002",
+    "name": "Voltas 1.5 Ton 3 Star 4-in-1 Adjustable Inverter Split AC",
+    "brand": "Voltas",
+    "cat": "air-conditioners",
+    "img": "https://images.unsplash.com/photo-1563453392212-326f5e854473?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 114,
+    "code": "APX-CL-001",
+    "name": "Symphony Diet 3D 55L Smart Tower Air Cooler with i-Pure Technology",
+    "brand": "Symphony",
+    "cat": "air-coolers",
+    "img": "https://images.unsplash.com/photo-1517646287270-a5a9ca602e5c?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 14,
+    "code": "AP-9314",
+    "name": "Levoit LV-H128 Compact Desktop Air Purifier",
+    "brand": "Levoit",
+    "cat": "air-purifiers",
+    "img": "/images/products/levoit_lv_h128.jpg"
+  },
+  {
+    "id": 15,
+    "code": "AP-9315",
+    "name": "Qubo Smart Air Purifier Q400 by Hero",
+    "brand": "Qubo (Hero)",
+    "cat": "air-purifiers",
+    "img": "/images/products/qubo_q400.jpg"
+  },
+  {
+    "id": 16,
+    "code": "AP-9316",
+    "name": "Qubo Smart Air Purifier Q200 by Hero",
+    "brand": "Qubo (Hero)",
+    "cat": "air-purifiers",
+    "img": "/images/products/qubo_q200.jpg"
+  },
+  {
+    "id": 17,
+    "code": "AP-9317",
+    "name": "Purivortex PX500 HEPA Air Purifier",
+    "brand": "Purivortex",
+    "cat": "air-purifiers",
+    "img": "/images/products/purivortex_px500.jpg"
+  },
+  {
+    "id": 18,
+    "code": "AP-9318",
+    "name": "Goveelife Mini Smart Air Purifier",
+    "brand": "Goveelife",
+    "cat": "air-purifiers",
+    "img": "/images/products/goveelife_mini.jpg"
+  },
+  {
+    "id": 19,
+    "code": "AP-9319",
+    "name": "AirVita 2025 HEPA Smart Air Purifier with Sleep Mode",
+    "brand": "AirVita",
+    "cat": "air-purifiers",
+    "img": "/images/products/generic_hepa_2025.jpg"
+  },
+  {
+    "id": 20,
+    "code": "AP-9320",
+    "name": "BreathMax X-Series Large Room HEPA Air Purifier",
+    "brand": "BreathMax",
+    "cat": "air-purifiers",
+    "img": "/images/products/xshaped_hepa_purifier.jpg"
+  },
+  {
+    "id": 21,
+    "code": "AP-9321",
+    "name": "Hunter HP450UV True HEPA Round Air Purifier with UV-C",
+    "brand": "Hunter",
+    "cat": "air-purifiers",
+    "img": "/images/products/hunter_hp450uv.jpg"
+  },
+  {
+    "id": 112,
+    "code": "APX-AP-001",
+    "name": "Dyson Purifier Cool TP07 Smart Air Purifier & Tower Fan (HEPA H13)",
+    "brand": "Dyson",
+    "cat": "air-purifiers",
+    "img": "https://images.unsplash.com/photo-1593104547489-5cfb3839a3b5?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 113,
+    "code": "APX-AP-002",
+    "name": "Philips Series 1000 Smart Air Purifier with NanoProtect HEPA",
+    "brand": "Philips",
+    "cat": "air-purifiers",
+    "img": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 86,
+    "code": "AP-CMB-01",
+    "name": "1BHK Complete Appliance Essential Pack (Fridge + Washer + 43\" Smart TV)",
+    "brand": "ApplineX Curated Bundle",
+    "cat": "appliance-combos",
+    "img": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 87,
+    "code": "AP-CMB-02",
+    "name": "Summer Cooling Chill Combo (1.5 Ton Inverter AC + 240L Frost Free Fridge)",
+    "brand": "ApplineX Curated Bundle",
+    "cat": "appliance-combos",
+    "img": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 88,
+    "code": "AP-CMB-03",
+    "name": "Work From Home Pro Suite (MacBook / ThinkPad + 27\" 4K Monitor + Mesh Chair)",
+    "brand": "ApplineX Curated Bundle",
+    "cat": "appliance-combos",
+    "img": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 23,
+    "code": "DW-1002",
+    "name": "IFB Neptune VX Plus 14 Place Setting Dishwasher",
+    "brand": "IFB",
+    "cat": "dishwashers",
+    "img": "/images/products/ifb_dishwasher.jpg"
+  },
+  {
+    "id": 24,
+    "code": "DW-1003",
+    "name": "LG DFB532FP Smart Wi-Fi Dishwasher",
+    "brand": "LG",
+    "cat": "dishwashers",
+    "img": "/images/products/lg_dishwasher.jpg"
+  },
+  {
+    "id": 25,
+    "code": "DW-1004",
+    "name": "Samsung DW60A8060FS Waterwall Dishwasher",
+    "brand": "Samsung",
+    "cat": "dishwashers",
+    "img": "/images/products/samsung_dishwasher.jpg"
+  },
+  {
+    "id": 26,
+    "code": "DW-1005",
+    "name": "Voltas Beko DT8151 Freestanding Dishwasher",
+    "brand": "Voltas Beko",
+    "cat": "dishwashers",
+    "img": "/images/products/voltas_beko_dishwasher.jpg"
+  },
+  {
+    "id": 27,
+    "code": "DW-1006",
+    "name": "Whirlpool PowerClean Pro Dishwasher",
+    "brand": "Whirlpool",
+    "cat": "dishwashers",
+    "img": "/images/products/whirlpool_dishwasher.jpg"
+  },
+  {
+    "id": 28,
+    "code": "DW-1007",
+    "name": "FaberDERA-DW 14 Place Dishwasher",
+    "brand": "Faber",
+    "cat": "dishwashers",
+    "img": "/images/products/faber_dishwasher.jpg"
+  },
+  {
+    "id": 29,
+    "code": "DW-1008",
+    "name": "Godrej Eon 13 Place Setting Dishwasher",
+    "brand": "Godrej",
+    "cat": "dishwashers",
+    "img": "/images/products/godrej_dishwasher.jpg"
+  },
+  {
+    "id": 30,
+    "code": "DW-1009",
+    "name": "Midea Storm Wash 14 Place Dishwasher",
+    "brand": "Midea",
+    "cat": "dishwashers",
+    "img": "/images/products/midea_dishwasher.jpg"
+  },
+  {
+    "id": 31,
+    "code": "DW-1010",
+    "name": "ElectraHome Premium Built-in Dishwasher",
+    "brand": "ElectraHome",
+    "cat": "dishwashers",
+    "img": "/images/products/premium_builtin_dishwasher.jpg"
+  },
+  {
+    "id": 117,
+    "code": "APX-DW-001",
+    "name": "Bosch 13 Place Setting Freestanding Dishwasher with Intensive Kadhai 70\u00b0",
+    "brand": "Bosch",
+    "cat": "dishwashers",
+    "img": "https://images.unsplash.com/photo-1585837575652-267c041d77d4?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 120,
+    "code": "APX-FAN-001",
+    "name": "Atomberg Renesa 1200mm Smart BLDC Motor Ceiling Fan with Remote",
+    "brand": "Atomberg",
+    "cat": "fans",
+    "img": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 111,
+    "code": "APX-IND-001",
+    "name": "Prestige Deluxe 2000W Smart Induction Cooktop with Indian Menu",
+    "brand": "Prestige",
+    "cat": "induction-cooktops",
+    "img": "https://images.unsplash.com/photo-1588854337236-6889d631faa8?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 121,
+    "code": "APX-IRN-001",
+    "name": "Philips 1440W Continuous Steam Iron with Non-Stick Aluminum Soleplate",
+    "brand": "Philips",
+    "cat": "irons-steamers",
+    "img": "https://images.unsplash.com/photo-1489274495757-95c7c837b101?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 83,
+    "code": "AP-WFH-01",
+    "name": "Apple MacBook Pro 14\" M3 Chip (16GB Unified Memory, 512GB SSD)",
+    "brand": "Apple",
+    "cat": "laptops-wfh",
+    "img": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 84,
+    "code": "AP-WFH-02",
+    "name": "Lenovo ThinkPad X1 Carbon Gen 11 (Intel Core i7 13th Gen, 16GB, 1TB SSD)",
+    "brand": "Lenovo",
+    "cat": "laptops-wfh",
+    "img": "https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 85,
+    "code": "AP-WFH-03",
+    "name": "Dell UltraSharp 27\" 4K UHD USB-C Hub Monitor (IPS Black, HDR400)",
+    "brand": "Dell",
+    "cat": "laptops-wfh",
+    "img": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 4,
+    "code": "AP-9304",
+    "name": "Smart Convection Microwave Oven 28L",
+    "brand": "IFB",
+    "cat": "microwaves-ovens",
+    "img": "https://images.unsplash.com/photo-1565557623262-b51c2513a641?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 32,
+    "code": "MW-2001",
+    "name": "LG 28L NeoChef Charcoal Convection Microwave",
+    "brand": "LG",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/lg_microwave.jpg"
+  },
+  {
+    "id": 33,
+    "code": "MW-2002",
+    "name": "Samsung 32L SlimFry Convection Microwave",
+    "brand": "Samsung",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/samsung_microwave.jpg"
+  },
+  {
+    "id": 34,
+    "code": "MW-2003",
+    "name": "IFB 30L Convection Microwave Oven",
+    "brand": "IFB",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/ifb_microwave.jpg"
+  },
+  {
+    "id": 35,
+    "code": "MW-2004",
+    "name": "Panasonic 27L Convection Microwave Oven",
+    "brand": "Panasonic",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/panasonic_microwave.jpg"
+  },
+  {
+    "id": 36,
+    "code": "MW-2005",
+    "name": "Whirlpool Magicook Pro 26L Microwave",
+    "brand": "Whirlpool",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/whirlpool_microwave.jpg"
+  },
+  {
+    "id": 37,
+    "code": "MW-2006",
+    "name": "Godrej InstaCook 25L Convection Microwave",
+    "brand": "Godrej",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/godrej_microwave.jpg"
+  },
+  {
+    "id": 38,
+    "code": "MW-2007",
+    "name": "Faber 45L Electric Convection Oven",
+    "brand": "Faber",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/faber_oven.jpg"
+  },
+  {
+    "id": 39,
+    "code": "MW-2008",
+    "name": "Morphy Richards 40L OTG Premium Oven",
+    "brand": "Morphy Richards",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/morphy_richards_oven.jpg"
+  },
+  {
+    "id": 40,
+    "code": "MW-2009",
+    "name": "Prestige POTG 36L OTG Oven Toaster Griller",
+    "brand": "Prestige",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/prestige_otg.jpg"
+  },
+  {
+    "id": 41,
+    "code": "MW-2010",
+    "name": "KitchenPrime 60L Premium Built-in Oven",
+    "brand": "KitchenPrime",
+    "cat": "microwaves-ovens",
+    "img": "/images/products/premium_builtin_oven.jpg"
+  },
+  {
+    "id": 109,
+    "code": "APX-MW-001",
+    "name": "Samsung 28L Convection Microwave Oven with Slim Fry & Ceramic Cavity",
+    "brand": "Samsung",
+    "cat": "microwaves-ovens",
+    "img": "https://images.unsplash.com/photo-1574269909862-7e1d70bb8078?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 110,
+    "code": "APX-MW-002",
+    "name": "LG 20L Solo Microwave Oven with Intellowave & Anti-Bacterial Cavity",
+    "brand": "LG",
+    "cat": "microwaves-ovens",
+    "img": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 53,
+    "code": "RF-4002",
+    "name": "Samsung 394L Convertible 5-in-1 Refrigerator",
+    "brand": "Samsung",
+    "cat": "refrigerators",
+    "img": "/images/products/samsung_refrigerator.jpg"
+  },
+  {
+    "id": 54,
+    "code": "RF-4003",
+    "name": "Whirlpool 292L Frost Free Refrigerator",
+    "brand": "Whirlpool",
+    "cat": "refrigerators",
+    "img": "/images/products/whirlpool_refrigerator.jpg"
+  },
+  {
+    "id": 55,
+    "code": "RF-4004",
+    "name": "Godrej 260L Edge Pro Refrigerator",
+    "brand": "Godrej",
+    "cat": "refrigerators",
+    "img": "/images/products/godrej_refrigerator.jpg"
+  },
+  {
+    "id": 56,
+    "code": "RF-4005",
+    "name": "Haier 345L Frost Free Refrigerator",
+    "brand": "Haier",
+    "cat": "refrigerators",
+    "img": "/images/products/haier_refrigerator.jpg"
+  },
+  {
+    "id": 57,
+    "code": "RF-4006",
+    "name": "Panasonic 309L Econavi Refrigerator",
+    "brand": "Panasonic",
+    "cat": "refrigerators",
+    "img": "/images/products/panasonic_refrigerator.jpg"
+  },
+  {
+    "id": 58,
+    "code": "RF-4007",
+    "name": "Bosch 327L VitaFresh Refrigerator",
+    "brand": "Bosch",
+    "cat": "refrigerators",
+    "img": "/images/products/bosch_refrigerator.jpg"
+  },
+  {
+    "id": 59,
+    "code": "RF-4008",
+    "name": "Elegance 320L Matte Black Refrigerator",
+    "brand": "Elegance",
+    "cat": "refrigerators",
+    "img": "/images/products/black_refrigerator.jpg"
+  },
+  {
+    "id": 60,
+    "code": "RF-4009",
+    "name": "CoolVault 580L French Door Refrigerator",
+    "brand": "CoolVault",
+    "cat": "refrigerators",
+    "img": "/images/products/french_door_refrigerator.jpg"
+  },
+  {
+    "id": 61,
+    "code": "RF-4010",
+    "name": "FreshKeep 190L Single Door Refrigerator",
+    "brand": "FreshKeep",
+    "cat": "refrigerators",
+    "img": "/images/products/single_door_refrigerator.jpg"
+  },
+  {
+    "id": 94,
+    "code": "AP-REF-05",
+    "name": "Whirlpool 190L 4 Star Single Door Refrigerator (Direct Cool Inverter)",
+    "brand": "Whirlpool",
+    "cat": "refrigerators",
+    "img": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 96,
+    "code": "APX-REF-001",
+    "name": "LG 343L 3 Star Frost Free Smart Inverter Double Door Refrigerator",
+    "brand": "LG",
+    "cat": "refrigerators",
+    "img": "https://images.unsplash.com/photo-1571175443880-49e1d25b2bc5?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 97,
+    "code": "APX-REF-002",
+    "name": "Samsung 653L 3 Star SpaceMax Side-by-Side Smart Refrigerator",
+    "brand": "Samsung",
+    "cat": "refrigerators",
+    "img": "https://images.unsplash.com/photo-1536353284924-9240ccfc4966?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 98,
+    "code": "APX-REF-003",
+    "name": "Whirlpool 190L 4 Star Direct Cool Single Door Refrigerator",
+    "brand": "Whirlpool",
+    "cat": "refrigerators",
+    "img": "https://images.unsplash.com/photo-1590496793929-36417d3117de?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 99,
+    "code": "APX-REF-004",
+    "name": "Voltas 320L Double Door Convertible Deep Chest Freezer",
+    "brand": "Voltas",
+    "cat": "refrigerators",
+    "img": "https://images.unsplash.com/photo-1585338447937-7052fcb374f7?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 43,
+    "code": "RO-3002",
+    "name": "Aquaguard Aura RO + UV + MTDS Purifier",
+    "brand": "Aquaguard",
+    "cat": "ro-dispensers",
+    "img": "/images/products/aquaguard_ro.jpg"
+  },
+  {
+    "id": 44,
+    "code": "RO-3003",
+    "name": "Pureit Ultima Mineral RO + UV + MF Purifier",
+    "brand": "Pureit",
+    "cat": "ro-dispensers",
+    "img": "/images/products/pureit_ro.jpg"
+  },
+  {
+    "id": 45,
+    "code": "RO-3004",
+    "name": "Livpure Bolt+ Copper RO Purifier",
+    "brand": "Livpure",
+    "cat": "ro-dispensers",
+    "img": "/images/products/livpure_ro.jpg"
+  },
+  {
+    "id": 46,
+    "code": "RO-3005",
+    "name": "Havells Max Alkaline RO + UV Purifier",
+    "brand": "Havells",
+    "cat": "ro-dispensers",
+    "img": "/images/products/havells_ro.jpg"
+  },
+  {
+    "id": 47,
+    "code": "RO-3006",
+    "name": "AO Smith Z9 Green RO Water Purifier",
+    "brand": "AO Smith",
+    "cat": "ro-dispensers",
+    "img": "/images/products/aosmith_ro.jpg"
+  },
+  {
+    "id": 48,
+    "code": "RO-3007",
+    "name": "Blue Star Aristo RO + UV + UF Purifier",
+    "brand": "Blue Star",
+    "cat": "ro-dispensers",
+    "img": "/images/products/bluestar_ro.jpg"
+  },
+  {
+    "id": 49,
+    "code": "RO-3008",
+    "name": "Whirlpool Minerala Platinum RO Purifier",
+    "brand": "Whirlpool",
+    "cat": "ro-dispensers",
+    "img": "/images/products/whirlpool_ro.jpg"
+  },
+  {
+    "id": 50,
+    "code": "RO-3009",
+    "name": "V-Guard Zenora RO + UF + Mineral Purifier",
+    "brand": "V-Guard",
+    "cat": "ro-dispensers",
+    "img": "/images/products/vguard_ro.jpg"
+  },
+  {
+    "id": 51,
+    "code": "RO-3010",
+    "name": "AquaElite Smart Touch RO + UV Premium Purifier",
+    "brand": "AquaElite",
+    "cat": "ro-dispensers",
+    "img": "/images/products/premium_smart_ro.jpg"
+  },
+  {
+    "id": 82,
+    "code": "LIV-BOLT-001",
+    "name": "Livpure Bolt - Smart Water Purifier",
+    "brand": "Bajaj",
+    "cat": "ro-dispensers",
+    "img": "https://example.com/images/safe.webp"
+  },
+  {
+    "id": 107,
+    "code": "APX-RO-001",
+    "name": "Kent Grand Plus 9L Wall Mounted RO + UV + UF + TDS Controller Purifier",
+    "brand": "Kent",
+    "cat": "ro-dispensers",
+    "img": "https://images.unsplash.com/photo-1548839140-29a749e1bc4e?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 108,
+    "code": "APX-RO-002",
+    "name": "Aquaguard Marvel 7L RO + UV + Active Copper Infusion Purifier",
+    "brand": "Aquaguard / Eureka Forbes",
+    "cat": "ro-dispensers",
+    "img": "https://images.unsplash.com/photo-1586864387967-d02ef85d93e8?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 91,
+    "code": "AP-KIT-01",
+    "name": "Philips Digital XXL Air Fryer 7.2L with Rapid Air Technology & Wi-Fi",
+    "brand": "Philips",
+    "cat": "small-kitchen",
+    "img": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 92,
+    "code": "AP-KIT-02",
+    "name": "Morphy Richards Europa Espresso & Cappuccino Coffee Maker (15-Bar Pump)",
+    "brand": "Morphy Richards",
+    "cat": "small-kitchen",
+    "img": "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 93,
+    "code": "AP-KIT-03",
+    "name": "Prestige Deluxe 2000W Smart Induction Cooktop with Indian Menu Presets",
+    "brand": "Prestige",
+    "cat": "small-kitchen",
+    "img": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 119,
+    "code": "APX-KIT-001",
+    "name": "Philips 750W Turbo Juicer Mixer Grinder with 3 Stainless Steel Jars",
+    "brand": "Philips",
+    "cat": "small-kitchen",
+    "img": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 62,
+    "code": "TV-5001",
+    "name": "Samsung 55\" Crystal 4K Smart TV",
+    "brand": "Samsung",
+    "cat": "smart-tvs",
+    "img": "/images/products/samsung_tv.jpg"
+  },
+  {
+    "id": 63,
+    "code": "TV-5002",
+    "name": "LG 55\" OLED evo 4K Smart TV",
+    "brand": "LG",
+    "cat": "smart-tvs",
+    "img": "/images/products/lg_tv.jpg"
+  },
+  {
+    "id": 64,
+    "code": "TV-5003",
+    "name": "Sony Bravia 55\" 4K Ultra HD Google TV",
+    "brand": "Sony",
+    "cat": "smart-tvs",
+    "img": "/images/products/sony_tv.jpg"
+  },
+  {
+    "id": 65,
+    "code": "TV-5004",
+    "name": "OnePlus 55\" Q2 Pro QLED 4K Smart TV",
+    "brand": "OnePlus",
+    "cat": "smart-tvs",
+    "img": "/images/products/oneplus_tv.jpg"
+  },
+  {
+    "id": 66,
+    "code": "TV-5005",
+    "name": "Xiaomi 55\" X Pro 4K QLED Smart TV",
+    "brand": "Xiaomi",
+    "cat": "smart-tvs",
+    "img": "/images/products/xiaomi_tv.jpg"
+  },
+  {
+    "id": 67,
+    "code": "TV-5006",
+    "name": "TCL 55\" C835 Mini LED 4K Smart TV",
+    "brand": "TCL",
+    "cat": "smart-tvs",
+    "img": "/images/products/tcl_tv.jpg"
+  },
+  {
+    "id": 68,
+    "code": "TV-5007",
+    "name": "Hisense 55\" U6K 4K ULED Smart TV",
+    "brand": "Hisense",
+    "cat": "smart-tvs",
+    "img": "/images/products/hisense_tv.jpg"
+  },
+  {
+    "id": 69,
+    "code": "TV-5008",
+    "name": "Vu 55\" The GloLED 4K Smart TV",
+    "brand": "Vu",
+    "cat": "smart-tvs",
+    "img": "/images/products/vu_tv.jpg"
+  },
+  {
+    "id": 71,
+    "code": "TV-5010",
+    "name": "VisionMax 65\" Premium 4K QLED Smart TV",
+    "brand": "VisionMax",
+    "cat": "smart-tvs",
+    "img": "/images/products/premium_65_tv.jpg"
+  },
+  {
+    "id": 105,
+    "code": "APX-TV-001",
+    "name": "Sony Bravia 55\" 4K Ultra HD Smart LED Google TV with Dolby Audio",
+    "brand": "Sony",
+    "cat": "smart-tvs",
+    "img": "https://images.unsplash.com/photo-1593784991095-a205069470b6?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 106,
+    "code": "APX-TV-002",
+    "name": "LG 32\" HD Ready Smart LED TV with Dynamic Color Enhancer",
+    "brand": "LG",
+    "cat": "smart-tvs",
+    "img": "https://images.unsplash.com/photo-1528928441742-b4ccac1bb04c?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 89,
+    "code": "AP-AUD-01",
+    "name": "Sony HT-S40R 600W 5.1ch Real Surround Soundbar with Wireless Rear Speakers",
+    "brand": "Sony",
+    "cat": "soundbars-audio",
+    "img": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 90,
+    "code": "AP-AUD-02",
+    "name": "JBL Bar 500 Pro 590W Dolby Atmos Soundbar with 10\" Wireless Subwoofer",
+    "brand": "JBL",
+    "cat": "soundbars-audio",
+    "img": "https://images.unsplash.com/photo-1543512214-318c7553f230?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 122,
+    "code": "APX-AUD-001",
+    "name": "Sony 600W 5.1ch Real Surround Soundbar with Wireless Rear Speakers",
+    "brand": "Sony",
+    "cat": "soundbars-audio",
+    "img": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 115,
+    "code": "APX-VC-001",
+    "name": "Dyson V12 Detect Slim Cordless Vacuum Cleaner with Laser Illumination",
+    "brand": "Dyson",
+    "cat": "vacuum-cleaners",
+    "img": "https://images.unsplash.com/photo-1558317374-067fb5f30001?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 116,
+    "code": "APX-VC-002",
+    "name": "Ecovacs Deebot N8 Pro Robot Vacuum Cleaner & Mop with LiDAR Laser",
+    "brand": "Ecovacs",
+    "cat": "vacuum-cleaners",
+    "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 2,
+    "code": "AP-9302",
+    "name": "Front Load AI Direct Drive Washing Machine 8kg",
+    "brand": "LG",
+    "cat": "washing-machines",
+    "img": "https://images.unsplash.com/photo-1626806787461-102c1bfaaea1?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 72,
+    "code": "WM-6001",
+    "name": "LG 8 Kg AI DD Front Load Washing Machine",
+    "brand": "LG",
+    "cat": "washing-machines",
+    "img": "/images/products/lg_washing_machine.jpg"
+  },
+  {
+    "id": 73,
+    "code": "WM-6002",
+    "name": "Samsung 8 Kg EcoBubble Front Load Washer",
+    "brand": "Samsung",
+    "cat": "washing-machines",
+    "img": "/images/products/samsung_washing_machine.jpg"
+  },
+  {
+    "id": 74,
+    "code": "WM-6003",
+    "name": "IFB 7 Kg Senator WXS Front Load Washer",
+    "brand": "IFB",
+    "cat": "washing-machines",
+    "img": "/images/products/ifb_washing_machine.jpg"
+  },
+  {
+    "id": 75,
+    "code": "WM-6004",
+    "name": "Bosch 8 Kg Serie 6 Front Load Washer",
+    "brand": "Bosch",
+    "cat": "washing-machines",
+    "img": "/images/products/bosch_washing_machine.jpg"
+  },
+  {
+    "id": 76,
+    "code": "WM-6005",
+    "name": "Whirlpool 7.5 Kg Supreme Care Front Load",
+    "brand": "Whirlpool",
+    "cat": "washing-machines",
+    "img": "/images/products/whirlpool_washing_machine.jpg"
+  },
+  {
+    "id": 77,
+    "code": "WM-6006",
+    "name": "Haier 8 Kg Drum Wash Front Load Washer",
+    "brand": "Haier",
+    "cat": "washing-machines",
+    "img": "/images/products/haier_washing_machine.jpg"
+  },
+  {
+    "id": 78,
+    "code": "WM-6007",
+    "name": "Godrej 7 Kg Eon Allure Front Load Washer",
+    "brand": "Godrej",
+    "cat": "washing-machines",
+    "img": "/images/products/godrej_washing_machine.jpg"
+  },
+  {
+    "id": 79,
+    "code": "WM-6008",
+    "name": "CleanMaster 7.5 Kg Fully Automatic Top Load",
+    "brand": "CleanMaster",
+    "cat": "washing-machines",
+    "img": "/images/products/topload_washing_machine.jpg"
+  },
+  {
+    "id": 80,
+    "code": "WM-6009",
+    "name": "NovaSpin 8 Kg Premium Black Front Load Washer",
+    "brand": "NovaSpin",
+    "cat": "washing-machines",
+    "img": "/images/products/black_washing_machine.jpg"
+  },
+  {
+    "id": 81,
+    "code": "WM-6010",
+    "name": "UltraWash 10 Kg Washer Dryer Combo",
+    "brand": "UltraWash",
+    "cat": "washing-machines",
+    "img": "/images/products/washer_dryer_combo.jpg"
+  },
+  {
+    "id": 95,
+    "code": "AP-WM-05",
+    "name": "Samsung 7.0 Kg Fully Automatic Top Load Washing Machine with Wobble Tech",
+    "brand": "Samsung",
+    "cat": "washing-machines",
+    "img": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 100,
+    "code": "APX-WM-001",
+    "name": "Bosch 8.0 Kg 5 Star EcoSilence Drive Front Load Washing Machine",
+    "brand": "Bosch",
+    "cat": "washing-machines",
+    "img": "https://images.unsplash.com/photo-1545173168-9f1947eebb7f?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 101,
+    "code": "APX-WM-002",
+    "name": "LG 7.0 Kg 5 Star Smart Inverter Fully Automatic Top Load Washer",
+    "brand": "LG",
+    "cat": "washing-machines",
+    "img": "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 102,
+    "code": "APX-WM-003",
+    "name": "IFB 8.5/6.5 Kg 5 Star Inverter Washer Dryer Combo with Steam",
+    "brand": "IFB",
+    "cat": "washing-machines",
+    "img": "https://images.unsplash.com/photo-1517677208171-0bc6725a3e60?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": 118,
+    "code": "APX-WH-001",
+    "name": "AO Smith 25L 5 Star Storage Water Geyser with Blue Diamond Glass Tank",
+    "brand": "AO Smith",
+    "cat": "water-heaters",
+    "img": "https://images.unsplash.com/photo-1507652313519-d4e9174996dd?w=600&auto=format&fit=crop&q=80"
+  }
+]

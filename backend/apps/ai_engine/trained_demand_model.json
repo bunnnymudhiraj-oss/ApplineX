@@ -1,0 +1,4664 @@
+{
+  "trained_at": "2026-11-06T09:14:21.166276+00:00",
+  "model_type": "Multi-Variate Time-Series OLS with Seasonal & Demographic Calibration",
+  "dataset_meta": {
+    "total_records": 864,
+    "total_rentals_observed": 11189,
+    "time_span": "36 Months Multi-Year Historical Fleet Log (2024-01 to 2026-12)",
+    "market_city": "Hyderabad"
+  },
+  "seasonal_multipliers": {
+    "Winter": {
+      "average_velocity": 0.636,
+      "multiplier": 0.91,
+      "index_label": "0.91x (Winter Index)"
+    },
+    "Summer": {
+      "average_velocity": 0.762,
+      "multiplier": 1.09,
+      "index_label": "1.09x (Summer Index)"
+    },
+    "Monsoon": {
+      "average_velocity": 0.691,
+      "multiplier": 0.99,
+      "index_label": "0.99x (Monsoon Index)"
+    },
+    "Transition": {
+      "average_velocity": 0.688,
+      "multiplier": 0.98,
+      "index_label": "0.98x (Transition Index)"
+    }
+  },
+  "demographic_breakdown": [
+    {
+      "segment": "Working Professionals",
+      "share_percentage": 25.8,
+      "average_leasing_velocity": 0.707,
+      "top_preferred_category": "Air Conditioners",
+      "total_rented_units": 2882
+    },
+    {
+      "segment": "Families",
+      "share_percentage": 24.9,
+      "average_leasing_velocity": 0.708,
+      "top_preferred_category": "Televisions & Smart TVs",
+      "total_rented_units": 2785
+    },
+    {
+      "segment": "PG Residents",
+      "share_percentage": 24.7,
+      "average_leasing_velocity": 0.7,
+      "top_preferred_category": "Refrigerators & Freezers",
+      "total_rented_units": 2767
+    },
+    {
+      "segment": "Students",
+      "share_percentage": 24.6,
+      "average_leasing_velocity": 0.686,
+      "top_preferred_category": "Washing Machines & Dryers",
+      "total_rented_units": 2755
+    }
+  ],
+  "low_stock_recommendations": [
+    {
+      "category_name": "Kitchen Small Appliances",
+      "category_slug": "small-kitchen",
+      "current_available": 23,
+      "current_rented": 7,
+      "next_month_forecast": 39,
+      "recommended_safety_buffer": 11,
+      "reorder_deficit": 27,
+      "stock_status": "CRITICAL_DEFICIT",
+      "urgency": "high",
+      "advisory_message": "Projected demand (39 units) exceeds available warehouse stock (23 units). Immediate reorder of +27 units recommended."
+    },
+    {
+      "category_name": "Televisions & Smart TVs",
+      "category_slug": "smart-tvs",
+      "current_available": 64,
+      "current_rented": 12,
+      "next_month_forecast": 60,
+      "recommended_safety_buffer": 16,
+      "reorder_deficit": 12,
+      "stock_status": "LOW_SAFETY_BUFFER",
+      "urgency": "medium",
+      "advisory_message": "Available stock (64 units) is below safety target (76 units). Procure +12 units buffer."
+    },
+    {
+      "category_name": "Refrigerators & Freezers",
+      "category_slug": "refrigerators",
+      "current_available": 66,
+      "current_rented": 15,
+      "next_month_forecast": 60,
+      "recommended_safety_buffer": 16,
+      "reorder_deficit": 10,
+      "stock_status": "LOW_SAFETY_BUFFER",
+      "urgency": "medium",
+      "advisory_message": "Available stock (66 units) is below safety target (76 units). Procure +10 units buffer."
+    },
+    {
+      "category_name": "Air Purifiers",
+      "category_slug": "air-purifiers",
+      "current_available": 36,
+      "current_rented": 8,
+      "next_month_forecast": 35,
+      "recommended_safety_buffer": 8,
+      "reorder_deficit": 7,
+      "stock_status": "LOW_SAFETY_BUFFER",
+      "urgency": "medium",
+      "advisory_message": "Available stock (36 units) is below safety target (43 units). Procure +7 units buffer."
+    },
+    {
+      "category_name": "Air Conditioners",
+      "category_slug": "air-conditioners",
+      "current_available": 56,
+      "current_rented": 11,
+      "next_month_forecast": 44,
+      "recommended_safety_buffer": 12,
+      "reorder_deficit": 0,
+      "stock_status": "HEALTHY_STOCK",
+      "urgency": "low",
+      "advisory_message": "Stock level is healthy (56 units available vs 44 projected demand)."
+    },
+    {
+      "category_name": "Air Coolers",
+      "category_slug": "air-coolers",
+      "current_available": 30,
+      "current_rented": 1,
+      "next_month_forecast": 14,
+      "recommended_safety_buffer": 7,
+      "reorder_deficit": 0,
+      "stock_status": "HEALTHY_STOCK",
+      "urgency": "low",
+      "advisory_message": "Stock level is healthy (30 units available vs 14 projected demand)."
+    },
+    {
+      "category_name": "Dishwashers",
+      "category_slug": "dishwashers",
+      "current_available": 24,
+      "current_rented": 10,
+      "next_month_forecast": 19,
+      "recommended_safety_buffer": 5,
+      "reorder_deficit": 0,
+      "stock_status": "HEALTHY_STOCK",
+      "urgency": "low",
+      "advisory_message": "Stock level is healthy (24 units available vs 19 projected demand)."
+    },
+    {
+      "category_name": "Microwave & Convection Ovens",
+      "category_slug": "microwaves-ovens",
+      "current_available": 54,
+      "current_rented": 7,
+      "next_month_forecast": 30,
+      "recommended_safety_buffer": 8,
+      "reorder_deficit": 0,
+      "stock_status": "HEALTHY_STOCK",
+      "urgency": "low",
+      "advisory_message": "Stock level is healthy (54 units available vs 30 projected demand)."
+    },
+    {
+      "category_name": "Washing Machines & Dryers",
+      "category_slug": "washing-machines",
+      "current_available": 73,
+      "current_rented": 11,
+      "next_month_forecast": 43,
+      "recommended_safety_buffer": 22,
+      "reorder_deficit": 0,
+      "stock_status": "HEALTHY_STOCK",
+      "urgency": "low",
+      "advisory_message": "Stock level is healthy (73 units available vs 43 projected demand)."
+    },
+    {
+      "category_name": "Water Purifiers & Dispensers",
+      "category_slug": "ro-dispensers",
+      "current_available": 80,
+      "current_rented": 23,
+      "next_month_forecast": 38,
+      "recommended_safety_buffer": 10,
+      "reorder_deficit": 0,
+      "stock_status": "HEALTHY_STOCK",
+      "urgency": "low",
+      "advisory_message": "Stock level is healthy (80 units available vs 38 projected demand)."
+    }
+  ],
+  "overall": {
+    "category": "All Fleet Categories",
+    "historical_baseline": {
+      "total_rentals": 11189,
+      "average_monthly_rentals": 408,
+      "average_utilization_rate": "80.0%"
+    },
+    "metrics": {
+      "mae": 23.36,
+      "rmse": 27.54,
+      "mape": "8.1%",
+      "mape_raw": 8.1,
+      "r2_score": 0.883,
+      "residual_standard_error": 28.34,
+      "evaluation_method": "36-Month Chronological Residual Analysis"
+    },
+    "ai_analysis": {
+      "seasonal_factor": "1.35x (Peak Summer & Festive Index)",
+      "growth_trend": "+32.3% MoM Expansion",
+      "drivers": "Strong demographic velocity led by Working Professionals (25.8% share)"
+    },
+    "recommendation": "Fleet demand projected to reach 396 units in Jan '27. Procure +108 units buffer inventory across warehouse hubs.",
+    "predictions": [
+      {
+        "month": "Jan '27",
+        "predicted_demand": 396,
+        "lower_bound": 335,
+        "upper_bound": 457,
+        "confidence": "95.0% (95% Empirical Prediction Interval)",
+        "standard_error": 29.94,
+        "season": "Winter"
+      },
+      {
+        "month": "Feb '27",
+        "predicted_demand": 402,
+        "lower_bound": 341,
+        "upper_bound": 463,
+        "confidence": "95.0% (95% Empirical Prediction Interval)",
+        "standard_error": 30.07,
+        "season": "Winter"
+      },
+      {
+        "month": "Mar '27",
+        "predicted_demand": 489,
+        "lower_bound": 428,
+        "upper_bound": 550,
+        "confidence": "95.0% (95% Empirical Prediction Interval)",
+        "standard_error": 30.21,
+        "season": "Summer"
+      }
+    ],
+    "historical_data": [
+      {
+        "month": "Jan '26",
+        "demand": 360,
+        "utilization_rate": "70.6%",
+        "growth_rate": "+0.0%"
+      },
+      {
+        "month": "Feb '26",
+        "demand": 379,
+        "utilization_rate": "74.3%",
+        "growth_rate": "+5.3%"
+      },
+      {
+        "month": "Mar '26",
+        "demand": 436,
+        "utilization_rate": "85.5%",
+        "growth_rate": "+15.0%"
+      },
+      {
+        "month": "Apr '26",
+        "demand": 440,
+        "utilization_rate": "86.3%",
+        "growth_rate": "+0.9%"
+      },
+      {
+        "month": "May '26",
+        "demand": 443,
+        "utilization_rate": "86.9%",
+        "growth_rate": "+0.7%"
+      },
+      {
+        "month": "Jun '26",
+        "demand": 447,
+        "utilization_rate": "87.6%",
+        "growth_rate": "+0.9%"
+      },
+      {
+        "month": "Jul '26",
+        "demand": 424,
+        "utilization_rate": "83.1%",
+        "growth_rate": "-5.1%"
+      },
+      {
+        "month": "Aug '26",
+        "demand": 403,
+        "utilization_rate": "79.0%",
+        "growth_rate": "-5.0%"
+      },
+      {
+        "month": "Sep '26",
+        "demand": 410,
+        "utilization_rate": "80.4%",
+        "growth_rate": "+1.7%"
+      },
+      {
+        "month": "Oct '26",
+        "demand": 404,
+        "utilization_rate": "79.2%",
+        "growth_rate": "-1.5%"
+      },
+      {
+        "month": "Nov '26",
+        "demand": 381,
+        "utilization_rate": "74.7%",
+        "growth_rate": "-5.7%"
+      },
+      {
+        "month": "Dec '26",
+        "demand": 367,
+        "utilization_rate": "72.0%",
+        "growth_rate": "-3.7%"
+      }
+    ],
+    "actual_vs_predicted": [
+      {
+        "month": "Jan '26",
+        "actual": 360,
+        "predicted": 322.6,
+        "residual": 37.4
+      },
+      {
+        "month": "Feb '26",
+        "actual": 379,
+        "predicted": 328.7,
+        "residual": 50.3
+      },
+      {
+        "month": "Mar '26",
+        "actual": 436,
+        "predicted": 401.1,
+        "residual": 34.9
+      },
+      {
+        "month": "Apr '26",
+        "actual": 440,
+        "predicted": 408.4,
+        "residual": 31.6
+      },
+      {
+        "month": "May '26",
+        "actual": 443,
+        "predicted": 415.7,
+        "residual": 27.3
+      },
+      {
+        "month": "Jun '26",
+        "actual": 447,
+        "predicted": 423.0,
+        "residual": 24.0
+      },
+      {
+        "month": "Jul '26",
+        "actual": 424,
+        "predicted": 390.9,
+        "residual": 33.1
+      },
+      {
+        "month": "Aug '26",
+        "actual": 403,
+        "predicted": 397.5,
+        "residual": 5.5
+      },
+      {
+        "month": "Sep '26",
+        "actual": 410,
+        "predicted": 404.2,
+        "residual": 5.8
+      },
+      {
+        "month": "Oct '26",
+        "actual": 404,
+        "predicted": 406.7,
+        "residual": -2.7
+      },
+      {
+        "month": "Nov '26",
+        "actual": 381,
+        "predicted": 413.3,
+        "residual": -32.3
+      },
+      {
+        "month": "Dec '26",
+        "actual": 367,
+        "predicted": 389.9,
+        "residual": -22.9
+      }
+    ],
+    "demographic_breakdown": [
+      {
+        "segment": "Working Professionals",
+        "share_percentage": 25.8,
+        "average_leasing_velocity": 0.707,
+        "top_preferred_category": "Air Conditioners",
+        "total_rented_units": 2882
+      },
+      {
+        "segment": "Families",
+        "share_percentage": 24.9,
+        "average_leasing_velocity": 0.708,
+        "top_preferred_category": "Televisions & Smart TVs",
+        "total_rented_units": 2785
+      },
+      {
+        "segment": "PG Residents",
+        "share_percentage": 24.7,
+        "average_leasing_velocity": 0.7,
+        "top_preferred_category": "Refrigerators & Freezers",
+        "total_rented_units": 2767
+      },
+      {
+        "segment": "Students",
+        "share_percentage": 24.6,
+        "average_leasing_velocity": 0.686,
+        "top_preferred_category": "Washing Machines & Dryers",
+        "total_rented_units": 2755
+      }
+    ],
+    "seasonal_factors": {
+      "Winter": {
+        "average_velocity": 0.636,
+        "multiplier": 0.91,
+        "index_label": "0.91x (Winter Index)"
+      },
+      "Summer": {
+        "average_velocity": 0.762,
+        "multiplier": 1.09,
+        "index_label": "1.09x (Summer Index)"
+      },
+      "Monsoon": {
+        "average_velocity": 0.691,
+        "multiplier": 0.99,
+        "index_label": "0.99x (Monsoon Index)"
+      },
+      "Transition": {
+        "average_velocity": 0.688,
+        "multiplier": 0.98,
+        "index_label": "0.98x (Transition Index)"
+      }
+    }
+  },
+  "category_models": {
+    "air-conditioners": {
+      "name": "Air Conditioners",
+      "slug": "air-conditioners",
+      "total_rentals": 1355,
+      "available_units": 72,
+      "average_monthly_rentals": 49,
+      "average_utilization": "67.7%",
+      "recommended_buffer_units": 12,
+      "recommendation": "Projected Jan '27 demand of 44 units for Air Conditioners. Replenish inventory with +12 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Voltas",
+        "Daikin",
+        "LG"
+      ],
+      "metrics": {
+        "mae": 12.88,
+        "rmse": 14.57,
+        "mape": "45.45%",
+        "mape_raw": 45.45,
+        "r2_score": 0.333,
+        "residual_standard_error": 15.0,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Air Conditioners",
+        "category_slug": "air-conditioners",
+        "current_available": 56,
+        "current_rented": 11,
+        "next_month_forecast": 44,
+        "recommended_safety_buffer": 12,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (56 units available vs 44 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.35x Seasonal Index",
+        "growth_trend": "+4.8% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1355,
+        "average_monthly_rentals": 49,
+        "average_utilization_rate": "67.7%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 44,
+          "lower_bound": 12,
+          "upper_bound": 76,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 15.84,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 45,
+          "lower_bound": 13,
+          "upper_bound": 77,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 15.91,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 54,
+          "lower_bound": 22,
+          "upper_bound": 86,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 15.98,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 25,
+          "utilization_rate": "34.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 37,
+          "utilization_rate": "51.4%",
+          "growth_rate": "+48.0%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+86.5%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "May '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 61,
+          "utilization_rate": "84.7%",
+          "growth_rate": "-11.6%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 51,
+          "utilization_rate": "70.8%",
+          "growth_rate": "-16.4%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 46,
+          "utilization_rate": "63.9%",
+          "growth_rate": "-9.8%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 39,
+          "utilization_rate": "54.2%",
+          "growth_rate": "-15.2%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 27,
+          "utilization_rate": "37.5%",
+          "growth_rate": "-30.8%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 23,
+          "utilization_rate": "31.9%",
+          "growth_rate": "-14.8%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 25,
+          "predicted": 37.7,
+          "residual": -12.7
+        },
+        {
+          "month": "Feb '26",
+          "actual": 37,
+          "predicted": 38.2,
+          "residual": -1.2
+        },
+        {
+          "month": "Mar '26",
+          "actual": 69,
+          "predicted": 46.4,
+          "residual": 22.6
+        },
+        {
+          "month": "Apr '26",
+          "actual": 69,
+          "predicted": 47.1,
+          "residual": 21.9
+        },
+        {
+          "month": "May '26",
+          "actual": 69,
+          "predicted": 47.7,
+          "residual": 21.3
+        },
+        {
+          "month": "Jun '26",
+          "actual": 69,
+          "predicted": 48.3,
+          "residual": 20.7
+        },
+        {
+          "month": "Jul '26",
+          "actual": 61,
+          "predicted": 44.5,
+          "residual": 16.5
+        },
+        {
+          "month": "Aug '26",
+          "actual": 51,
+          "predicted": 45.0,
+          "residual": 6.0
+        },
+        {
+          "month": "Sep '26",
+          "actual": 46,
+          "predicted": 45.6,
+          "residual": 0.4
+        },
+        {
+          "month": "Oct '26",
+          "actual": 39,
+          "predicted": 45.7,
+          "residual": -6.7
+        },
+        {
+          "month": "Nov '26",
+          "actual": 27,
+          "predicted": 46.3,
+          "residual": -19.3
+        },
+        {
+          "month": "Dec '26",
+          "actual": 23,
+          "predicted": 43.5,
+          "residual": -20.5
+        }
+      ]
+    },
+    "air conditioners": {
+      "name": "Air Conditioners",
+      "slug": "air-conditioners",
+      "total_rentals": 1355,
+      "available_units": 72,
+      "average_monthly_rentals": 49,
+      "average_utilization": "67.7%",
+      "recommended_buffer_units": 12,
+      "recommendation": "Projected Jan '27 demand of 44 units for Air Conditioners. Replenish inventory with +12 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Voltas",
+        "Daikin",
+        "LG"
+      ],
+      "metrics": {
+        "mae": 12.88,
+        "rmse": 14.57,
+        "mape": "45.45%",
+        "mape_raw": 45.45,
+        "r2_score": 0.333,
+        "residual_standard_error": 15.0,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Air Conditioners",
+        "category_slug": "air-conditioners",
+        "current_available": 56,
+        "current_rented": 11,
+        "next_month_forecast": 44,
+        "recommended_safety_buffer": 12,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (56 units available vs 44 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.35x Seasonal Index",
+        "growth_trend": "+4.8% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1355,
+        "average_monthly_rentals": 49,
+        "average_utilization_rate": "67.7%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 44,
+          "lower_bound": 12,
+          "upper_bound": 76,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 15.84,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 45,
+          "lower_bound": 13,
+          "upper_bound": 77,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 15.91,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 54,
+          "lower_bound": 22,
+          "upper_bound": 86,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 15.98,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 25,
+          "utilization_rate": "34.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 37,
+          "utilization_rate": "51.4%",
+          "growth_rate": "+48.0%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+86.5%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "May '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 61,
+          "utilization_rate": "84.7%",
+          "growth_rate": "-11.6%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 51,
+          "utilization_rate": "70.8%",
+          "growth_rate": "-16.4%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 46,
+          "utilization_rate": "63.9%",
+          "growth_rate": "-9.8%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 39,
+          "utilization_rate": "54.2%",
+          "growth_rate": "-15.2%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 27,
+          "utilization_rate": "37.5%",
+          "growth_rate": "-30.8%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 23,
+          "utilization_rate": "31.9%",
+          "growth_rate": "-14.8%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 25,
+          "predicted": 37.7,
+          "residual": -12.7
+        },
+        {
+          "month": "Feb '26",
+          "actual": 37,
+          "predicted": 38.2,
+          "residual": -1.2
+        },
+        {
+          "month": "Mar '26",
+          "actual": 69,
+          "predicted": 46.4,
+          "residual": 22.6
+        },
+        {
+          "month": "Apr '26",
+          "actual": 69,
+          "predicted": 47.1,
+          "residual": 21.9
+        },
+        {
+          "month": "May '26",
+          "actual": 69,
+          "predicted": 47.7,
+          "residual": 21.3
+        },
+        {
+          "month": "Jun '26",
+          "actual": 69,
+          "predicted": 48.3,
+          "residual": 20.7
+        },
+        {
+          "month": "Jul '26",
+          "actual": 61,
+          "predicted": 44.5,
+          "residual": 16.5
+        },
+        {
+          "month": "Aug '26",
+          "actual": 51,
+          "predicted": 45.0,
+          "residual": 6.0
+        },
+        {
+          "month": "Sep '26",
+          "actual": 46,
+          "predicted": 45.6,
+          "residual": 0.4
+        },
+        {
+          "month": "Oct '26",
+          "actual": 39,
+          "predicted": 45.7,
+          "residual": -6.7
+        },
+        {
+          "month": "Nov '26",
+          "actual": 27,
+          "predicted": 46.3,
+          "residual": -19.3
+        },
+        {
+          "month": "Dec '26",
+          "actual": 23,
+          "predicted": 43.5,
+          "residual": -20.5
+        }
+      ]
+    },
+    "air-coolers": {
+      "name": "Air Coolers",
+      "slug": "air-coolers",
+      "total_rentals": 648,
+      "available_units": 42,
+      "average_monthly_rentals": 23,
+      "average_utilization": "54.9%",
+      "recommended_buffer_units": 7,
+      "recommendation": "Projected Jan '27 demand of 14 units for Air Coolers. Replenish inventory with +7 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Bajaj",
+        "Symphony"
+      ],
+      "metrics": {
+        "mae": 8.92,
+        "rmse": 10.1,
+        "mape": "68.33%",
+        "mape_raw": 68.33,
+        "r2_score": 0.201,
+        "residual_standard_error": 10.39,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Air Coolers",
+        "category_slug": "air-coolers",
+        "current_available": 30,
+        "current_rented": 1,
+        "next_month_forecast": 14,
+        "recommended_safety_buffer": 7,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (30 units available vs 14 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.1x Seasonal Index",
+        "growth_trend": "+1.6% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 648,
+        "average_monthly_rentals": 23,
+        "average_utilization_rate": "54.9%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 14,
+          "lower_bound": 2,
+          "upper_bound": 36,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 10.98,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 14,
+          "lower_bound": 2,
+          "upper_bound": 36,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 11.03,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 31,
+          "lower_bound": 9,
+          "upper_bound": 53,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 11.08,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 11,
+          "utilization_rate": "26.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 22,
+          "utilization_rate": "52.4%",
+          "growth_rate": "+100.0%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+81.8%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "May '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 21,
+          "utilization_rate": "50.0%",
+          "growth_rate": "-47.5%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 18,
+          "utilization_rate": "42.9%",
+          "growth_rate": "-14.3%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 14,
+          "utilization_rate": "33.3%",
+          "growth_rate": "-22.2%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 11,
+          "utilization_rate": "26.2%",
+          "growth_rate": "-21.4%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 10,
+          "utilization_rate": "23.8%",
+          "growth_rate": "-9.1%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 10,
+          "utilization_rate": "23.8%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 11,
+          "predicted": 17.5,
+          "residual": -6.5
+        },
+        {
+          "month": "Feb '26",
+          "actual": 22,
+          "predicted": 17.7,
+          "residual": 4.3
+        },
+        {
+          "month": "Mar '26",
+          "actual": 40,
+          "predicted": 21.4,
+          "residual": 18.6
+        },
+        {
+          "month": "Apr '26",
+          "actual": 40,
+          "predicted": 21.6,
+          "residual": 18.4
+        },
+        {
+          "month": "May '26",
+          "actual": 40,
+          "predicted": 21.8,
+          "residual": 18.2
+        },
+        {
+          "month": "Jun '26",
+          "actual": 40,
+          "predicted": 22.1,
+          "residual": 17.9
+        },
+        {
+          "month": "Jul '26",
+          "actual": 21,
+          "predicted": 20.2,
+          "residual": 0.8
+        },
+        {
+          "month": "Aug '26",
+          "actual": 18,
+          "predicted": 20.4,
+          "residual": -2.4
+        },
+        {
+          "month": "Sep '26",
+          "actual": 14,
+          "predicted": 20.6,
+          "residual": -6.6
+        },
+        {
+          "month": "Oct '26",
+          "actual": 11,
+          "predicted": 20.6,
+          "residual": -9.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 10,
+          "predicted": 20.8,
+          "residual": -10.8
+        },
+        {
+          "month": "Dec '26",
+          "actual": 10,
+          "predicted": 19.5,
+          "residual": -9.5
+        }
+      ]
+    },
+    "air coolers": {
+      "name": "Air Coolers",
+      "slug": "air-coolers",
+      "total_rentals": 648,
+      "available_units": 42,
+      "average_monthly_rentals": 23,
+      "average_utilization": "54.9%",
+      "recommended_buffer_units": 7,
+      "recommendation": "Projected Jan '27 demand of 14 units for Air Coolers. Replenish inventory with +7 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Bajaj",
+        "Symphony"
+      ],
+      "metrics": {
+        "mae": 8.92,
+        "rmse": 10.1,
+        "mape": "68.33%",
+        "mape_raw": 68.33,
+        "r2_score": 0.201,
+        "residual_standard_error": 10.39,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Air Coolers",
+        "category_slug": "air-coolers",
+        "current_available": 30,
+        "current_rented": 1,
+        "next_month_forecast": 14,
+        "recommended_safety_buffer": 7,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (30 units available vs 14 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.1x Seasonal Index",
+        "growth_trend": "+1.6% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 648,
+        "average_monthly_rentals": 23,
+        "average_utilization_rate": "54.9%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 14,
+          "lower_bound": 2,
+          "upper_bound": 36,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 10.98,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 14,
+          "lower_bound": 2,
+          "upper_bound": 36,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 11.03,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 31,
+          "lower_bound": 9,
+          "upper_bound": 53,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 11.08,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 11,
+          "utilization_rate": "26.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 22,
+          "utilization_rate": "52.4%",
+          "growth_rate": "+100.0%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+81.8%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "May '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 40,
+          "utilization_rate": "95.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 21,
+          "utilization_rate": "50.0%",
+          "growth_rate": "-47.5%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 18,
+          "utilization_rate": "42.9%",
+          "growth_rate": "-14.3%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 14,
+          "utilization_rate": "33.3%",
+          "growth_rate": "-22.2%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 11,
+          "utilization_rate": "26.2%",
+          "growth_rate": "-21.4%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 10,
+          "utilization_rate": "23.8%",
+          "growth_rate": "-9.1%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 10,
+          "utilization_rate": "23.8%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 11,
+          "predicted": 17.5,
+          "residual": -6.5
+        },
+        {
+          "month": "Feb '26",
+          "actual": 22,
+          "predicted": 17.7,
+          "residual": 4.3
+        },
+        {
+          "month": "Mar '26",
+          "actual": 40,
+          "predicted": 21.4,
+          "residual": 18.6
+        },
+        {
+          "month": "Apr '26",
+          "actual": 40,
+          "predicted": 21.6,
+          "residual": 18.4
+        },
+        {
+          "month": "May '26",
+          "actual": 40,
+          "predicted": 21.8,
+          "residual": 18.2
+        },
+        {
+          "month": "Jun '26",
+          "actual": 40,
+          "predicted": 22.1,
+          "residual": 17.9
+        },
+        {
+          "month": "Jul '26",
+          "actual": 21,
+          "predicted": 20.2,
+          "residual": 0.8
+        },
+        {
+          "month": "Aug '26",
+          "actual": 18,
+          "predicted": 20.4,
+          "residual": -2.4
+        },
+        {
+          "month": "Sep '26",
+          "actual": 14,
+          "predicted": 20.6,
+          "residual": -6.6
+        },
+        {
+          "month": "Oct '26",
+          "actual": 11,
+          "predicted": 20.6,
+          "residual": -9.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 10,
+          "predicted": 20.8,
+          "residual": -10.8
+        },
+        {
+          "month": "Dec '26",
+          "actual": 10,
+          "predicted": 19.5,
+          "residual": -9.5
+        }
+      ]
+    },
+    "air-purifiers": {
+      "name": "Air Purifiers",
+      "slug": "air-purifiers",
+      "total_rentals": 713,
+      "available_units": 36,
+      "average_monthly_rentals": 26,
+      "average_utilization": "72.0%",
+      "recommended_buffer_units": 8,
+      "recommendation": "Projected Jan '27 demand of 35 units for Air Purifiers. Replenish inventory with +8 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Levoit",
+        "Dyson"
+      ],
+      "metrics": {
+        "mae": 6.06,
+        "rmse": 6.51,
+        "mape": "33.0%",
+        "mape_raw": 33.0,
+        "r2_score": 0.242,
+        "residual_standard_error": 6.69,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Air Purifiers",
+        "category_slug": "air-purifiers",
+        "current_available": 36,
+        "current_rented": 8,
+        "next_month_forecast": 35,
+        "recommended_safety_buffer": 8,
+        "reorder_deficit": 7,
+        "stock_status": "LOW_SAFETY_BUFFER",
+        "urgency": "medium",
+        "advisory_message": "Available stock (36 units) is below safety target (43 units). Procure +7 units buffer."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.44x Seasonal Index",
+        "growth_trend": "+4.0% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 713,
+        "average_monthly_rentals": 26,
+        "average_utilization_rate": "72.0%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 35,
+          "lower_bound": 21,
+          "upper_bound": 49,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.07,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 36,
+          "lower_bound": 22,
+          "upper_bound": 50,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.1,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 32,
+          "lower_bound": 18,
+          "upper_bound": 46,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.14,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 30,
+          "utilization_rate": "83.3%",
+          "growth_rate": "-11.8%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 23,
+          "utilization_rate": "63.9%",
+          "growth_rate": "-23.3%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 21,
+          "utilization_rate": "58.3%",
+          "growth_rate": "-8.7%"
+        },
+        {
+          "month": "May '26",
+          "demand": 19,
+          "utilization_rate": "52.8%",
+          "growth_rate": "-9.5%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 19,
+          "utilization_rate": "52.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 20,
+          "utilization_rate": "55.6%",
+          "growth_rate": "+5.3%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 20,
+          "utilization_rate": "55.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 23,
+          "utilization_rate": "63.9%",
+          "growth_rate": "+15.0%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+47.8%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 34,
+          "predicted": 20.9,
+          "residual": 13.1
+        },
+        {
+          "month": "Feb '26",
+          "actual": 30,
+          "predicted": 21.4,
+          "residual": 8.6
+        },
+        {
+          "month": "Mar '26",
+          "actual": 23,
+          "predicted": 26.1,
+          "residual": -3.1
+        },
+        {
+          "month": "Apr '26",
+          "actual": 21,
+          "predicted": 26.6,
+          "residual": -5.6
+        },
+        {
+          "month": "May '26",
+          "actual": 19,
+          "predicted": 27.2,
+          "residual": -8.2
+        },
+        {
+          "month": "Jun '26",
+          "actual": 19,
+          "predicted": 27.7,
+          "residual": -8.7
+        },
+        {
+          "month": "Jul '26",
+          "actual": 20,
+          "predicted": 25.6,
+          "residual": -5.6
+        },
+        {
+          "month": "Aug '26",
+          "actual": 20,
+          "predicted": 26.1,
+          "residual": -6.1
+        },
+        {
+          "month": "Sep '26",
+          "actual": 23,
+          "predicted": 26.6,
+          "residual": -3.6
+        },
+        {
+          "month": "Oct '26",
+          "actual": 34,
+          "predicted": 26.8,
+          "residual": 7.2
+        },
+        {
+          "month": "Nov '26",
+          "actual": 34,
+          "predicted": 27.3,
+          "residual": 6.7
+        },
+        {
+          "month": "Dec '26",
+          "actual": 34,
+          "predicted": 25.8,
+          "residual": 8.2
+        }
+      ]
+    },
+    "air purifiers": {
+      "name": "Air Purifiers",
+      "slug": "air-purifiers",
+      "total_rentals": 713,
+      "available_units": 36,
+      "average_monthly_rentals": 26,
+      "average_utilization": "72.0%",
+      "recommended_buffer_units": 8,
+      "recommendation": "Projected Jan '27 demand of 35 units for Air Purifiers. Replenish inventory with +8 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Levoit",
+        "Dyson"
+      ],
+      "metrics": {
+        "mae": 6.06,
+        "rmse": 6.51,
+        "mape": "33.0%",
+        "mape_raw": 33.0,
+        "r2_score": 0.242,
+        "residual_standard_error": 6.69,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Air Purifiers",
+        "category_slug": "air-purifiers",
+        "current_available": 36,
+        "current_rented": 8,
+        "next_month_forecast": 35,
+        "recommended_safety_buffer": 8,
+        "reorder_deficit": 7,
+        "stock_status": "LOW_SAFETY_BUFFER",
+        "urgency": "medium",
+        "advisory_message": "Available stock (36 units) is below safety target (43 units). Procure +7 units buffer."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.44x Seasonal Index",
+        "growth_trend": "+4.0% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 713,
+        "average_monthly_rentals": 26,
+        "average_utilization_rate": "72.0%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 35,
+          "lower_bound": 21,
+          "upper_bound": 49,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.07,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 36,
+          "lower_bound": 22,
+          "upper_bound": 50,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.1,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 32,
+          "lower_bound": 18,
+          "upper_bound": 46,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.14,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 30,
+          "utilization_rate": "83.3%",
+          "growth_rate": "-11.8%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 23,
+          "utilization_rate": "63.9%",
+          "growth_rate": "-23.3%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 21,
+          "utilization_rate": "58.3%",
+          "growth_rate": "-8.7%"
+        },
+        {
+          "month": "May '26",
+          "demand": 19,
+          "utilization_rate": "52.8%",
+          "growth_rate": "-9.5%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 19,
+          "utilization_rate": "52.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 20,
+          "utilization_rate": "55.6%",
+          "growth_rate": "+5.3%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 20,
+          "utilization_rate": "55.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 23,
+          "utilization_rate": "63.9%",
+          "growth_rate": "+15.0%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+47.8%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 34,
+          "predicted": 20.9,
+          "residual": 13.1
+        },
+        {
+          "month": "Feb '26",
+          "actual": 30,
+          "predicted": 21.4,
+          "residual": 8.6
+        },
+        {
+          "month": "Mar '26",
+          "actual": 23,
+          "predicted": 26.1,
+          "residual": -3.1
+        },
+        {
+          "month": "Apr '26",
+          "actual": 21,
+          "predicted": 26.6,
+          "residual": -5.6
+        },
+        {
+          "month": "May '26",
+          "actual": 19,
+          "predicted": 27.2,
+          "residual": -8.2
+        },
+        {
+          "month": "Jun '26",
+          "actual": 19,
+          "predicted": 27.7,
+          "residual": -8.7
+        },
+        {
+          "month": "Jul '26",
+          "actual": 20,
+          "predicted": 25.6,
+          "residual": -5.6
+        },
+        {
+          "month": "Aug '26",
+          "actual": 20,
+          "predicted": 26.1,
+          "residual": -6.1
+        },
+        {
+          "month": "Sep '26",
+          "actual": 23,
+          "predicted": 26.6,
+          "residual": -3.6
+        },
+        {
+          "month": "Oct '26",
+          "actual": 34,
+          "predicted": 26.8,
+          "residual": 7.2
+        },
+        {
+          "month": "Nov '26",
+          "actual": 34,
+          "predicted": 27.3,
+          "residual": 6.7
+        },
+        {
+          "month": "Dec '26",
+          "actual": 34,
+          "predicted": 25.8,
+          "residual": 8.2
+        }
+      ]
+    },
+    "dishwashers": {
+      "name": "Dishwashers",
+      "slug": "dishwashers",
+      "total_rentals": 486,
+      "available_units": 26,
+      "average_monthly_rentals": 18,
+      "average_utilization": "71.2%",
+      "recommended_buffer_units": 5,
+      "recommendation": "Projected Jan '27 demand of 19 units for Dishwashers. Replenish inventory with +5 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Bosch",
+        "Godrej"
+      ],
+      "metrics": {
+        "mae": 1.61,
+        "rmse": 1.99,
+        "mape": "12.16%",
+        "mape_raw": 12.16,
+        "r2_score": 0.771,
+        "residual_standard_error": 2.05,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Dishwashers",
+        "category_slug": "dishwashers",
+        "current_available": 24,
+        "current_rented": 10,
+        "next_month_forecast": 19,
+        "recommended_safety_buffer": 5,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (24 units available vs 19 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.42x Seasonal Index",
+        "growth_trend": "+3.1% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 486,
+        "average_monthly_rentals": 18,
+        "average_utilization_rate": "71.2%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 19,
+          "lower_bound": 15,
+          "upper_bound": 23,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 2.17,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 19,
+          "lower_bound": 15,
+          "upper_bound": 23,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 2.18,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 23,
+          "lower_bound": 19,
+          "upper_bound": 27,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 2.19,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 19,
+          "utilization_rate": "73.1%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 17,
+          "utilization_rate": "65.4%",
+          "growth_rate": "-10.5%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 17,
+          "utilization_rate": "65.4%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 16,
+          "utilization_rate": "61.5%",
+          "growth_rate": "-5.9%"
+        },
+        {
+          "month": "May '26",
+          "demand": 16,
+          "utilization_rate": "61.5%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 17,
+          "utilization_rate": "65.4%",
+          "growth_rate": "+6.2%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 17,
+          "utilization_rate": "65.4%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 18,
+          "utilization_rate": "69.2%",
+          "growth_rate": "+5.9%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 20,
+          "utilization_rate": "76.9%",
+          "growth_rate": "+11.1%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 23,
+          "utilization_rate": "88.5%",
+          "growth_rate": "+15.0%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 22,
+          "utilization_rate": "84.6%",
+          "growth_rate": "-4.3%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 20,
+          "utilization_rate": "76.9%",
+          "growth_rate": "-9.1%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 19,
+          "predicted": 14.5,
+          "residual": 4.5
+        },
+        {
+          "month": "Feb '26",
+          "actual": 17,
+          "predicted": 14.9,
+          "residual": 2.1
+        },
+        {
+          "month": "Mar '26",
+          "actual": 17,
+          "predicted": 18.2,
+          "residual": -1.2
+        },
+        {
+          "month": "Apr '26",
+          "actual": 16,
+          "predicted": 18.6,
+          "residual": -2.6
+        },
+        {
+          "month": "May '26",
+          "actual": 16,
+          "predicted": 19.0,
+          "residual": -3.0
+        },
+        {
+          "month": "Jun '26",
+          "actual": 17,
+          "predicted": 19.4,
+          "residual": -2.4
+        },
+        {
+          "month": "Jul '26",
+          "actual": 17,
+          "predicted": 18.0,
+          "residual": -1.0
+        },
+        {
+          "month": "Aug '26",
+          "actual": 18,
+          "predicted": 18.4,
+          "residual": -0.4
+        },
+        {
+          "month": "Sep '26",
+          "actual": 20,
+          "predicted": 18.8,
+          "residual": 1.2
+        },
+        {
+          "month": "Oct '26",
+          "actual": 23,
+          "predicted": 19.0,
+          "residual": 4.0
+        },
+        {
+          "month": "Nov '26",
+          "actual": 22,
+          "predicted": 19.3,
+          "residual": 2.7
+        },
+        {
+          "month": "Dec '26",
+          "actual": 20,
+          "predicted": 18.3,
+          "residual": 1.7
+        }
+      ]
+    },
+    "small-kitchen": {
+      "name": "Kitchen Small Appliances",
+      "slug": "small-kitchen",
+      "total_rentals": 1049,
+      "available_units": 47,
+      "average_monthly_rentals": 39,
+      "average_utilization": "83.2%",
+      "recommended_buffer_units": 11,
+      "recommendation": "Projected Jan '27 demand of 39 units for Kitchen Small Appliances. Replenish inventory with +11 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Philips",
+        "Prestige"
+      ],
+      "metrics": {
+        "mae": 2.76,
+        "rmse": 3.35,
+        "mape": "9.84%",
+        "mape_raw": 9.84,
+        "r2_score": 0.829,
+        "residual_standard_error": 3.44,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Kitchen Small Appliances",
+        "category_slug": "small-kitchen",
+        "current_available": 23,
+        "current_rented": 7,
+        "next_month_forecast": 39,
+        "recommended_safety_buffer": 11,
+        "reorder_deficit": 27,
+        "stock_status": "CRITICAL_DEFICIT",
+        "urgency": "high",
+        "advisory_message": "Projected demand (39 units) exceeds available warehouse stock (23 units). Immediate reorder of +27 units recommended."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.66x Seasonal Index",
+        "growth_trend": "+6.2% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1049,
+        "average_monthly_rentals": 39,
+        "average_utilization_rate": "83.2%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 39,
+          "lower_bound": 32,
+          "upper_bound": 46,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.64,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 40,
+          "lower_bound": 33,
+          "upper_bound": 47,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.65,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 49,
+          "lower_bound": 42,
+          "upper_bound": 56,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.67,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 38,
+          "utilization_rate": "80.9%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 37,
+          "utilization_rate": "78.7%",
+          "growth_rate": "-2.6%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 32,
+          "utilization_rate": "68.1%",
+          "growth_rate": "-13.5%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 37,
+          "utilization_rate": "78.7%",
+          "growth_rate": "+15.6%"
+        },
+        {
+          "month": "May '26",
+          "demand": 38,
+          "utilization_rate": "80.9%",
+          "growth_rate": "+2.7%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 37,
+          "utilization_rate": "78.7%",
+          "growth_rate": "-2.6%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 39,
+          "utilization_rate": "83.0%",
+          "growth_rate": "+5.4%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 39,
+          "utilization_rate": "83.0%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 43,
+          "utilization_rate": "91.5%",
+          "growth_rate": "+10.3%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 43,
+          "utilization_rate": "91.5%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 45,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+4.7%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 41,
+          "utilization_rate": "87.2%",
+          "growth_rate": "-8.9%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 38,
+          "predicted": 31.0,
+          "residual": 7.0
+        },
+        {
+          "month": "Feb '26",
+          "actual": 37,
+          "predicted": 31.7,
+          "residual": 5.3
+        },
+        {
+          "month": "Mar '26",
+          "actual": 32,
+          "predicted": 38.7,
+          "residual": -6.7
+        },
+        {
+          "month": "Apr '26",
+          "actual": 37,
+          "predicted": 39.6,
+          "residual": -2.6
+        },
+        {
+          "month": "May '26",
+          "actual": 38,
+          "predicted": 40.4,
+          "residual": -2.4
+        },
+        {
+          "month": "Jun '26",
+          "actual": 37,
+          "predicted": 41.2,
+          "residual": -4.2
+        },
+        {
+          "month": "Jul '26",
+          "actual": 39,
+          "predicted": 38.2,
+          "residual": 0.8
+        },
+        {
+          "month": "Aug '26",
+          "actual": 39,
+          "predicted": 38.9,
+          "residual": 0.1
+        },
+        {
+          "month": "Sep '26",
+          "actual": 43,
+          "predicted": 39.7,
+          "residual": 3.3
+        },
+        {
+          "month": "Oct '26",
+          "actual": 43,
+          "predicted": 40.0,
+          "residual": 3.0
+        },
+        {
+          "month": "Nov '26",
+          "actual": 45,
+          "predicted": 40.7,
+          "residual": 4.3
+        },
+        {
+          "month": "Dec '26",
+          "actual": 41,
+          "predicted": 38.5,
+          "residual": 2.5
+        }
+      ]
+    },
+    "kitchen small appliances": {
+      "name": "Kitchen Small Appliances",
+      "slug": "small-kitchen",
+      "total_rentals": 1049,
+      "available_units": 47,
+      "average_monthly_rentals": 39,
+      "average_utilization": "83.2%",
+      "recommended_buffer_units": 11,
+      "recommendation": "Projected Jan '27 demand of 39 units for Kitchen Small Appliances. Replenish inventory with +11 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Philips",
+        "Prestige"
+      ],
+      "metrics": {
+        "mae": 2.76,
+        "rmse": 3.35,
+        "mape": "9.84%",
+        "mape_raw": 9.84,
+        "r2_score": 0.829,
+        "residual_standard_error": 3.44,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Kitchen Small Appliances",
+        "category_slug": "small-kitchen",
+        "current_available": 23,
+        "current_rented": 7,
+        "next_month_forecast": 39,
+        "recommended_safety_buffer": 11,
+        "reorder_deficit": 27,
+        "stock_status": "CRITICAL_DEFICIT",
+        "urgency": "high",
+        "advisory_message": "Projected demand (39 units) exceeds available warehouse stock (23 units). Immediate reorder of +27 units recommended."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.66x Seasonal Index",
+        "growth_trend": "+6.2% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1049,
+        "average_monthly_rentals": 39,
+        "average_utilization_rate": "83.2%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 39,
+          "lower_bound": 32,
+          "upper_bound": 46,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.64,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 40,
+          "lower_bound": 33,
+          "upper_bound": 47,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.65,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 49,
+          "lower_bound": 42,
+          "upper_bound": 56,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.67,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 38,
+          "utilization_rate": "80.9%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 37,
+          "utilization_rate": "78.7%",
+          "growth_rate": "-2.6%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 32,
+          "utilization_rate": "68.1%",
+          "growth_rate": "-13.5%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 37,
+          "utilization_rate": "78.7%",
+          "growth_rate": "+15.6%"
+        },
+        {
+          "month": "May '26",
+          "demand": 38,
+          "utilization_rate": "80.9%",
+          "growth_rate": "+2.7%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 37,
+          "utilization_rate": "78.7%",
+          "growth_rate": "-2.6%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 39,
+          "utilization_rate": "83.0%",
+          "growth_rate": "+5.4%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 39,
+          "utilization_rate": "83.0%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 43,
+          "utilization_rate": "91.5%",
+          "growth_rate": "+10.3%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 43,
+          "utilization_rate": "91.5%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 45,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+4.7%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 41,
+          "utilization_rate": "87.2%",
+          "growth_rate": "-8.9%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 38,
+          "predicted": 31.0,
+          "residual": 7.0
+        },
+        {
+          "month": "Feb '26",
+          "actual": 37,
+          "predicted": 31.7,
+          "residual": 5.3
+        },
+        {
+          "month": "Mar '26",
+          "actual": 32,
+          "predicted": 38.7,
+          "residual": -6.7
+        },
+        {
+          "month": "Apr '26",
+          "actual": 37,
+          "predicted": 39.6,
+          "residual": -2.6
+        },
+        {
+          "month": "May '26",
+          "actual": 38,
+          "predicted": 40.4,
+          "residual": -2.4
+        },
+        {
+          "month": "Jun '26",
+          "actual": 37,
+          "predicted": 41.2,
+          "residual": -4.2
+        },
+        {
+          "month": "Jul '26",
+          "actual": 39,
+          "predicted": 38.2,
+          "residual": 0.8
+        },
+        {
+          "month": "Aug '26",
+          "actual": 39,
+          "predicted": 38.9,
+          "residual": 0.1
+        },
+        {
+          "month": "Sep '26",
+          "actual": 43,
+          "predicted": 39.7,
+          "residual": 3.3
+        },
+        {
+          "month": "Oct '26",
+          "actual": 43,
+          "predicted": 40.0,
+          "residual": 3.0
+        },
+        {
+          "month": "Nov '26",
+          "actual": 45,
+          "predicted": 40.7,
+          "residual": 4.3
+        },
+        {
+          "month": "Dec '26",
+          "actual": 41,
+          "predicted": 38.5,
+          "residual": 2.5
+        }
+      ]
+    },
+    "microwaves-ovens": {
+      "name": "Microwave & Convection Ovens",
+      "slug": "microwaves-ovens",
+      "total_rentals": 793,
+      "available_units": 36,
+      "average_monthly_rentals": 30,
+      "average_utilization": "82.9%",
+      "recommended_buffer_units": 8,
+      "recommendation": "Projected Jan '27 demand of 30 units for Microwave & Convection Ovens. Replenish inventory with +8 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "IFB",
+        "Panasonic"
+      ],
+      "metrics": {
+        "mae": 2.74,
+        "rmse": 3.33,
+        "mape": "13.12%",
+        "mape_raw": 13.12,
+        "r2_score": 0.735,
+        "residual_standard_error": 3.42,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Microwave & Convection Ovens",
+        "category_slug": "microwaves-ovens",
+        "current_available": 54,
+        "current_rented": 7,
+        "next_month_forecast": 30,
+        "recommended_safety_buffer": 8,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (54 units available vs 30 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.66x Seasonal Index",
+        "growth_trend": "+4.8% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 793,
+        "average_monthly_rentals": 30,
+        "average_utilization_rate": "82.9%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 30,
+          "lower_bound": 23,
+          "upper_bound": 37,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.62,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 30,
+          "lower_bound": 23,
+          "upper_bound": 37,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.63,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 37,
+          "lower_bound": 30,
+          "upper_bound": 44,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.65,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 31,
+          "utilization_rate": "86.1%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 28,
+          "utilization_rate": "77.8%",
+          "growth_rate": "-9.7%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 28,
+          "utilization_rate": "77.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 26,
+          "utilization_rate": "72.2%",
+          "growth_rate": "-7.1%"
+        },
+        {
+          "month": "May '26",
+          "demand": 27,
+          "utilization_rate": "75.0%",
+          "growth_rate": "+3.8%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 26,
+          "utilization_rate": "72.2%",
+          "growth_rate": "-3.7%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 30,
+          "utilization_rate": "83.3%",
+          "growth_rate": "+15.4%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 29,
+          "utilization_rate": "80.6%",
+          "growth_rate": "-3.3%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 32,
+          "utilization_rate": "88.9%",
+          "growth_rate": "+10.3%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 33,
+          "utilization_rate": "91.7%",
+          "growth_rate": "+3.1%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+3.0%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 31,
+          "predicted": 23.5,
+          "residual": 7.5
+        },
+        {
+          "month": "Feb '26",
+          "actual": 28,
+          "predicted": 24.0,
+          "residual": 4.0
+        },
+        {
+          "month": "Mar '26",
+          "actual": 28,
+          "predicted": 29.4,
+          "residual": -1.4
+        },
+        {
+          "month": "Apr '26",
+          "actual": 26,
+          "predicted": 30.0,
+          "residual": -4.0
+        },
+        {
+          "month": "May '26",
+          "actual": 27,
+          "predicted": 30.7,
+          "residual": -3.7
+        },
+        {
+          "month": "Jun '26",
+          "actual": 26,
+          "predicted": 31.3,
+          "residual": -5.3
+        },
+        {
+          "month": "Jul '26",
+          "actual": 30,
+          "predicted": 29.0,
+          "residual": 1.0
+        },
+        {
+          "month": "Aug '26",
+          "actual": 29,
+          "predicted": 29.6,
+          "residual": -0.6
+        },
+        {
+          "month": "Sep '26",
+          "actual": 32,
+          "predicted": 30.2,
+          "residual": 1.8
+        },
+        {
+          "month": "Oct '26",
+          "actual": 33,
+          "predicted": 30.4,
+          "residual": 2.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 34,
+          "predicted": 31.0,
+          "residual": 3.0
+        },
+        {
+          "month": "Dec '26",
+          "actual": 34,
+          "predicted": 29.3,
+          "residual": 4.7
+        }
+      ]
+    },
+    "microwave & convection ovens": {
+      "name": "Microwave & Convection Ovens",
+      "slug": "microwaves-ovens",
+      "total_rentals": 793,
+      "available_units": 36,
+      "average_monthly_rentals": 30,
+      "average_utilization": "82.9%",
+      "recommended_buffer_units": 8,
+      "recommendation": "Projected Jan '27 demand of 30 units for Microwave & Convection Ovens. Replenish inventory with +8 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "IFB",
+        "Panasonic"
+      ],
+      "metrics": {
+        "mae": 2.74,
+        "rmse": 3.33,
+        "mape": "13.12%",
+        "mape_raw": 13.12,
+        "r2_score": 0.735,
+        "residual_standard_error": 3.42,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Microwave & Convection Ovens",
+        "category_slug": "microwaves-ovens",
+        "current_available": 54,
+        "current_rented": 7,
+        "next_month_forecast": 30,
+        "recommended_safety_buffer": 8,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (54 units available vs 30 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.66x Seasonal Index",
+        "growth_trend": "+4.8% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 793,
+        "average_monthly_rentals": 30,
+        "average_utilization_rate": "82.9%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 30,
+          "lower_bound": 23,
+          "upper_bound": 37,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.62,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 30,
+          "lower_bound": 23,
+          "upper_bound": 37,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.63,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 37,
+          "lower_bound": 30,
+          "upper_bound": 44,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 3.65,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 31,
+          "utilization_rate": "86.1%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 28,
+          "utilization_rate": "77.8%",
+          "growth_rate": "-9.7%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 28,
+          "utilization_rate": "77.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 26,
+          "utilization_rate": "72.2%",
+          "growth_rate": "-7.1%"
+        },
+        {
+          "month": "May '26",
+          "demand": 27,
+          "utilization_rate": "75.0%",
+          "growth_rate": "+3.8%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 26,
+          "utilization_rate": "72.2%",
+          "growth_rate": "-3.7%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 30,
+          "utilization_rate": "83.3%",
+          "growth_rate": "+15.4%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 29,
+          "utilization_rate": "80.6%",
+          "growth_rate": "-3.3%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 32,
+          "utilization_rate": "88.9%",
+          "growth_rate": "+10.3%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 33,
+          "utilization_rate": "91.7%",
+          "growth_rate": "+3.1%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+3.0%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 34,
+          "utilization_rate": "94.4%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 31,
+          "predicted": 23.5,
+          "residual": 7.5
+        },
+        {
+          "month": "Feb '26",
+          "actual": 28,
+          "predicted": 24.0,
+          "residual": 4.0
+        },
+        {
+          "month": "Mar '26",
+          "actual": 28,
+          "predicted": 29.4,
+          "residual": -1.4
+        },
+        {
+          "month": "Apr '26",
+          "actual": 26,
+          "predicted": 30.0,
+          "residual": -4.0
+        },
+        {
+          "month": "May '26",
+          "actual": 27,
+          "predicted": 30.7,
+          "residual": -3.7
+        },
+        {
+          "month": "Jun '26",
+          "actual": 26,
+          "predicted": 31.3,
+          "residual": -5.3
+        },
+        {
+          "month": "Jul '26",
+          "actual": 30,
+          "predicted": 29.0,
+          "residual": 1.0
+        },
+        {
+          "month": "Aug '26",
+          "actual": 29,
+          "predicted": 29.6,
+          "residual": -0.6
+        },
+        {
+          "month": "Sep '26",
+          "actual": 32,
+          "predicted": 30.2,
+          "residual": 1.8
+        },
+        {
+          "month": "Oct '26",
+          "actual": 33,
+          "predicted": 30.4,
+          "residual": 2.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 34,
+          "predicted": 31.0,
+          "residual": 3.0
+        },
+        {
+          "month": "Dec '26",
+          "actual": 34,
+          "predicted": 29.3,
+          "residual": 4.7
+        }
+      ]
+    },
+    "refrigerators": {
+      "name": "Refrigerators & Freezers",
+      "slug": "refrigerators",
+      "total_rentals": 1707,
+      "available_units": 72,
+      "average_monthly_rentals": 62,
+      "average_utilization": "86.6%",
+      "recommended_buffer_units": 16,
+      "recommendation": "Projected Jan '27 demand of 60 units for Refrigerators & Freezers. Replenish inventory with +16 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Samsung",
+        "Whirlpool",
+        "LG"
+      ],
+      "metrics": {
+        "mae": 5.77,
+        "rmse": 6.67,
+        "mape": "13.43%",
+        "mape_raw": 13.43,
+        "r2_score": 0.75,
+        "residual_standard_error": 6.87,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Refrigerators & Freezers",
+        "category_slug": "refrigerators",
+        "current_available": 66,
+        "current_rented": 15,
+        "next_month_forecast": 60,
+        "recommended_safety_buffer": 16,
+        "reorder_deficit": 10,
+        "stock_status": "LOW_SAFETY_BUFFER",
+        "urgency": "medium",
+        "advisory_message": "Available stock (66 units) is below safety target (76 units). Procure +10 units buffer."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.73x Seasonal Index",
+        "growth_trend": "+8.1% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1707,
+        "average_monthly_rentals": 62,
+        "average_utilization_rate": "86.6%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 60,
+          "lower_bound": 45,
+          "upper_bound": 75,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.26,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 61,
+          "lower_bound": 46,
+          "upper_bound": 76,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.29,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 74,
+          "lower_bound": 59,
+          "upper_bound": 89,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.32,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 53,
+          "utilization_rate": "73.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 61,
+          "utilization_rate": "84.7%",
+          "growth_rate": "+15.1%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+13.1%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "May '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 67,
+          "utilization_rate": "93.1%",
+          "growth_rate": "-2.9%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 59,
+          "utilization_rate": "81.9%",
+          "growth_rate": "-11.9%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 63,
+          "utilization_rate": "87.5%",
+          "growth_rate": "+6.8%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 62,
+          "utilization_rate": "86.1%",
+          "growth_rate": "-1.6%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 54,
+          "utilization_rate": "75.0%",
+          "growth_rate": "-12.9%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 53,
+          "utilization_rate": "73.6%",
+          "growth_rate": "-1.9%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 53,
+          "predicted": 49.0,
+          "residual": 4.0
+        },
+        {
+          "month": "Feb '26",
+          "actual": 61,
+          "predicted": 49.9,
+          "residual": 11.1
+        },
+        {
+          "month": "Mar '26",
+          "actual": 69,
+          "predicted": 60.8,
+          "residual": 8.2
+        },
+        {
+          "month": "Apr '26",
+          "actual": 69,
+          "predicted": 61.9,
+          "residual": 7.1
+        },
+        {
+          "month": "May '26",
+          "actual": 69,
+          "predicted": 62.9,
+          "residual": 6.1
+        },
+        {
+          "month": "Jun '26",
+          "actual": 69,
+          "predicted": 64.0,
+          "residual": 5.0
+        },
+        {
+          "month": "Jul '26",
+          "actual": 67,
+          "predicted": 59.1,
+          "residual": 7.9
+        },
+        {
+          "month": "Aug '26",
+          "actual": 59,
+          "predicted": 60.1,
+          "residual": -1.1
+        },
+        {
+          "month": "Sep '26",
+          "actual": 63,
+          "predicted": 61.1,
+          "residual": 1.9
+        },
+        {
+          "month": "Oct '26",
+          "actual": 62,
+          "predicted": 61.4,
+          "residual": 0.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 54,
+          "predicted": 62.4,
+          "residual": -8.4
+        },
+        {
+          "month": "Dec '26",
+          "actual": 53,
+          "predicted": 58.8,
+          "residual": -5.8
+        }
+      ]
+    },
+    "refrigerators & freezers": {
+      "name": "Refrigerators & Freezers",
+      "slug": "refrigerators",
+      "total_rentals": 1707,
+      "available_units": 72,
+      "average_monthly_rentals": 62,
+      "average_utilization": "86.6%",
+      "recommended_buffer_units": 16,
+      "recommendation": "Projected Jan '27 demand of 60 units for Refrigerators & Freezers. Replenish inventory with +16 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Samsung",
+        "Whirlpool",
+        "LG"
+      ],
+      "metrics": {
+        "mae": 5.77,
+        "rmse": 6.67,
+        "mape": "13.43%",
+        "mape_raw": 13.43,
+        "r2_score": 0.75,
+        "residual_standard_error": 6.87,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Refrigerators & Freezers",
+        "category_slug": "refrigerators",
+        "current_available": 66,
+        "current_rented": 15,
+        "next_month_forecast": 60,
+        "recommended_safety_buffer": 16,
+        "reorder_deficit": 10,
+        "stock_status": "LOW_SAFETY_BUFFER",
+        "urgency": "medium",
+        "advisory_message": "Available stock (66 units) is below safety target (76 units). Procure +10 units buffer."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.73x Seasonal Index",
+        "growth_trend": "+8.1% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1707,
+        "average_monthly_rentals": 62,
+        "average_utilization_rate": "86.6%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 60,
+          "lower_bound": 45,
+          "upper_bound": 75,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.26,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 61,
+          "lower_bound": 46,
+          "upper_bound": 76,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.29,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 74,
+          "lower_bound": 59,
+          "upper_bound": 89,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 7.32,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 53,
+          "utilization_rate": "73.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 61,
+          "utilization_rate": "84.7%",
+          "growth_rate": "+15.1%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+13.1%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "May '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 69,
+          "utilization_rate": "95.8%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 67,
+          "utilization_rate": "93.1%",
+          "growth_rate": "-2.9%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 59,
+          "utilization_rate": "81.9%",
+          "growth_rate": "-11.9%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 63,
+          "utilization_rate": "87.5%",
+          "growth_rate": "+6.8%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 62,
+          "utilization_rate": "86.1%",
+          "growth_rate": "-1.6%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 54,
+          "utilization_rate": "75.0%",
+          "growth_rate": "-12.9%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 53,
+          "utilization_rate": "73.6%",
+          "growth_rate": "-1.9%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 53,
+          "predicted": 49.0,
+          "residual": 4.0
+        },
+        {
+          "month": "Feb '26",
+          "actual": 61,
+          "predicted": 49.9,
+          "residual": 11.1
+        },
+        {
+          "month": "Mar '26",
+          "actual": 69,
+          "predicted": 60.8,
+          "residual": 8.2
+        },
+        {
+          "month": "Apr '26",
+          "actual": 69,
+          "predicted": 61.9,
+          "residual": 7.1
+        },
+        {
+          "month": "May '26",
+          "actual": 69,
+          "predicted": 62.9,
+          "residual": 6.1
+        },
+        {
+          "month": "Jun '26",
+          "actual": 69,
+          "predicted": 64.0,
+          "residual": 5.0
+        },
+        {
+          "month": "Jul '26",
+          "actual": 67,
+          "predicted": 59.1,
+          "residual": 7.9
+        },
+        {
+          "month": "Aug '26",
+          "actual": 59,
+          "predicted": 60.1,
+          "residual": -1.1
+        },
+        {
+          "month": "Sep '26",
+          "actual": 63,
+          "predicted": 61.1,
+          "residual": 1.9
+        },
+        {
+          "month": "Oct '26",
+          "actual": 62,
+          "predicted": 61.4,
+          "residual": 0.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 54,
+          "predicted": 62.4,
+          "residual": -8.4
+        },
+        {
+          "month": "Dec '26",
+          "actual": 53,
+          "predicted": 58.8,
+          "residual": -5.8
+        }
+      ]
+    },
+    "smart-tvs": {
+      "name": "Televisions & Smart TVs",
+      "slug": "smart-tvs",
+      "total_rentals": 1691,
+      "available_units": 64,
+      "average_monthly_rentals": 60,
+      "average_utilization": "93.9%",
+      "recommended_buffer_units": 16,
+      "recommendation": "Projected Jan '27 demand of 60 units for Televisions & Smart TVs. Replenish inventory with +16 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Samsung",
+        "Sony",
+        "OnePlus"
+      ],
+      "metrics": {
+        "mae": 3.21,
+        "rmse": 4.47,
+        "mape": "7.61%",
+        "mape_raw": 7.61,
+        "r2_score": 0.837,
+        "residual_standard_error": 4.6,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Televisions & Smart TVs",
+        "category_slug": "smart-tvs",
+        "current_available": 64,
+        "current_rented": 12,
+        "next_month_forecast": 60,
+        "recommended_safety_buffer": 16,
+        "reorder_deficit": 12,
+        "stock_status": "LOW_SAFETY_BUFFER",
+        "urgency": "medium",
+        "advisory_message": "Available stock (64 units) is below safety target (76 units). Procure +12 units buffer."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.88x Seasonal Index",
+        "growth_trend": "+8.2% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1691,
+        "average_monthly_rentals": 60,
+        "average_utilization_rate": "93.9%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 60,
+          "lower_bound": 50,
+          "upper_bound": 70,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.86,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 61,
+          "lower_bound": 51,
+          "upper_bound": 71,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.88,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 74,
+          "lower_bound": 64,
+          "upper_bound": 84,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.9,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 57,
+          "utilization_rate": "89.1%",
+          "growth_rate": "-6.6%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 59,
+          "utilization_rate": "92.2%",
+          "growth_rate": "+3.5%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+3.4%"
+        },
+        {
+          "month": "May '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 60,
+          "utilization_rate": "93.8%",
+          "growth_rate": "-1.6%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 59,
+          "utilization_rate": "92.2%",
+          "growth_rate": "-1.7%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 59,
+          "utilization_rate": "92.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+3.4%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 61,
+          "predicted": 48.7,
+          "residual": 12.3
+        },
+        {
+          "month": "Feb '26",
+          "actual": 57,
+          "predicted": 49.6,
+          "residual": 7.4
+        },
+        {
+          "month": "Mar '26",
+          "actual": 59,
+          "predicted": 60.5,
+          "residual": -1.5
+        },
+        {
+          "month": "Apr '26",
+          "actual": 61,
+          "predicted": 61.6,
+          "residual": -0.6
+        },
+        {
+          "month": "May '26",
+          "actual": 61,
+          "predicted": 62.7,
+          "residual": -1.7
+        },
+        {
+          "month": "Jun '26",
+          "actual": 60,
+          "predicted": 63.8,
+          "residual": -3.8
+        },
+        {
+          "month": "Jul '26",
+          "actual": 59,
+          "predicted": 58.9,
+          "residual": 0.1
+        },
+        {
+          "month": "Aug '26",
+          "actual": 59,
+          "predicted": 59.9,
+          "residual": -0.9
+        },
+        {
+          "month": "Sep '26",
+          "actual": 61,
+          "predicted": 60.9,
+          "residual": 0.1
+        },
+        {
+          "month": "Oct '26",
+          "actual": 61,
+          "predicted": 61.3,
+          "residual": -0.3
+        },
+        {
+          "month": "Nov '26",
+          "actual": 61,
+          "predicted": 62.3,
+          "residual": -1.3
+        },
+        {
+          "month": "Dec '26",
+          "actual": 61,
+          "predicted": 58.7,
+          "residual": 2.3
+        }
+      ]
+    },
+    "televisions & smart tvs": {
+      "name": "Televisions & Smart TVs",
+      "slug": "smart-tvs",
+      "total_rentals": 1691,
+      "available_units": 64,
+      "average_monthly_rentals": 60,
+      "average_utilization": "93.9%",
+      "recommended_buffer_units": 16,
+      "recommendation": "Projected Jan '27 demand of 60 units for Televisions & Smart TVs. Replenish inventory with +16 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Samsung",
+        "Sony",
+        "OnePlus"
+      ],
+      "metrics": {
+        "mae": 3.21,
+        "rmse": 4.47,
+        "mape": "7.61%",
+        "mape_raw": 7.61,
+        "r2_score": 0.837,
+        "residual_standard_error": 4.6,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Televisions & Smart TVs",
+        "category_slug": "smart-tvs",
+        "current_available": 64,
+        "current_rented": 12,
+        "next_month_forecast": 60,
+        "recommended_safety_buffer": 16,
+        "reorder_deficit": 12,
+        "stock_status": "LOW_SAFETY_BUFFER",
+        "urgency": "medium",
+        "advisory_message": "Available stock (64 units) is below safety target (76 units). Procure +12 units buffer."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.88x Seasonal Index",
+        "growth_trend": "+8.2% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1691,
+        "average_monthly_rentals": 60,
+        "average_utilization_rate": "93.9%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 60,
+          "lower_bound": 50,
+          "upper_bound": 70,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.86,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 61,
+          "lower_bound": 51,
+          "upper_bound": 71,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.88,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 74,
+          "lower_bound": 64,
+          "upper_bound": 84,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.9,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 57,
+          "utilization_rate": "89.1%",
+          "growth_rate": "-6.6%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 59,
+          "utilization_rate": "92.2%",
+          "growth_rate": "+3.5%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+3.4%"
+        },
+        {
+          "month": "May '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 60,
+          "utilization_rate": "93.8%",
+          "growth_rate": "-1.6%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 59,
+          "utilization_rate": "92.2%",
+          "growth_rate": "-1.7%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 59,
+          "utilization_rate": "92.2%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+3.4%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 61,
+          "utilization_rate": "95.3%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 61,
+          "predicted": 48.7,
+          "residual": 12.3
+        },
+        {
+          "month": "Feb '26",
+          "actual": 57,
+          "predicted": 49.6,
+          "residual": 7.4
+        },
+        {
+          "month": "Mar '26",
+          "actual": 59,
+          "predicted": 60.5,
+          "residual": -1.5
+        },
+        {
+          "month": "Apr '26",
+          "actual": 61,
+          "predicted": 61.6,
+          "residual": -0.6
+        },
+        {
+          "month": "May '26",
+          "actual": 61,
+          "predicted": 62.7,
+          "residual": -1.7
+        },
+        {
+          "month": "Jun '26",
+          "actual": 60,
+          "predicted": 63.8,
+          "residual": -3.8
+        },
+        {
+          "month": "Jul '26",
+          "actual": 59,
+          "predicted": 58.9,
+          "residual": 0.1
+        },
+        {
+          "month": "Aug '26",
+          "actual": 59,
+          "predicted": 59.9,
+          "residual": -0.9
+        },
+        {
+          "month": "Sep '26",
+          "actual": 61,
+          "predicted": 60.9,
+          "residual": 0.1
+        },
+        {
+          "month": "Oct '26",
+          "actual": 61,
+          "predicted": 61.3,
+          "residual": -0.3
+        },
+        {
+          "month": "Nov '26",
+          "actual": 61,
+          "predicted": 62.3,
+          "residual": -1.3
+        },
+        {
+          "month": "Dec '26",
+          "actual": 61,
+          "predicted": 58.7,
+          "residual": 2.3
+        }
+      ]
+    },
+    "washing-machines": {
+      "name": "Washing Machines & Dryers",
+      "slug": "washing-machines",
+      "total_rentals": 1684,
+      "available_units": 70,
+      "average_monthly_rentals": 61,
+      "average_utilization": "87.6%",
+      "recommended_buffer_units": 22,
+      "recommendation": "Projected Jan '27 demand of 43 units for Washing Machines & Dryers. Replenish inventory with +22 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Samsung",
+        "Bosch",
+        "LG"
+      ],
+      "metrics": {
+        "mae": 4.39,
+        "rmse": 5.19,
+        "mape": "10.15%",
+        "mape_raw": 10.15,
+        "r2_score": 0.831,
+        "residual_standard_error": 5.34,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Washing Machines & Dryers",
+        "category_slug": "washing-machines",
+        "current_available": 73,
+        "current_rented": 11,
+        "next_month_forecast": 43,
+        "recommended_safety_buffer": 22,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (73 units available vs 43 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.75x Seasonal Index",
+        "growth_trend": "+8.9% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1684,
+        "average_monthly_rentals": 61,
+        "average_utilization_rate": "87.6%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 43,
+          "lower_bound": 32,
+          "upper_bound": 54,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 5.64,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 43,
+          "lower_bound": 32,
+          "upper_bound": 54,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 5.66,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 98,
+          "lower_bound": 86,
+          "upper_bound": 110,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 5.69,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 55,
+          "utilization_rate": "78.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 55,
+          "utilization_rate": "78.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 59,
+          "utilization_rate": "84.3%",
+          "growth_rate": "+7.3%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 58,
+          "utilization_rate": "82.9%",
+          "growth_rate": "-1.7%"
+        },
+        {
+          "month": "May '26",
+          "demand": 61,
+          "utilization_rate": "87.1%",
+          "growth_rate": "+5.2%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+9.8%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 63,
+          "utilization_rate": "90.0%",
+          "growth_rate": "-6.0%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 60,
+          "utilization_rate": "85.7%",
+          "growth_rate": "-4.8%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 57,
+          "utilization_rate": "81.4%",
+          "growth_rate": "-5.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 55,
+          "predicted": 49.0,
+          "residual": 6.0
+        },
+        {
+          "month": "Feb '26",
+          "actual": 55,
+          "predicted": 50.0,
+          "residual": 5.0
+        },
+        {
+          "month": "Mar '26",
+          "actual": 59,
+          "predicted": 61.1,
+          "residual": -2.1
+        },
+        {
+          "month": "Apr '26",
+          "actual": 58,
+          "predicted": 62.2,
+          "residual": -4.2
+        },
+        {
+          "month": "May '26",
+          "actual": 61,
+          "predicted": 63.4,
+          "residual": -2.4
+        },
+        {
+          "month": "Jun '26",
+          "actual": 67,
+          "predicted": 64.6,
+          "residual": 2.4
+        },
+        {
+          "month": "Jul '26",
+          "actual": 67,
+          "predicted": 59.8,
+          "residual": 7.2
+        },
+        {
+          "month": "Aug '26",
+          "actual": 67,
+          "predicted": 60.8,
+          "residual": 6.2
+        },
+        {
+          "month": "Sep '26",
+          "actual": 67,
+          "predicted": 61.9,
+          "residual": 5.1
+        },
+        {
+          "month": "Oct '26",
+          "actual": 63,
+          "predicted": 62.4,
+          "residual": 0.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 60,
+          "predicted": 63.4,
+          "residual": -3.4
+        },
+        {
+          "month": "Dec '26",
+          "actual": 57,
+          "predicted": 59.9,
+          "residual": -2.9
+        }
+      ]
+    },
+    "washing machines & dryers": {
+      "name": "Washing Machines & Dryers",
+      "slug": "washing-machines",
+      "total_rentals": 1684,
+      "available_units": 70,
+      "average_monthly_rentals": 61,
+      "average_utilization": "87.6%",
+      "recommended_buffer_units": 22,
+      "recommendation": "Projected Jan '27 demand of 43 units for Washing Machines & Dryers. Replenish inventory with +22 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Samsung",
+        "Bosch",
+        "LG"
+      ],
+      "metrics": {
+        "mae": 4.39,
+        "rmse": 5.19,
+        "mape": "10.15%",
+        "mape_raw": 10.15,
+        "r2_score": 0.831,
+        "residual_standard_error": 5.34,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Washing Machines & Dryers",
+        "category_slug": "washing-machines",
+        "current_available": 73,
+        "current_rented": 11,
+        "next_month_forecast": 43,
+        "recommended_safety_buffer": 22,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (73 units available vs 43 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.75x Seasonal Index",
+        "growth_trend": "+8.9% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1684,
+        "average_monthly_rentals": 61,
+        "average_utilization_rate": "87.6%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 43,
+          "lower_bound": 32,
+          "upper_bound": 54,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 5.64,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 43,
+          "lower_bound": 32,
+          "upper_bound": 54,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 5.66,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 98,
+          "lower_bound": 86,
+          "upper_bound": 110,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 5.69,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 55,
+          "utilization_rate": "78.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 55,
+          "utilization_rate": "78.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 59,
+          "utilization_rate": "84.3%",
+          "growth_rate": "+7.3%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 58,
+          "utilization_rate": "82.9%",
+          "growth_rate": "-1.7%"
+        },
+        {
+          "month": "May '26",
+          "demand": 61,
+          "utilization_rate": "87.1%",
+          "growth_rate": "+5.2%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+9.8%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 67,
+          "utilization_rate": "95.7%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 63,
+          "utilization_rate": "90.0%",
+          "growth_rate": "-6.0%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 60,
+          "utilization_rate": "85.7%",
+          "growth_rate": "-4.8%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 57,
+          "utilization_rate": "81.4%",
+          "growth_rate": "-5.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 55,
+          "predicted": 49.0,
+          "residual": 6.0
+        },
+        {
+          "month": "Feb '26",
+          "actual": 55,
+          "predicted": 50.0,
+          "residual": 5.0
+        },
+        {
+          "month": "Mar '26",
+          "actual": 59,
+          "predicted": 61.1,
+          "residual": -2.1
+        },
+        {
+          "month": "Apr '26",
+          "actual": 58,
+          "predicted": 62.2,
+          "residual": -4.2
+        },
+        {
+          "month": "May '26",
+          "actual": 61,
+          "predicted": 63.4,
+          "residual": -2.4
+        },
+        {
+          "month": "Jun '26",
+          "actual": 67,
+          "predicted": 64.6,
+          "residual": 2.4
+        },
+        {
+          "month": "Jul '26",
+          "actual": 67,
+          "predicted": 59.8,
+          "residual": 7.2
+        },
+        {
+          "month": "Aug '26",
+          "actual": 67,
+          "predicted": 60.8,
+          "residual": 6.2
+        },
+        {
+          "month": "Sep '26",
+          "actual": 67,
+          "predicted": 61.9,
+          "residual": 5.1
+        },
+        {
+          "month": "Oct '26",
+          "actual": 63,
+          "predicted": 62.4,
+          "residual": 0.6
+        },
+        {
+          "month": "Nov '26",
+          "actual": 60,
+          "predicted": 63.4,
+          "residual": -3.4
+        },
+        {
+          "month": "Dec '26",
+          "actual": 57,
+          "predicted": 59.9,
+          "residual": -2.9
+        }
+      ]
+    },
+    "ro-dispensers": {
+      "name": "Water Purifiers & Dispensers",
+      "slug": "ro-dispensers",
+      "total_rentals": 1063,
+      "available_units": 45,
+      "average_monthly_rentals": 39,
+      "average_utilization": "86.5%",
+      "recommended_buffer_units": 10,
+      "recommendation": "Projected Jan '27 demand of 38 units for Water Purifiers & Dispensers. Replenish inventory with +10 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Aquaguard",
+        "Kent"
+      ],
+      "metrics": {
+        "mae": 3.11,
+        "rmse": 3.73,
+        "mape": "11.47%",
+        "mape_raw": 11.47,
+        "r2_score": 0.802,
+        "residual_standard_error": 3.84,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Water Purifiers & Dispensers",
+        "category_slug": "ro-dispensers",
+        "current_available": 80,
+        "current_rented": 23,
+        "next_month_forecast": 38,
+        "recommended_safety_buffer": 10,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (80 units available vs 38 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.73x Seasonal Index",
+        "growth_trend": "+5.5% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1063,
+        "average_monthly_rentals": 39,
+        "average_utilization_rate": "86.5%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 38,
+          "lower_bound": 30,
+          "upper_bound": 46,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.06,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 39,
+          "lower_bound": 31,
+          "upper_bound": 47,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.08,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 47,
+          "lower_bound": 39,
+          "upper_bound": 55,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.1,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 33,
+          "utilization_rate": "73.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 35,
+          "utilization_rate": "77.8%",
+          "growth_rate": "+6.1%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 40,
+          "utilization_rate": "88.9%",
+          "growth_rate": "+14.3%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+7.5%"
+        },
+        {
+          "month": "May '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 41,
+          "utilization_rate": "91.1%",
+          "growth_rate": "-4.7%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 35,
+          "utilization_rate": "77.8%",
+          "growth_rate": "-14.6%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 34,
+          "utilization_rate": "75.6%",
+          "growth_rate": "-2.9%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 34,
+          "utilization_rate": "75.6%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 33,
+          "predicted": 30.8,
+          "residual": 2.2
+        },
+        {
+          "month": "Feb '26",
+          "actual": 35,
+          "predicted": 31.4,
+          "residual": 3.6
+        },
+        {
+          "month": "Mar '26",
+          "actual": 40,
+          "predicted": 38.4,
+          "residual": 1.6
+        },
+        {
+          "month": "Apr '26",
+          "actual": 43,
+          "predicted": 39.1,
+          "residual": 3.9
+        },
+        {
+          "month": "May '26",
+          "actual": 43,
+          "predicted": 39.8,
+          "residual": 3.2
+        },
+        {
+          "month": "Jun '26",
+          "actual": 43,
+          "predicted": 40.6,
+          "residual": 2.4
+        },
+        {
+          "month": "Jul '26",
+          "actual": 43,
+          "predicted": 37.5,
+          "residual": 5.5
+        },
+        {
+          "month": "Aug '26",
+          "actual": 43,
+          "predicted": 38.2,
+          "residual": 4.8
+        },
+        {
+          "month": "Sep '26",
+          "actual": 41,
+          "predicted": 38.8,
+          "residual": 2.2
+        },
+        {
+          "month": "Oct '26",
+          "actual": 35,
+          "predicted": 39.1,
+          "residual": -4.1
+        },
+        {
+          "month": "Nov '26",
+          "actual": 34,
+          "predicted": 39.7,
+          "residual": -5.7
+        },
+        {
+          "month": "Dec '26",
+          "actual": 34,
+          "predicted": 37.5,
+          "residual": -3.5
+        }
+      ]
+    },
+    "water purifiers & dispensers": {
+      "name": "Water Purifiers & Dispensers",
+      "slug": "ro-dispensers",
+      "total_rentals": 1063,
+      "available_units": 45,
+      "average_monthly_rentals": 39,
+      "average_utilization": "86.5%",
+      "recommended_buffer_units": 10,
+      "recommendation": "Projected Jan '27 demand of 38 units for Water Purifiers & Dispensers. Replenish inventory with +10 units buffer to maintain healthy >85% fleet fulfillment.",
+      "brands_in_fleet": [
+        "Aquaguard",
+        "Kent"
+      ],
+      "metrics": {
+        "mae": 3.11,
+        "rmse": 3.73,
+        "mape": "11.47%",
+        "mape_raw": 11.47,
+        "r2_score": 0.802,
+        "residual_standard_error": 3.84,
+        "evaluation_method": "36-Month Chronological Residual Analysis"
+      },
+      "low_stock_alert": {
+        "category_name": "Water Purifiers & Dispensers",
+        "category_slug": "ro-dispensers",
+        "current_available": 80,
+        "current_rented": 23,
+        "next_month_forecast": 38,
+        "recommended_safety_buffer": 10,
+        "reorder_deficit": 0,
+        "stock_status": "HEALTHY_STOCK",
+        "urgency": "low",
+        "advisory_message": "Stock level is healthy (80 units available vs 38 projected demand)."
+      },
+      "ai_analysis": {
+        "seasonal_factor": "1.73x Seasonal Index",
+        "growth_trend": "+5.5% MoM Trajectory",
+        "drivers": "High demographic velocity led by Working Professionals"
+      },
+      "historical_baseline": {
+        "total_rentals": 1063,
+        "average_monthly_rentals": 39,
+        "average_utilization_rate": "86.5%"
+      },
+      "predictions": [
+        {
+          "month": "Jan '27",
+          "predicted_demand": 38,
+          "lower_bound": 30,
+          "upper_bound": 46,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.06,
+          "season": "Winter"
+        },
+        {
+          "month": "Feb '27",
+          "predicted_demand": 39,
+          "lower_bound": 31,
+          "upper_bound": 47,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.08,
+          "season": "Winter"
+        },
+        {
+          "month": "Mar '27",
+          "predicted_demand": 47,
+          "lower_bound": 39,
+          "upper_bound": 55,
+          "confidence": "95.0% (95% Empirical Prediction Interval)",
+          "standard_error": 4.1,
+          "season": "Summer"
+        }
+      ],
+      "historical_data": [
+        {
+          "month": "Jan '26",
+          "demand": 33,
+          "utilization_rate": "73.3%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Feb '26",
+          "demand": 35,
+          "utilization_rate": "77.8%",
+          "growth_rate": "+6.1%"
+        },
+        {
+          "month": "Mar '26",
+          "demand": 40,
+          "utilization_rate": "88.9%",
+          "growth_rate": "+14.3%"
+        },
+        {
+          "month": "Apr '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+7.5%"
+        },
+        {
+          "month": "May '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jun '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Jul '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Aug '26",
+          "demand": 43,
+          "utilization_rate": "95.6%",
+          "growth_rate": "+0.0%"
+        },
+        {
+          "month": "Sep '26",
+          "demand": 41,
+          "utilization_rate": "91.1%",
+          "growth_rate": "-4.7%"
+        },
+        {
+          "month": "Oct '26",
+          "demand": 35,
+          "utilization_rate": "77.8%",
+          "growth_rate": "-14.6%"
+        },
+        {
+          "month": "Nov '26",
+          "demand": 34,
+          "utilization_rate": "75.6%",
+          "growth_rate": "-2.9%"
+        },
+        {
+          "month": "Dec '26",
+          "demand": 34,
+          "utilization_rate": "75.6%",
+          "growth_rate": "+0.0%"
+        }
+      ],
+      "actual_vs_predicted": [
+        {
+          "month": "Jan '26",
+          "actual": 33,
+          "predicted": 30.8,
+          "residual": 2.2
+        },
+        {
+          "month": "Feb '26",
+          "actual": 35,
+          "predicted": 31.4,
+          "residual": 3.6
+        },
+        {
+          "month": "Mar '26",
+          "actual": 40,
+          "predicted": 38.4,
+          "residual": 1.6
+        },
+        {
+          "month": "Apr '26",
+          "actual": 43,
+          "predicted": 39.1,
+          "residual": 3.9
+        },
+        {
+          "month": "May '26",
+          "actual": 43,
+          "predicted": 39.8,
+          "residual": 3.2
+        },
+        {
+          "month": "Jun '26",
+          "actual": 43,
+          "predicted": 40.6,
+          "residual": 2.4
+        },
+        {
+          "month": "Jul '26",
+          "actual": 43,
+          "predicted": 37.5,
+          "residual": 5.5
+        },
+        {
+          "month": "Aug '26",
+          "actual": 43,
+          "predicted": 38.2,
+          "residual": 4.8
+        },
+        {
+          "month": "Sep '26",
+          "actual": 41,
+          "predicted": 38.8,
+          "residual": 2.2
+        },
+        {
+          "month": "Oct '26",
+          "actual": 35,
+          "predicted": 39.1,
+          "residual": -4.1
+        },
+        {
+          "month": "Nov '26",
+          "actual": 34,
+          "predicted": 39.7,
+          "residual": -5.7
+        },
+        {
+          "month": "Dec '26",
+          "actual": 34,
+          "predicted": 37.5,
+          "residual": -3.5
+        }
+      ]
+    }
+  }
+}
