@@ -80,7 +80,7 @@ const Register = () => {
 
             <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>
               <button
-                onClick={() => navigate(user.role === 'admin' ? '/admin/dashboard' : user.role === 'support' ? '/support/dashboard' : '/dashboard')}
+                onClick={() => navigate(user.role === 'admin' ? '/admin/dashboard' : user.role === 'support' ? '/support/dashboard' : user.role === 'technician' ? '/technician/dashboard' : '/dashboard')}
                 className="btn btn-primary btn-block btn-lg"
                 style={{ justifyContent: 'center' }}
               >

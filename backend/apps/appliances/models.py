@@ -345,3 +345,38 @@ class InventoryAuditItem(models.Model):
 
     class Meta:
         unique_together = ('audit', 'scanned_serial_number')
+
+
+def record_stock_movement(
+    unit,
+    movement_type,
+    previous_status,
+    new_status,
+    previous_location='',
+    new_location='',
+    source_warehouse=None,
+    destination_warehouse=None,
+    reason='',
+    reference_id='',
+    performed_by=None,
+    notes='',
+):
+    """Log an immutable physical unit movement record with safe defaults."""
+    import uuid
+    return StockMovement.objects.create(
+        movement_id=f"MOV-{unit.id:06d}-{uuid.uuid4().hex[:6].upper()}",
+        unit=unit,
+        serial_number=unit.serial_number,
+        movement_type=movement_type,
+        previous_status=previous_status or '',
+        new_status=new_status,
+        previous_location=(previous_location or 'Unknown Warehouse')[:150],
+        new_location=(new_location or 'Customer')[:150],
+        source_warehouse=source_warehouse,
+        destination_warehouse=destination_warehouse,
+        quantity=1,
+        reason=(reason or movement_type.replace('_', ' ').title())[:255],
+        reference_id=(reference_id or '')[:100],
+        performed_by=performed_by,
+        notes=notes or '',
+    )

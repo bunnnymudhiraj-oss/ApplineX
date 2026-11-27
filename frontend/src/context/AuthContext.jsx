@@ -29,26 +29,34 @@ export const AuthProvider = ({ children }) => {
   };
 
   useEffect(() => {
+    let isMounted = true;
     if (token) {
       authApi.getProfile()
         .then((res) => {
+          if (!isMounted) return;
           setUser(res.data);
           localStorage.setItem('applinex_user', JSON.stringify(res.data));
         })
-        .catch(() => {
-          logout();
+        .catch((err) => {
+          if (!isMounted) return;
+          if (err.response?.status === 401) {
+            logout();
+          }
         });
     }
+    return () => {
+      isMounted = false;
+    };
   }, [token]);
 
   const login = async (emailOrData, maybePassword) => {
     setLoading(true);
     let email, password;
     if (typeof emailOrData === 'object' && emailOrData !== null) {
-      email = emailOrData.email;
+      email = String(emailOrData.email || '').trim();
       password = emailOrData.password;
     } else {
-      email = emailOrData;
+      email = String(emailOrData || '').trim();
       password = maybePassword;
     }
 
@@ -64,7 +72,11 @@ export const AuthProvider = ({ children }) => {
       return { success: true, user: userData };
     } catch (err) {
       setLoading(false);
-      const errMsg = err.response?.data?.error || err.response?.data?.errors?.non_field_errors?.[0] || 'Invalid credentials.';
+      const errMsg =
+        err.response?.data?.error ||
+        err.response?.data?.detail ||
+        err.response?.data?.errors?.non_field_errors?.[0] ||
+        'Invalid credentials.';
       return { success: false, error: errMsg };
     }
   };
@@ -72,7 +84,11 @@ export const AuthProvider = ({ children }) => {
   const register = async (userData) => {
     setLoading(true);
     try {
-      const res = await authApi.register(userData);
+      const normalizedData = {
+        ...userData,
+        email: String(userData?.email || '').trim().toLowerCase(),
+      };
+      const res = await authApi.register(normalizedData);
       const { user: newUser, tokens } = res.data;
       setUser(newUser);
       setToken(tokens.access);
@@ -83,7 +99,9 @@ export const AuthProvider = ({ children }) => {
       return { success: true, user: newUser };
     } catch (err) {
       setLoading(false);
-      return { success: false, errors: err.response?.data?.errors || { general: 'Registration failed.' } };
+      const backendErrors = err.response?.data?.errors;
+      const fallbackMsg = err.response?.data?.error || err.response?.data?.detail || 'Registration failed.';
+      return { success: false, errors: backendErrors || { general: fallbackMsg } };
     }
   };
 

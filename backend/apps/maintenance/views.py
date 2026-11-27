@@ -172,21 +172,28 @@ class ProcessReturnActionView(views.APIView):
 
             # Log StockMovement for returned unit
             try:
-                from apps.appliances.models import StockMovement
-                StockMovement.objects.create(
+                from apps.appliances.models import record_stock_movement
+                movement_type = (
+                    'maintenance_start' if unit.status == 'maintenance'
+                    else ('damaged' if unit.status == 'damaged' else 'qc_passed')
+                )
+                record_stock_movement(
                     unit=unit,
-                    movement_type='return_inspected',
-                    source_warehouse=None,
-                    destination_warehouse=unit.warehouse,
-                    source_location=f"Customer Return (Rental #{rental.id})",
-                    destination_location=unit.warehouse_location or (unit.warehouse.name if unit.warehouse else 'Warehouse'),
+                    movement_type=movement_type,
                     previous_status=prev_status,
                     new_status=unit.status,
+                    previous_location=f"Customer Return (Rental #{rental.id})",
+                    new_location=unit.warehouse_location or (unit.warehouse.name if unit.warehouse else 'Warehouse'),
+                    source_warehouse=None,
+                    destination_warehouse=unit.warehouse,
+                    reason=f"Return QC Inspection ({condition})",
+                    reference_id=rental.rental_id,
                     performed_by=request.user,
                     notes=f"Return inspection. Condition: {condition}. Deductions: {deductions}. Notes: {notes}"
                 )
-            except Exception:
-                pass
+            except Exception as exc:
+                import logging
+                logging.getLogger(__name__).warning("Failed to record return StockMovement: %s", exc)
 
         if condition in ['damaged', 'needs_repair']:
             rental.appliance.status = 'maintenance'

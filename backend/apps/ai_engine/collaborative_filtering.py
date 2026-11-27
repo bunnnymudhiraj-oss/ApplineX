@@ -271,7 +271,7 @@ def evaluate_recommendations_offline(k_values=[3, 5, 10]):
                 continue
 
             sim_score = sum(
-                item_similarity.get(tuple(sorted([aid, train_aid])), 0.0) * train_weight
+                item_similarity.get(aid, {}).get(train_aid, 0.0) * train_weight
                 for train_aid, train_weight in train_items.items()
             )
             scores.append((aid, sim_score))

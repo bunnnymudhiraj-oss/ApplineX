@@ -5,6 +5,29 @@ from .models import CustomerPreference, AdminActivityLog
 
 User = get_user_model()
 
+def _normalize_and_validate_unique_email(value, exclude_pk=None):
+    email = (value or '').strip().lower()
+    if not email:
+        raise serializers.ValidationError("A valid email address is required.")
+    qs = User.objects.filter(email__iexact=email)
+    if exclude_pk is not None:
+        qs = qs.exclude(pk=exclude_pk)
+    if qs.exists():
+        raise serializers.ValidationError("An account with this email already exists.")
+    return email
+
+
+def _generate_unique_username(email):
+    raw_prefix = (email.split('@')[0] if '@' in email else email).strip()
+    base_username = raw_prefix or 'user'
+    username = base_username
+    counter = 1
+    while User.objects.filter(username__iexact=username).exists():
+        username = f"{base_username}{counter}"
+        counter += 1
+    return username
+
+
 class UserSerializer(serializers.ModelSerializer):
     kyc_document_number = serializers.SerializerMethodField()
 
@@ -12,12 +35,13 @@ class UserSerializer(serializers.ModelSerializer):
         model = User
         fields = [
             'id', 'username', 'email', 'first_name', 'last_name', 'role',
+            'is_staff', 'is_superuser',
             'phone', 'address', 'city', 'postal_code', 'profile_image',
             'is_active', 'created_at',
             'kyc_status', 'kyc_document_type', 'kyc_document_number', 'kyc_verified_at', 'kyc_rejection_reason'
         ]
         read_only_fields = [
-            'id', 'created_at', 'kyc_status', 'kyc_document_type',
+            'id', 'is_staff', 'is_superuser', 'created_at', 'kyc_status', 'kyc_document_type',
             'kyc_document_number', 'kyc_verified_at', 'kyc_rejection_reason'
         ]
 
@@ -43,15 +67,13 @@ class AdminUserCreateSerializer(serializers.ModelSerializer):
         model = User
         fields = ['first_name', 'last_name', 'email', 'phone', 'address', 'city', 'postal_code', 'role', 'password', 'is_active']
 
+    def validate_email(self, value):
+        return _normalize_and_validate_unique_email(value)
+
     def create(self, validated_data):
         password = validated_data.pop('password')
         email = validated_data['email']
-        username = email.split('@')[0]
-        base_username = username
-        counter = 1
-        while User.objects.filter(username=username).exists():
-            username = f"{base_username}{counter}"
-            counter += 1
+        username = _generate_unique_username(email)
 
         user = User.objects.create(
             username=username,
@@ -66,6 +88,10 @@ class UserAdminUpdateSerializer(serializers.ModelSerializer):
         model = User
         fields = ['first_name', 'last_name', 'email', 'phone', 'address', 'city', 'postal_code', 'role', 'is_active']
 
+    def validate_email(self, value):
+        exclude_pk = self.instance.pk if self.instance else None
+        return _normalize_and_validate_unique_email(value, exclude_pk=exclude_pk)
+
 class RegisterSerializer(serializers.ModelSerializer):
     password = serializers.CharField(write_only=True, min_length=6)
     confirm_password = serializers.CharField(write_only=True)
@@ -73,6 +99,9 @@ class RegisterSerializer(serializers.ModelSerializer):
     class Meta:
         model = User
         fields = ['first_name', 'last_name', 'email', 'phone', 'address', 'password', 'confirm_password']
+
+    def validate_email(self, value):
+        return _normalize_and_validate_unique_email(value)
 
     def validate(self, data):
         if data['password'] != data['confirm_password']:
@@ -83,12 +112,7 @@ class RegisterSerializer(serializers.ModelSerializer):
         validated_data.pop('confirm_password')
         password = validated_data.pop('password')
         email = validated_data['email']
-        username = email.split('@')[0]
-        base_username = username
-        counter = 1
-        while User.objects.filter(username=username).exists():
-            username = f"{base_username}{counter}"
-            counter += 1
+        username = _generate_unique_username(email)
             
         user = User.objects.create(
             username=username,

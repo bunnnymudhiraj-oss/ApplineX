@@ -47,7 +47,14 @@ class Command(BaseCommand):
             first, last = demo_names[i % len(demo_names)]
             user.first_name = first
             user.last_name = last
-            user.email = f"{user.username.lower()}@applinex-demo.com"
+            clean_uname = (user.username or '').strip()
+            if not clean_uname:
+                clean_uname = f"demo_user_{user.id}"
+                user.username = clean_uname
+            candidate_email = f"{clean_uname.lower()}@applinex-demo.com"
+            if User.objects.filter(email__iexact=candidate_email).exclude(pk=user.pk).exists():
+                candidate_email = f"{clean_uname.lower()}_{user.id}@applinex-demo.com"
+            user.email = candidate_email
             user.phone = f"+91 98{random.randint(10000000, 99999999)}"
             user.address = f"Flat #{101 + (i * 4)}, Sector {random.randint(1, 15)}, Hitec City, Hyderabad"
             if user.kyc_document_number:

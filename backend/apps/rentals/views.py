@@ -209,24 +209,6 @@ class RentalListCreateView(views.APIView):
         assigned_unit.status = 'rented'
         assigned_unit.save(update_fields=['status'])
 
-        # Log immutable stock movement
-        try:
-            from apps.appliances.models import StockMovement
-            StockMovement.objects.create(
-                unit=assigned_unit,
-                movement_type='rental_allocated',
-                source_warehouse=assigned_unit.warehouse,
-                destination_warehouse=None,
-                source_location=assigned_unit.warehouse_location or (assigned_unit.warehouse.name if assigned_unit.warehouse else 'Warehouse'),
-                destination_location=f"Customer Delivery ({request.user.get_full_name() or request.user.email})",
-                previous_status='available',
-                new_status='rented',
-                performed_by=request.user,
-                notes=f"Auto-allocated for rental order. Duration: {duration_months} months."
-            )
-        except Exception:
-            pass
-
         # Update appliance status to out_of_stock if no more available units remain
         if not appliance.units.filter(status='available').exists():
             appliance.status = 'out_of_stock'
@@ -260,6 +242,27 @@ class RentalListCreateView(views.APIView):
             notes=serializer.validated_data.get('notes', ''),
             status='payment_completed'
         )
+
+        # Log immutable stock movement
+        try:
+            from apps.appliances.models import record_stock_movement
+            record_stock_movement(
+                unit=assigned_unit,
+                movement_type='rented',
+                previous_status='available',
+                new_status='rented',
+                previous_location=assigned_unit.warehouse_location or (assigned_unit.warehouse.name if assigned_unit.warehouse else 'Warehouse'),
+                new_location=f"Customer Delivery ({request.user.get_full_name() or request.user.email})",
+                source_warehouse=assigned_unit.warehouse,
+                destination_warehouse=None,
+                reason=f"Auto-allocated for rental {rental.rental_id} ({duration_months}m)",
+                reference_id=rental.rental_id,
+                performed_by=request.user,
+                notes=f"Auto-allocated for rental order. Duration: {duration_months} months."
+            )
+        except Exception as exc:
+            import logging
+            logging.getLogger(__name__).warning("Failed to record rental StockMovement: %s", exc)
 
         # Generate Monthly Invoices Schedule with separate accounting entries
         for m in range(1, duration_months + 1):

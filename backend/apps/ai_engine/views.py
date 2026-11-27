@@ -21,6 +21,16 @@ class AiRecommendationsView(views.APIView):
         except (ValueError, TypeError):
             limit = 12
 
+        max_budget = None
+        max_budget_raw = request.GET.get('max_budget')
+        if max_budget_raw not in (None, ''):
+            try:
+                parsed_budget = float(max_budget_raw)
+                if parsed_budget > 0:
+                    max_budget = parsed_budget
+            except (ValueError, TypeError):
+                max_budget = None
+
         exclude_param = request.GET.get('exclude', '')
         exclude_ids = []
         if exclude_param:
@@ -35,6 +45,7 @@ class AiRecommendationsView(views.APIView):
             home_type=home_type,
             family_size=family_size,
             focus=focus,
+            max_budget=max_budget,
             exclude_ids=exclude_ids
         )
         

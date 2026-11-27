@@ -34,8 +34,21 @@ const AdminAnalytics = () => {
   const kpis = analytics?.kpis || {};
   const charts = analytics?.charts || {};
 
-  const handleDownloadPDF = () => {
-    window.open('http://127.0.0.1:8000/api/reports/pdf/', '_blank');
+  const handleDownloadPDF = async () => {
+    try {
+      const response = await reportsApi.downloadPdf();
+      const blob = new Blob([response.data], { type: 'application/pdf' });
+      const url = window.URL.createObjectURL(blob);
+      const link = document.createElement('a');
+      link.href = url;
+      link.setAttribute('download', `applinex_monthly_report_${new Date().toISOString().slice(0, 10)}.pdf`);
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+      window.URL.revokeObjectURL(url);
+    } catch (err) {
+      console.error('Failed to download PDF report:', err);
+    }
   };
 
   const handleExportCSV = () => {

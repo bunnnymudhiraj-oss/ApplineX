@@ -49,7 +49,7 @@ class LoginView(views.APIView):
         if not serializer.is_valid():
             return Response({'errors': serializer.errors}, status=status.HTTP_400_BAD_REQUEST)
         
-        email = serializer.validated_data['email']
+        email = str(serializer.validated_data['email'] or '').strip()
         password = serializer.validated_data['password']
         
         user = authenticate(request, username=email, password=password)
@@ -95,41 +95,41 @@ class ForgotPasswordView(views.APIView):
     permission_classes = [permissions.AllowAny]
 
     def post(self, request):
-        email = request.data.get('email')
+        email = str(request.data.get('email') or '').strip()
         if not email:
             return Response({'error': 'Email is required.'}, status=status.HTTP_400_BAD_REQUEST)
-        try:
-            user = User.objects.get(email=email)
+        user = User.objects.filter(email__iexact=email).first()
+        if user:
             return Response({
-                'message': f'Password reset link has been dispatched to {email}.',
+                'message': f'Password reset link has been dispatched to {user.email}.',
                 'reset_token': 'applinex-reset-demo-token-12345'
             }, status=status.HTTP_200_OK)
-        except User.DoesNotExist:
-            # For security, return generic success
-            return Response({
-                'message': f'If an account exists with {email}, a reset link has been sent.'
-            }, status=status.HTTP_200_OK)
+        # For security, return generic success
+        return Response({
+            'message': f'If an account exists with {email}, a reset link has been sent.'
+        }, status=status.HTTP_200_OK)
 
 class ResetPasswordView(views.APIView):
     permission_classes = [permissions.AllowAny]
 
     def post(self, request):
-        email = request.data.get('email')
+        email = str(request.data.get('email') or '').strip()
         new_password = request.data.get('new_password')
         confirm_password = request.data.get('confirm_password')
 
         if not email or not new_password:
             return Response({'error': 'Email and new password are required.'}, status=status.HTTP_400_BAD_REQUEST)
+        if len(str(new_password)) < 6:
+            return Response({'error': 'Password must be at least 6 characters.'}, status=status.HTTP_400_BAD_REQUEST)
         if new_password != confirm_password:
             return Response({'error': 'Passwords do not match.'}, status=status.HTTP_400_BAD_REQUEST)
-        
-        try:
-            user = User.objects.get(email=email)
-            user.set_password(new_password)
-            user.save()
-            return Response({'message': 'Password has been reset successfully. You can now login.'}, status=status.HTTP_200_OK)
-        except User.DoesNotExist:
+
+        user = User.objects.filter(email__iexact=email).first()
+        if not user:
             return Response({'error': 'Account not found.'}, status=status.HTTP_404_NOT_FOUND)
+        user.set_password(new_password)
+        user.save()
+        return Response({'message': 'Password has been reset successfully. You can now login.'}, status=status.HTTP_200_OK)
 
 class UserListView(views.APIView):
     permission_classes = [permissions.IsAuthenticated]

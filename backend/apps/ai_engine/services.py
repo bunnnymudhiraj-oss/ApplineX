@@ -17,6 +17,21 @@ FOCUS_CATEGORY_MAP = {
     'cleaning': ['air-purifiers'],
     'wfh': ['smart-tvs'],
     'water': ['ro-dispensers'],
+    'refrigerators': ['refrigerators'],
+    'washing_machines': ['washing-machines'],
+    'washing-machines': ['washing-machines'],
+    'air_conditioners': ['air-conditioners'],
+    'air-conditioners': ['air-conditioners'],
+    'air_coolers': ['air-coolers'],
+    'air_purifiers': ['air-purifiers'],
+    'smart_tvs': ['smart-tvs'],
+    'water_purifiers': ['ro-dispensers'],
+    'water-purifiers': ['ro-dispensers'],
+    'ro-dispensers': ['ro-dispensers'],
+    'microwaves': ['microwaves-ovens'],
+    'microwaves-ovens': ['microwaves-ovens'],
+    'dishwashers': ['dishwashers'],
+    'small_kitchen': ['small-kitchen'],
 }
 
 def extract_capacity_metric(appliance):
@@ -48,7 +63,7 @@ def extract_capacity_metric(appliance):
         
     return ('unknown', 0)
 
-def generate_ai_recommendations(user=None, limit=12, home_type='2bhk', family_size='3-4', focus='all', exclude_ids=None):
+def generate_ai_recommendations(user=None, limit=12, home_type='2bhk', family_size='3-4', focus='all', max_budget=None, exclude_ids=None):
     """
     Intelligent Multi-Factor AI Recommendation Engine:
     - Filters by user's focus intent or balances across fleet.
@@ -58,6 +73,8 @@ def generate_ai_recommendations(user=None, limit=12, home_type='2bhk', family_si
     - Outputs high-accuracy precision match scores, suitability tags, and reasoning.
     """
     candidates = Appliance.objects.filter(status='available', units__status='available').distinct().select_related('category')
+    if max_budget is not None and max_budget > 0:
+        candidates = candidates.filter(monthly_price__lte=max_budget)
     if exclude_ids:
         candidates = candidates.exclude(id__in=exclude_ids)
     

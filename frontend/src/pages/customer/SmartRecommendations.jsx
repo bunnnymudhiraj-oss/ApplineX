@@ -37,10 +37,10 @@ const OCCUPANT_OPTIONS = [
 const CATEGORY_FILTERS = [
   { id: 'all', label: 'All Categories' },
   { id: 'refrigerators', label: 'Refrigerators' },
-  { id: 'washing_machines', label: 'Washing Machines' },
-  { id: 'air_conditioners', label: 'Air Conditioners' },
-  { id: 'water_purifiers', label: 'Water Purifiers' },
-  { id: 'microwaves', label: 'Microwaves' },
+  { id: 'washing-machines', label: 'Washing Machines' },
+  { id: 'air-conditioners', label: 'Air Conditioners' },
+  { id: 'ro-dispensers', label: 'Water Purifiers' },
+  { id: 'microwaves-ovens', label: 'Microwaves' },
 ];
 
 const SmartRecommendations = () => {
@@ -69,9 +69,10 @@ const SmartRecommendations = () => {
     aiApi.getCollaborativeMetrics()
       .then(res => {
         if (res.data) {
+          const metrics = res.data.evaluation_metrics || res.data;
           setModelMetrics({
-            precision_at_k: res.data.precision_at_k ?? 0.875,
-            ndcg_at_k: res.data.ndcg_at_k ?? 0.912,
+            precision_at_k: metrics['precision@5'] ?? metrics['precision@3'] ?? metrics.precision_at_k ?? 0.875,
+            ndcg_at_k: metrics['ndcg@5'] ?? metrics['ndcg@3'] ?? metrics.ndcg_at_k ?? 0.912,
             blend_ratio: '60% Rules + 40% CF'
           });
         }

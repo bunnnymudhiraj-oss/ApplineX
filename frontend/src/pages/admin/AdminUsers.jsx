@@ -104,12 +104,23 @@ const AdminUsers = () => {
     return fullName.includes(term) || email.includes(term) || username.includes(term) || phone.includes(term);
   });
 
+  const getUserInitial = (u) => {
+    const src = u?.first_name?.trim() || u?.username?.trim() || u?.email?.trim() || '?';
+    return src[0].toUpperCase();
+  };
+
   const getRoleBadge = (role) => {
     switch (role) {
       case 'admin':
         return { bg: 'rgba(239, 68, 68, 0.15)', color: '#EF4444', label: 'Admin', icon: ShieldCheck };
       case 'support':
         return { bg: 'rgba(124, 58, 237, 0.15)', color: '#8B5CF6', label: 'Support', icon: Headphones };
+      case 'technician':
+        return { bg: 'rgba(234, 88, 12, 0.15)', color: '#EA580C', label: 'Technician', icon: Users };
+      case 'inventory_manager':
+        return { bg: 'rgba(2, 132, 199, 0.15)', color: '#0284C7', label: 'Inventory Mgr', icon: ShieldCheck };
+      case 'warehouse_employee':
+        return { bg: 'rgba(20, 184, 166, 0.15)', color: '#0D9488', label: 'Warehouse', icon: Users };
       default:
         return { bg: 'rgba(16, 185, 129, 0.15)', color: '#10B981', label: 'Customer', icon: UserCheck };
     }
@@ -285,7 +296,7 @@ const AdminUsers = () => {
                             fontSize: '0.9rem',
                             flexShrink: 0
                           }}>
-                            {u.first_name ? u.first_name[0].toUpperCase() : u.username[0].toUpperCase()}
+                            {getUserInitial(u)}
                           </div>
                           <div>
                             <div style={{ fontWeight: 700, color: 'var(--navy-primary)' }}>
@@ -376,11 +387,11 @@ const AdminUsers = () => {
                 fontWeight: 800,
                 fontSize: '1.3rem'
               }}>
-                {selectedUser.first_name ? selectedUser.first_name[0].toUpperCase() : selectedUser.username[0].toUpperCase()}
+                {getUserInitial(selectedUser)}
               </div>
               <div>
                 <div style={{ fontSize: '1.2rem', fontWeight: 800, color: 'var(--navy-primary)' }}>
-                  {selectedUser.first_name || selectedUser.last_name ? `${selectedUser.first_name || ''} ${selectedUser.last_name || ''}`.trim() : selectedUser.username}
+                  {selectedUser.first_name || selectedUser.last_name ? `${selectedUser.first_name || ''} ${selectedUser.last_name || ''}`.trim() : (selectedUser.username || selectedUser.email)}
                 </div>
                 <div style={{ fontSize: '0.85rem', color: 'var(--text-muted)' }}>
                   Username: @{selectedUser.username} (ID: #{selectedUser.id})

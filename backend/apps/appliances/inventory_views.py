@@ -739,7 +739,11 @@ class StockMovementListView(views.APIView):
                 Q(unit__appliance__name__icontains=search)
             )
 
-        limit = int(request.GET.get('limit', 100))
+        try:
+            limit = int(request.GET.get('limit', 100))
+        except (ValueError, TypeError):
+            limit = 100
+        limit = max(1, min(limit, 500))
         serializer = StockMovementSerializer(qs[:limit], many=True)
         return Response(serializer.data, status=status.HTTP_200_OK)
 
@@ -1138,7 +1142,7 @@ class InventoryReportsView(views.APIView):
                         'Scanned Units': a.total_scanned_units,
                         'Missing Units': a.missing_units_count,
                         'Unexpected Units': a.unexpected_units_count,
-                        'Date': a.created_at.strftime('%Y-%m-%d')
+                        'Date': a.started_at.strftime('%Y-%m-%d') if a.started_at else ''
                     })
 
         else:

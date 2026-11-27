@@ -36,7 +36,15 @@ api.interceptors.response.use(
   (response) => response,
   async (error) => {
     const originalRequest = error.config;
-    if (error.response?.status === 401 && !originalRequest._retry) {
+    const reqUrl = originalRequest?.url || '';
+    const isAuthAttempt =
+      reqUrl.includes('auth/login') ||
+      reqUrl.includes('auth/register') ||
+      reqUrl.includes('auth/refresh') ||
+      reqUrl.includes('auth/forgot-password') ||
+      reqUrl.includes('auth/reset-password');
+
+    if (error.response?.status === 401 && originalRequest && !originalRequest._retry && !isAuthAttempt) {
       originalRequest._retry = true;
       const refreshToken = localStorage.getItem('applinex_refresh');
       if (refreshToken) {
@@ -175,6 +183,7 @@ export const reportsApi = {
   getStockReport: (params) => api.get('reports/stock/', { params }),
   getRevenue: (params) => api.get('reports/revenue/', { params }),
   getRevenueReport: (params) => api.get('reports/revenue/', { params }),
+  downloadPdf: () => api.get('reports/pdf/', { responseType: 'blob' }),
 };
 
 export const aiApi = {

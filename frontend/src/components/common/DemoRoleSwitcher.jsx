@@ -27,14 +27,14 @@ const DemoRoleSwitcher = () => {
     {
       role: 'customer_target',
       accountRole: 'customer',
-      label: 'Customer (Murali - Target Rental)',
-      email: 'nainimurali79@GMAIL.com',
-      password: '123456789',
-      name: 'Naini Murali (RN-2026-437228)',
-      target: '/dashboard/rentals/162',
+      label: 'Customer (Ananya - Active Rental)',
+      email: 'nainimurali@applinex-demo.com',
+      password: 'Customer@123',
+      name: 'Ananya Nair (RN-2026-722116)',
+      target: '/dashboard/rentals/166',
       color: '#0284C7',
       icon: UserCheck,
-      badge: 'Target Rental'
+      badge: 'Demo Customer'
     },
     {
       role: 'technician',
